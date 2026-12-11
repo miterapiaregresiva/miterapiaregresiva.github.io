@@ -1,0 +1,100 @@
+{
+  "schema_version": "1.0",
+  "last_verified": "2026-09-18",
+  "author": {
+    "name": "Michael Newton",
+    "slug": "michael-newton"
+  },
+  "notes": [
+    "Llewellyn describes Journey of Souls, Destiny of Souls and Life Between Lives as Michael Newton's three authored books.",
+    "Memories of the Afterlife is a collection edited by Michael Newton; the Spanish edition is Memorias de las almas."
+  ],
+  "books": [
+    {
+      "title": "El viaje de las almas",
+      "original_title": "Journey of Souls",
+      "slug": "el-viaje-de-las-almas",
+      "role": "author",
+      "spanish_isbn": "9788415292333",
+      "cover": {
+        "src": "https://www.grupogaia.es/media/img/portadas/2023/6/29/9788415292333.jpg",
+        "source": "Grupo Gaia · Arkano Books",
+        "source_url": "https://www.grupogaia.es/libros/el-viaje-de-las-almas/9788415292333/"
+      },
+      "archive": [
+        {
+          "language": "es",
+          "url": "https://archive.org/details/elviajedelasalma0000newt",
+          "access": "borrow",
+          "edition_isbn": "9786074155259"
+        },
+        {
+          "language": "en",
+          "url": "https://archive.org/details/journeysoulscase00newt",
+          "access": "read",
+          "edition_isbn": "1567184855"
+        }
+      ]
+    },
+    {
+      "title": "El destino de las almas",
+      "original_title": "Destiny of Souls",
+      "slug": "destino-de-las-almas",
+      "role": "author",
+      "spanish_isbn": "9788496111561",
+      "cover": {
+        "src": "https://www.grupogaia.es/media/img/portadas/2026/7/17/9788496111561.jpg",
+        "source": "Grupo Gaia · Arkano Books",
+        "source_url": "https://www.grupogaia.es/libros/el-destino-de-las-almas/9788496111561/"
+      },
+      "archive": [
+        {
+          "language": "en",
+          "url": "https://archive.org/details/destinysoulsnewc00newt",
+          "access": "read",
+          "edition_isbn": "1567184995"
+        }
+      ]
+    },
+    {
+      "title": "Life Between Lives",
+      "original_title": "Life Between Lives: Hypnotherapy for Spiritual Regression",
+      "slug": "life-between-lives",
+      "role": "author",
+      "isbn": "9780738704654",
+      "cover": {
+        "src": "https://dynamic.indigoimages.ca/v1/books/books/0738704652/1.jpg",
+        "source": "Llewellyn edition; image served by Indigo",
+        "source_url": "https://www.llewellyn.com/product.php?ean=9780738704654"
+      },
+      "archive": [
+        {
+          "language": "en",
+          "url": "https://archive.org/details/lifebetweenlives0000newt",
+          "access": "preview",
+          "edition_isbn": "9780738704654"
+        }
+      ]
+    },
+    {
+      "title": "Memorias de las almas",
+      "original_title": "Memories of the Afterlife: Life Between Lives Stories of Personal Transformation",
+      "slug": "memorias-de-las-almas",
+      "role": "editor",
+      "spanish_isbn": "9788417851767",
+      "cover": {
+        "src": "https://www.grupogaia.es/media/img/portadas/2022/5/12/9788417851767.jpg",
+        "source": "Grupo Gaia · Arkano Books",
+        "source_url": "https://www.grupogaia.es/libros/memorias-de-las-almas/9788417851767/"
+      },
+      "archive": [
+        {
+          "language": "en",
+          "url": "https://archive.org/details/memoriesofafterl0000unse",
+          "access": "preview",
+          "edition_isbn": "9780738715278"
+        }
+      ]
+    }
+  ]
+}

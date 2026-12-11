@@ -1,0 +1,115 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-07",
+  "author": {
+    "name": "Michael Newton",
+    "slug": "michael-newton"
+  },
+  "availability_note": "Disponibilidad actualizada una vez al día desde RED BICA. Recomendamos llamar a la biblioteca antes de desplazarse.",
+  "works": [
+    {
+      "slug": "el-viaje-de-las-almas",
+      "title": "El viaje de las almas",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "archive": [
+        {
+          "id": "el-viaje-de-las-almas-1",
+          "title": "Edición en español",
+          "type": "borrow",
+          "url": "https://archive.org/details/elviajedelasalma0000newt",
+          "match": "verified"
+        },
+        {
+          "id": "el-viaje-de-las-almas-2",
+          "title": "Edición en inglés",
+          "type": "read",
+          "url": "https://archive.org/details/journeysoulscase00newt",
+          "match": "verified"
+        }
+      ],
+      "bica_records": 1,
+      "copies": 4,
+      "available": 2,
+      "isbn_count": 1,
+      "islands": {
+        "GC": {
+          "name": "Gran Canaria",
+          "copies": 3,
+          "available": 1
+        },
+        "LP": {
+          "name": "La Palma",
+          "copies": 1,
+          "available": 1
+        }
+      },
+      "last_checked": "2026-12-07T17:09:05Z"
+    },
+    {
+      "slug": "destino-de-las-almas",
+      "title": "El destino de las almas",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "archive": [
+        {
+          "id": "el-destino-de-las-almas-1",
+          "title": "Edición en inglés",
+          "type": "read",
+          "url": "https://archive.org/details/destinysoulsnewc00newt",
+          "match": "verified"
+        }
+      ],
+      "bica_records": 1,
+      "copies": 1,
+      "available": 1,
+      "isbn_count": 1,
+      "islands": {
+        "TF": {
+          "name": "Tenerife",
+          "copies": 1,
+          "available": 1
+        }
+      },
+      "last_checked": "2026-12-07T17:09:05Z"
+    },
+    {
+      "slug": "life-between-lives",
+      "title": "Life Between Lives",
+      "languages": [
+        "en"
+      ],
+      "archive": [
+        {
+          "id": "life-between-lives-1",
+          "title": "Edición en inglés",
+          "type": "preview",
+          "url": "https://archive.org/details/lifebetweenlives0000newt",
+          "match": "verified"
+        }
+      ]
+    },
+    {
+      "slug": "memorias-de-las-almas",
+      "title": "Memorias de las almas",
+      "languages": [
+        "es",
+        "en"
+      ],
+      "archive": [
+        {
+          "id": "memorias-de-las-almas-1",
+          "title": "Edición en inglés",
+          "type": "preview",
+          "url": "https://archive.org/details/memoriesofafterl0000unse",
+          "match": "verified"
+        }
+      ]
+    }
+  ],
+  "last_checked": "2026-12-07T17:09:05Z"
+}

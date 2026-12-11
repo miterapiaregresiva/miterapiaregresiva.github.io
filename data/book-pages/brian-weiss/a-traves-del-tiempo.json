@@ -1,0 +1,130 @@
+{
+  "schema_version": "1.0",
+  "title": "A través del tiempo",
+  "slug": "a-traves-del-tiempo",
+  "original_title": "Through Time Into Healing",
+  "authors": [
+    {
+      "name": "Brian Weiss",
+      "slug": "brian-weiss"
+    }
+  ],
+  "lead": "Reúne distintos casos presentados por Brian Weiss para desarrollar su trabajo con regresiones a vidas pasadas y su aplicación dentro de la terapia.",
+  "about": [
+    "En A través del tiempo, Brian Weiss reúne casos de pacientes que participan en sesiones de regresión y describe las escenas, recuerdos y emociones que aparecen durante el proceso.",
+    "Los capítulos relacionan esos relatos con miedos, vínculos personales, conflictos y síntomas presentes, y muestran la forma en que Weiss incorpora la regresión a su trabajo terapéutico.",
+    "El libro amplía el material presentado en Muchas vidas, muchos maestros mediante una sucesión de casos, explicaciones del procedimiento y reflexiones del autor sobre las experiencias narradas por sus pacientes."
+  ],
+  "languages": [
+    "es"
+  ],
+  "primary_isbn": "9788440676139",
+  "isbns": [
+    "9788440676139",
+    "9788440696137"
+  ],
+  "cover": {
+    "src": "https://www.penguinlibros.com/es/2322304-thickbox_default/a-traves-del-tiempo.webp",
+    "alt": "Portada de A través del tiempo de Brian Weiss",
+    "credit_source": "Penguin Libros",
+    "credit_url": "https://www.penguinlibros.com/es/2322304-thickbox_default/a-traves-del-tiempo.webp"
+  },
+  "archive_copies": [
+    {
+      "label": "Ejemplar",
+      "language": "es",
+      "url": "https://archive.org/details/travesdeltiempo0000bria"
+    }
+  ],
+  "purchase": {
+    "todostuslibros": "https://www.todostuslibros.com/busquedas?titulo=A+trav%C3%A9s+del+tiempo&autor=Brian+Weiss",
+    "iberlibro": "https://www.iberlibro.com/servlet/SearchResults?an=brian%20weiss&tn=A%20trav%C3%A9s%20del%20tiempo",
+    "osdad": "https://osdad.org/listado-de-libros-de-segunda-mano/"
+  },
+  "availability_source": "/data/availability/brian-weiss.json",
+  "work_slug": "a-traves-del-tiempo",
+  "related_author_books": [
+    {
+      "title": "Muchas vidas, muchos maestros",
+      "slug": "muchas-vidas-muchos-maestros",
+      "original_title": "Many Lives, Many Masters",
+      "cover": "https://www.penguinlibros.com/es/2638748-thickbox_default/muchas-vidas-muchos-maestros.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/libros-de-espiritualidad/16413-ebook-muchas-vidas-muchos-maestros-9788466645843"
+      }
+    },
+    {
+      "title": "Los mensajes de los sabios",
+      "slug": "los-mensajes-de-los-sabios",
+      "original_title": "Messages from the Masters",
+      "cover": "https://www.penguinlibros.com/es/1981454-thickbox_default/los-mensajes-de-los-sabios.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/libros-de-filosofia/8367-libro-los-mensajes-de-los-sabios-9788490708323"
+      }
+    },
+    {
+      "title": "Muchos cuerpos, una misma alma",
+      "slug": "muchos-cuerpos-una-misma-alma",
+      "original_title": "Same Soul, Many Bodies",
+      "cover": "https://www.penguinlibros.com/es/2381856-thickbox_default/muchos-cuerpos-una-misma-alma.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/2381856-thickbox_default/muchos-cuerpos-una-misma-alma.webp"
+      }
+    },
+    {
+      "title": "Eliminar el estrés",
+      "slug": "eliminar-el-estres",
+      "original_title": "Eliminating Stress, Finding Inner Peace",
+      "cover": "https://www.penguinlibros.com/es/1483509-thickbox_default/eliminar-el-estres.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/1483509-thickbox_default/eliminar-el-estres.webp"
+      }
+    }
+  ],
+  "related_regression_books": [
+    {
+      "title": "Meditación",
+      "slug": "meditacion",
+      "original_title": "Meditation",
+      "cover": "https://www.penguinlibros.com/es/2251738-thickbox_default/meditacion.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/2251738-thickbox_default/meditacion.webp"
+      }
+    },
+    {
+      "title": "Espejos del tiempo",
+      "slug": "espejos-del-tiempo",
+      "original_title": "Mirrors of Time",
+      "cover": "https://www.penguinlibros.com/es/1484236-thickbox_default/espejos-del-tiempo.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/1484236-thickbox_default/espejos-del-tiempo.webp"
+      }
+    },
+    {
+      "title": "Los milagros existen",
+      "slug": "los-milagros-existen",
+      "original_title": "Miracles Happen",
+      "cover": "https://www.penguinlibros.com/es/2322306-thickbox_default/los-milagros-existen.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/ciencia-y-tecnologia/8366-libro-los-milagros-existen-9788490708316"
+      }
+    },
+    {
+      "title": "Lazos de amor",
+      "slug": "lazos-de-amor",
+      "original_title": "Only Love Is Real",
+      "cover": "https://www.penguinlibros.com/es/1999383-thickbox_default/lazos-de-amor.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/1999383-thickbox_default/lazos-de-amor.webp"
+      }
+    }
+  ]
+}
