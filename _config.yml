@@ -1,0 +1,7 @@
+# Archivos de trabajo que GitHub Pages no debe publicar
+exclude:
+  - PRODUCT.md
+  - DESIGN.md
+  # La plantilla lleva front matter y Jekyll la publicaría como página.
+  - templates/
+  - scripts/

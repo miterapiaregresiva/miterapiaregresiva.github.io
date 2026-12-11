@@ -1,0 +1,135 @@
+{
+  "schema_version": "1.0",
+  "title": "A través del tiempo",
+  "slug": "a-traves-del-tiempo",
+  "original_title": "Through Time Into Healing",
+  "authors": [
+    {
+      "name": "Brian Weiss",
+      "slug": "brian-weiss"
+    }
+  ],
+  "lead": "Reúne distintos casos presentados por Brian Weiss para desarrollar su trabajo con regresiones a vidas pasadas y su aplicación dentro de la terapia.",
+  "about": [
+    "En A través del tiempo, Brian Weiss reúne casos de pacientes que participan en sesiones de regresión y describe las escenas, recuerdos y emociones que aparecen durante el proceso.",
+    "Los capítulos relacionan esos relatos con miedos, vínculos personales, conflictos y síntomas presentes, y muestran la forma en que Weiss incorpora la regresión a su trabajo terapéutico.",
+    "El libro amplía el material presentado en Muchas vidas, muchos maestros mediante una sucesión de casos, explicaciones del procedimiento y reflexiones del autor sobre las experiencias narradas por sus pacientes."
+  ],
+  "languages": [
+    "es"
+  ],
+  "primary_isbn": "9788440676139",
+  "isbns": [
+    "9788440676139",
+    "9788440696137"
+  ],
+  "cover": {
+    "src": "/assets/images/books/brian-weiss-a-traves-del-tiempo.webp",
+    "alt": "Portada de A través del tiempo de Brian Weiss",
+    "credit_source": "Penguin Libros",
+    "credit_url": "https://www.penguinlibros.com/es/2322304-thickbox_default/a-traves-del-tiempo.webp"
+  },
+  "archive_copies": [
+    {
+      "label": "Ejemplar",
+      "language": "es",
+      "url": "https://archive.org/details/travesdeltiempo0000bria"
+    }
+  ],
+  "purchase": {
+    "todostuslibros": "https://www.todostuslibros.com/busquedas?titulo=A+trav%C3%A9s+del+tiempo&autor=Brian+Weiss",
+    "iberlibro": "https://www.iberlibro.com/servlet/SearchResults?an=brian%20weiss&tn=A%20trav%C3%A9s%20del%20tiempo",
+    "osdad": "https://osdad.org/listado-de-libros-de-segunda-mano/"
+  },
+  "availability_source": "/data/availability/brian-weiss.json",
+  "work_slug": "a-traves-del-tiempo",
+  "related_author_books": [
+    {
+      "title": "Eliminar el estrés",
+      "slug": "eliminar-el-estres",
+      "author_slug": "brian-weiss",
+      "original_title": "Eliminating Stress, Finding Inner Peace",
+      "cover": "/assets/images/books/brian-weiss-eliminar-el-estres.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/1483509-thickbox_default/eliminar-el-estres.webp"
+      }
+    },
+    {
+      "title": "Espejos del tiempo",
+      "slug": "espejos-del-tiempo",
+      "author_slug": "brian-weiss",
+      "original_title": "Mirrors of Time",
+      "cover": "/assets/images/books/brian-weiss-espejos-del-tiempo.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/1484236-thickbox_default/espejos-del-tiempo.webp"
+      }
+    },
+    {
+      "title": "Lazos de amor",
+      "slug": "lazos-de-amor",
+      "author_slug": "brian-weiss",
+      "original_title": "Only Love Is Real",
+      "cover": "/assets/images/books/brian-weiss-lazos-de-amor.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/1999383-thickbox_default/lazos-de-amor.webp"
+      }
+    },
+    {
+      "title": "Los mensajes de los sabios",
+      "slug": "los-mensajes-de-los-sabios",
+      "author_slug": "brian-weiss",
+      "original_title": "Messages from the Masters",
+      "cover": "/assets/images/books/brian-weiss-los-mensajes-de-los-sabios.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/1981454-thickbox_default/los-mensajes-de-los-sabios.webp"
+      }
+    }
+  ],
+  "related_regression_books": [
+    {
+      "title": "Other Lives, Other Selves",
+      "slug": "other-lives-other-selves",
+      "author_slug": "roger-j-woolger",
+      "cover": "/assets/images/books/roger-j-woolger-other-lives-other-selves.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL4967905W"
+      }
+    },
+    {
+      "title": "Usted ya estuvo aquí",
+      "slug": "you-have-been-here-before",
+      "author_slug": "edith-fiore",
+      "original_title": "You Have Been Here Before: A Psychologist Looks at Past Lives",
+      "cover": "/assets/images/books/edith-fiore-you-have-been-here-before.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL4646779W"
+      }
+    },
+    {
+      "title": "Past Lives Therapy",
+      "slug": "past-lives-therapy",
+      "author_slug": "morris-netherton"
+    },
+    {
+      "title": "Regression Therapy",
+      "slug": "regression-therapy",
+      "author_slug": "winafred-blake-lucas",
+      "cover": "/assets/images/books/winafred-blake-lucas-regression-therapy.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL8893274W"
+      }
+    }
+  ],
+  "therapy_bridge": [
+    "A través del tiempo muestra cómo Brian Weiss aplica la regresión dentro de la terapia. En las sesiones que realizo, el punto de partida no es el libro, sino lo que tú quieres comprender: una emoción, un bloqueo o un patrón que se repite.",
+    "Me formé en terapia regresiva en una escuela cuya creadora es discípula de Brian Weiss. No hace falta compartir sus ideas ni las mías para hacer una sesión: mi trabajo es acompañarte en lo que tú experimentes.",
+    "Las sesiones son presenciales, individuales y solo con personas adultas, en San Cristóbal de La Laguna (Tenerife)."
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "schema_version": "1.0",
+  "title": "Meditación",
+  "slug": "meditacion",
+  "original_title": "Meditation",
+  "authors": [
+    {
+      "name": "Brian Weiss",
+      "slug": "brian-weiss"
+    }
+  ],
+  "lead": "Introducción práctica de Brian Weiss a la meditación, con ejercicios de relajación, atención y visualización.",
+  "about": [
+    "Meditación reúne explicaciones y ejercicios de Brian Weiss destinados a introducir al lector en prácticas de relajación, atención y meditación.",
+    "La obra incluye pautas de respiración, visualización y concentración, junto con reflexiones sobre la calma, el estrés y el bienestar personal.",
+    "Algunas ediciones se publicaron acompañadas de material de audio para seguir ejercicios guiados y facilitar la práctica de las técnicas descritas en el libro."
+  ],
+  "languages": [
+    "es"
+  ],
+  "primary_isbn": "9788466611435",
+  "isbns": [
+    "9788466611435",
+    "9788466613453",
+    "9788498727050",
+    "9788490194195"
+  ],
+  "cover": {
+    "src": "/assets/images/books/brian-weiss-meditacion.webp",
+    "alt": "Portada de Meditación de Brian Weiss",
+    "credit_source": "Penguin Libros",
+    "credit_url": "https://www.penguinlibros.com/es/2251738-thickbox_default/meditacion.webp"
+  },
+  "archive_copies": [
+    {
+      "label": "Ejemplar",
+      "language": "es",
+      "url": "https://archive.org/details/meditacincmodeja0000weis"
+    }
+  ],
+  "purchase": {
+    "todostuslibros": "https://www.todostuslibros.com/busquedas?titulo=Meditaci%C3%B3n&autor=Brian+Weiss",
+    "iberlibro": "https://www.iberlibro.com/servlet/SearchResults?an=brian%20weiss&tn=Meditaci%C3%B3n",
+    "osdad": "https://osdad.org/listado-de-libros-de-segunda-mano/"
+  },
+  "availability_source": "/data/availability/brian-weiss.json",
+  "data_source": "/data/library/brian-weiss.json",
+  "work_slug": "meditacion",
+  "related_author_books": [
+    {
+      "title": "A través del tiempo",
+      "slug": "a-traves-del-tiempo",
+      "author_slug": "brian-weiss",
+      "original_title": "Through Time Into Healing",
+      "cover": "/assets/images/books/brian-weiss-a-traves-del-tiempo.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/2322304-thickbox_default/a-traves-del-tiempo.webp"
+      }
+    },
+    {
+      "title": "Eliminar el estrés",
+      "slug": "eliminar-el-estres",
+      "author_slug": "brian-weiss",
+      "original_title": "Eliminating Stress, Finding Inner Peace",
+      "cover": "/assets/images/books/brian-weiss-eliminar-el-estres.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/1483509-thickbox_default/eliminar-el-estres.webp"
+      }
+    },
+    {
+      "title": "Espejos del tiempo",
+      "slug": "espejos-del-tiempo",
+      "author_slug": "brian-weiss",
+      "original_title": "Mirrors of Time",
+      "cover": "/assets/images/books/brian-weiss-espejos-del-tiempo.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/1484236-thickbox_default/espejos-del-tiempo.webp"
+      }
+    },
+    {
+      "title": "Lazos de amor",
+      "slug": "lazos-de-amor",
+      "author_slug": "brian-weiss",
+      "original_title": "Only Love Is Real",
+      "cover": "/assets/images/books/brian-weiss-lazos-de-amor.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/1999383-thickbox_default/lazos-de-amor.webp"
+      }
+    }
+  ],
+  "related_regression_books": [
+    {
+      "title": "Exploring Reincarnation",
+      "slug": "exploring-reincarnation",
+      "author_slug": "hans-tendam",
+      "cover": "/assets/images/books/hans-tendam-exploring-reincarnation.webp",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL29037657W"
+      }
+    },
+    {
+      "title": "Vida antes de la vida",
+      "slug": "vida-antes-de-la-vida",
+      "author_slug": "helen-wambach",
+      "original_title": "Life Before Life",
+      "cover": "/assets/images/books/helen-wambach-vida-antes-de-la-vida.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL15396659W"
+      }
+    },
+    {
+      "title": "Life Between Life",
+      "slug": "life-between-life",
+      "author_slug": "joel-l-whitton",
+      "cover": "/assets/images/books/joel-l-whitton-life-between-life.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL5258438W"
+      }
+    },
+    {
+      "title": "Veinte casos que hacen pensar en la reencarnación",
+      "slug": "veinte-casos-que-hacen-pensar-en-la-reencarnacion",
+      "author_slug": "ian-stevenson",
+      "original_title": "Twenty Cases Suggestive of Reincarnation",
+      "cover": "/assets/images/books/ian-stevenson-twenty-cases-suggestive-of-reincarnation.jpeg",
+      "credit": {
+        "source": "Internet Archive",
+        "url": "https://archive.org/details/twentycasessugge00ians"
+      }
+    }
+  ],
+  "therapy_bridge": [
+    "Meditación es una guía práctica de relajación y atención. La terapia regresiva que realizo también parte de un estado de relajación, pero dentro de un proceso con un objetivo: comprender lo que tú traes, como una emoción o un patrón que se repite.",
+    "Me formé en terapia regresiva en una escuela cuya creadora es discípula de Brian Weiss. No hace falta compartir sus ideas ni las mías para hacer una sesión: mi trabajo es acompañarte en lo que tú experimentes.",
+    "Las sesiones son presenciales, individuales y solo con personas adultas, en San Cristóbal de La Laguna (Tenerife)."
+  ]
+}

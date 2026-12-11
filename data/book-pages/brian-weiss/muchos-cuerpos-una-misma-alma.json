@@ -1,0 +1,154 @@
+{
+  "schema_version": "1.0",
+  "title": "Muchos cuerpos, una misma alma",
+  "slug": "muchos-cuerpos-una-misma-alma",
+  "original_title": "Same Soul, Many Bodies",
+  "authors": [
+    {
+      "name": "Brian Weiss",
+      "slug": "brian-weiss"
+    }
+  ],
+  "lead": "Brian Weiss centra esta obra en las progresiones a posibles vidas futuras y en los escenarios que sus pacientes describen durante esas sesiones.",
+  "about": [
+    "En Muchos cuerpos, una misma alma, Brian Weiss presenta sesiones en las que algunos pacientes realizan lo que denomina «progresiones» y describen escenas situadas en posibles vidas futuras.",
+    "Los casos se utilizan para recorrer diferentes alternativas de futuro y para relacionarlas con decisiones, vínculos y circunstancias de la vida presente de las personas que participan en las sesiones.",
+    "El libro combina estos relatos con explicaciones de Weiss sobre la progresión, la continuidad de la conciencia, las elecciones personales y la posibilidad de distintos cursos futuros."
+  ],
+  "languages": [
+    "es"
+  ],
+  "primary_isbn": "9788466620994",
+  "isbns": [
+    "9788466620994",
+    "9788466645904",
+    "9788490706817",
+    "9781947783430"
+  ],
+  "cover": {
+    "src": "/assets/images/books/brian-weiss-muchos-cuerpos-una-misma-alma.webp",
+    "alt": "Portada de Muchos cuerpos, una misma alma de Brian Weiss",
+    "credit_source": "Penguin Libros",
+    "credit_url": "https://www.penguinlibros.com/es/2381856-thickbox_default/muchos-cuerpos-una-misma-alma.webp"
+  },
+  "archive_copies": [
+    {
+      "label": "Ejemplar 1",
+      "language": "es",
+      "url": "https://archive.org/details/muchos-cuerpos-una-misma-alma-brian-weiss"
+    },
+    {
+      "label": "Ejemplar 2",
+      "language": "es",
+      "url": "https://archive.org/details/muchoscuerposuna0000weis"
+    },
+    {
+      "label": "Ejemplar 3",
+      "language": "es",
+      "url": "https://archive.org/details/isbn_9786075294346"
+    }
+  ],
+  "purchase": {
+    "todostuslibros": "https://www.todostuslibros.com/busquedas?titulo=Muchos+cuerpos%2C+una+misma+alma&autor=Brian+Weiss",
+    "iberlibro": "https://www.iberlibro.com/servlet/SearchResults?an=brian%20weiss&tn=Muchos%20cuerpos%2C%20una%20misma%20alma",
+    "osdad": "https://osdad.org/listado-de-libros-de-segunda-mano/"
+  },
+  "availability_source": "/data/availability/brian-weiss.json",
+  "data_source": "/data/library/brian-weiss.json",
+  "work_slug": "muchos-cuerpos-una-misma-alma",
+  "related_author_books": [
+    {
+      "title": "A través del tiempo",
+      "slug": "a-traves-del-tiempo",
+      "author_slug": "brian-weiss",
+      "original_title": "Through Time Into Healing",
+      "cover": "/assets/images/books/brian-weiss-a-traves-del-tiempo.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/2322304-thickbox_default/a-traves-del-tiempo.webp"
+      }
+    },
+    {
+      "title": "Eliminar el estrés",
+      "slug": "eliminar-el-estres",
+      "author_slug": "brian-weiss",
+      "original_title": "Eliminating Stress, Finding Inner Peace",
+      "cover": "/assets/images/books/brian-weiss-eliminar-el-estres.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/1483509-thickbox_default/eliminar-el-estres.webp"
+      }
+    },
+    {
+      "title": "Espejos del tiempo",
+      "slug": "espejos-del-tiempo",
+      "author_slug": "brian-weiss",
+      "original_title": "Mirrors of Time",
+      "cover": "/assets/images/books/brian-weiss-espejos-del-tiempo.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/1484236-thickbox_default/espejos-del-tiempo.webp"
+      }
+    },
+    {
+      "title": "Lazos de amor",
+      "slug": "lazos-de-amor",
+      "author_slug": "brian-weiss",
+      "original_title": "Only Love Is Real",
+      "cover": "/assets/images/books/brian-weiss-lazos-de-amor.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/1999383-thickbox_default/lazos-de-amor.webp"
+      }
+    }
+  ],
+  "related_regression_books": [
+    {
+      "title": "Life Between Life",
+      "slug": "life-between-life",
+      "author_slug": "joel-l-whitton",
+      "cover": "/assets/images/books/joel-l-whitton-life-between-life.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL5258438W"
+      }
+    },
+    {
+      "title": "Veinte casos que hacen pensar en la reencarnación",
+      "slug": "veinte-casos-que-hacen-pensar-en-la-reencarnacion",
+      "author_slug": "ian-stevenson",
+      "original_title": "Twenty Cases Suggestive of Reincarnation",
+      "cover": "/assets/images/books/ian-stevenson-twenty-cases-suggestive-of-reincarnation.jpeg",
+      "credit": {
+        "source": "Internet Archive",
+        "url": "https://archive.org/details/twentycasessugge00ians"
+      }
+    },
+    {
+      "title": "Other Lives, Other Selves",
+      "slug": "other-lives-other-selves",
+      "author_slug": "roger-j-woolger",
+      "cover": "/assets/images/books/roger-j-woolger-other-lives-other-selves.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL4967905W"
+      }
+    },
+    {
+      "title": "Usted ya estuvo aquí",
+      "slug": "you-have-been-here-before",
+      "author_slug": "edith-fiore",
+      "original_title": "You Have Been Here Before: A Psychologist Looks at Past Lives",
+      "cover": "/assets/images/books/edith-fiore-you-have-been-here-before.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL4646779W"
+      }
+    }
+  ],
+  "therapy_bridge": [
+    "Muchos cuerpos, una misma alma se centra en las progresiones hacia posibles vidas futuras. La terapia regresiva que realizo trabaja con el pasado y parte de lo que tú quieres comprender de tu vida actual: una emoción, un miedo o un patrón que se repite.",
+    "Me formé en terapia regresiva en una escuela cuya creadora es discípula de Brian Weiss. No hace falta compartir sus ideas ni las mías para hacer una sesión: mi trabajo es acompañarte en lo que tú experimentes.",
+    "Las sesiones son presenciales, individuales y solo con personas adultas, en San Cristóbal de La Laguna (Tenerife)."
+  ]
+}

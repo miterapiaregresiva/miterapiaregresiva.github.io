@@ -1,0 +1,1711 @@
+{
+  "schema_version": "1.0",
+  "source": "https://bibliotecadecanarias.org/directorio-de-bibliotecas-de-canarias",
+  "source_label": "Directorio de Bibliotecas de Canarias",
+  "last_verified": "2026-09-18",
+  "libraries": {
+    "EH01:603": {
+      "bica_library_id": "EH01",
+      "bica_branch_id": "603",
+      "name": "Biblioteca Pública Municipal de Valverde",
+      "municipality": "Valverde",
+      "island": "El Hierro",
+      "address": "Calle San Francisco, s/n, 38900 Valverde",
+      "phone": "922 550 452",
+      "email": "biblioteca@aytovalverde.org",
+      "opening_hours": [
+        "Lunes a viernes: 9:30–13:30 y 16:00–19:00",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/el-hierro/biblioteca-publica-municipal-de-valverde",
+      "last_verified": "2026-09-18"
+    },
+    "FV00:300": {
+      "bica_library_id": "FV00",
+      "bica_branch_id": "300",
+      "name": "Centro Bibliotecario Insular de Fuerteventura",
+      "municipality": "Puerto del Rosario",
+      "island": "Fuerteventura",
+      "address": "Calle Eliseo Gómez Ordóñez, 3, 35600 Puerto del Rosario",
+      "phone": "928 344 683",
+      "email": "biblioteca@cabildofuer.es",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–20:30",
+        "Sala de estudio: todos los días, 8:00–24:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/fuerteventura/centro-bibliotecario-insular-de-fuerteventura",
+      "last_verified": "2026-09-18"
+    },
+    "FV01:301": {
+      "bica_library_id": "FV01",
+      "bica_branch_id": "301",
+      "name": "Biblioteca Pública Municipal de La Oliva \"Raíz del Pueblo\"",
+      "municipality": "La Oliva",
+      "island": "Fuerteventura",
+      "address": "Calle Francisco Fuentes Martín, 11, 35640 La Oliva",
+      "phone": "928 868 015",
+      "email": "biblioteca@raizdelpueblo.org",
+      "opening_hours": [
+        "Lunes a viernes: 16:00–21:00",
+        "Verano y Navidad: lunes a viernes, 9:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/fuerteventura/biblioteca-publica-municipal-de-la-oliva-raiz-del-pueblo",
+      "last_verified": "2026-09-18"
+    },
+    "FV01:302": {
+      "bica_library_id": "FV01",
+      "bica_branch_id": "302",
+      "name": "Biblioteca Pública Municipal de Corralejo",
+      "municipality": "La Oliva",
+      "island": "Fuerteventura",
+      "address": "Calle Huriamen, s/n, 35640 Corralejo, La Oliva",
+      "phone": "928 866 329",
+      "email": "biblioteca@laoliva.es",
+      "opening_hours": [
+        "Lunes a viernes: 8:30–20:00",
+        "Verano y Navidad: lunes a viernes, 8:30–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/fuerteventura/biblioteca-publica-municipal-de-corralejo",
+      "last_verified": "2026-09-18"
+    },
+    "FV02:303": {
+      "bica_library_id": "FV02",
+      "bica_branch_id": "303",
+      "name": "Biblioteca Pública Municipal de Puerto del Rosario",
+      "municipality": "Puerto del Rosario",
+      "island": "Fuerteventura",
+      "address": "Calle Ramiro de Maeztu, 1, 35600 Puerto del Rosario",
+      "phone": "928 859 440",
+      "email": "biblioteca@puertodelrosario.org",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–14:00 (horario reducido por obras)",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/fuerteventura/biblioteca-publica-municipal-de-puerto-del-rosario",
+      "status_note": "Horario reducido por obras de acondicionamiento y mejora.",
+      "last_verified": "2026-09-18"
+    },
+    "FV03:304": {
+      "bica_library_id": "FV03",
+      "bica_branch_id": "304",
+      "name": "Biblioteca Municipal de Antigua \"El Portón\"",
+      "municipality": "Antigua",
+      "island": "Fuerteventura",
+      "address": "Calle Alcalde Montesdeoca Cabrera, 7, 35630 Antigua",
+      "phone": "928 549 663",
+      "email": "biblioteca@ayto-antigua.es",
+      "opening_hours": [
+        "Horario habitual publicado: lunes a viernes, 14:00–20:30",
+        "Julio y agosto: lunes a viernes, 8:00–14:30"
+      ],
+      "directory_url": "https://ayto-antigua.es/instalaciones-municipales/",
+      "source_label": "Ayuntamiento de Antigua",
+      "last_verified": "2026-09-18"
+    },
+    "FV05:308": {
+      "bica_library_id": "FV05",
+      "bica_branch_id": "308",
+      "name": "Biblioteca Pública Municipal de Pájara",
+      "municipality": "Pájara",
+      "island": "Fuerteventura",
+      "address": "Peatonal Fuerteventura, 6, 35628 Pájara",
+      "phone": "928 342 589",
+      "email": "cultura@pajara.es",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–19:00",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/fuerteventura/biblioteca-publica-municipal-de-pajara",
+      "last_verified": "2026-09-18"
+    },
+    "FV05:309": {
+      "bica_library_id": "FV05",
+      "bica_branch_id": "309",
+      "name": "Biblioteca Pública Municipal de Morro Jable",
+      "municipality": "Pájara",
+      "island": "Fuerteventura",
+      "address": "Calle Mascona, 34, 35625 Morro Jable, Pájara",
+      "phone": "928 541 977",
+      "email": "cultura@pajara.es",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–12:00 y 16:00–20:00",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/fuerteventura/biblioteca-publica-municipal-de-morro-jable",
+      "last_verified": "2026-09-18"
+    },
+    "FV06:310": {
+      "bica_library_id": "FV06",
+      "bica_branch_id": "310",
+      "name": "Biblioteca Pública Municipal de Tuineje",
+      "municipality": "Tuineje",
+      "island": "Fuerteventura",
+      "address": "Calle Eustaquio Gopar, s/n, 35629 Tuineje",
+      "phone": "928 164 356",
+      "email": "tuineje@ayuntamientotuineje.com",
+      "opening_hours": [
+        "Lunes a viernes: 16:30–20:30",
+        "Verano y Navidad: cierre por vacaciones del personal"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/fuerteventura/biblioteca-publica-municipal-de-tuineje",
+      "last_verified": "2026-09-18"
+    },
+    "FV06:311": {
+      "bica_library_id": "FV06",
+      "bica_branch_id": "311",
+      "name": "Biblioteca Pública Municipal de Gran Tarajal",
+      "municipality": "Tuineje",
+      "island": "Fuerteventura",
+      "address": "Calle Tindaya, s/n, 35620 Gran Tarajal, Tuineje",
+      "phone": "928 870 590",
+      "email": "biblioteca@tuineje.es",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–20:00",
+        "Julio y agosto: lunes a viernes, 8:00–15:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/fuerteventura/biblioteca-publica-municipal-de-gran-tarajal",
+      "last_verified": "2026-09-18"
+    },
+    "GC00:100": {
+      "bica_library_id": "GC00",
+      "bica_branch_id": "100",
+      "name": "Biblioteca Pública del Estado en Las Palmas de Gran Canaria",
+      "municipality": "Las Palmas de Gran Canaria",
+      "island": "Gran Canaria",
+      "address": "Avenida Muelle de Las Palmas, s/n, 35003 Las Palmas de Gran Canaria",
+      "phone": "928 211 540",
+      "email": "bpelpa.bibliotecas@gobiernodecanarias.org",
+      "opening_hours": [
+        "Lunes a viernes: 8:30–21:00",
+        "Sábado: 10:00–14:00 y 17:00–20:00",
+        "Domingo: 10:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/las-palmas",
+      "source_label": "Biblioteca de Canarias",
+      "last_verified": "2026-09-18"
+    },
+    "GC01:101": {
+      "bica_library_id": "GC01",
+      "bica_branch_id": "101",
+      "name": "Biblioteca Pública Municipal Alexis Ravelo",
+      "municipality": "Las Palmas de Gran Canaria",
+      "island": "Gran Canaria",
+      "address": "Avenida 8 de Marzo, s/n, Espacio Cultural Jesús Arencibia, 35018 Las Palmas de Gran Canaria",
+      "phone": "928 436 487",
+      "email": "biblioteca.ar@promocionlaspalmas.com",
+      "opening_hours": [
+        "Lunes a viernes: 9:30–13:30 y 16:30–20:30",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 9:30–13:30"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-alexis-ravelo",
+      "last_verified": "2026-09-18"
+    },
+    "GC01:102": {
+      "bica_library_id": "GC01",
+      "bica_branch_id": "102",
+      "name": "Biblioteca Pública Municipal Josefina de la Torre",
+      "municipality": "Las Palmas de Gran Canaria",
+      "island": "Gran Canaria",
+      "address": "Paseo de las Canteras, s/n, Plaza Agatha Christie, 35010 Las Palmas de Gran Canaria",
+      "phone": "928 276 371",
+      "email": "bibliotecajdt@promocionlaspalmas.com",
+      "opening_hours": [
+        "Lunes a viernes: 9:30–13:30 y 16:30–20:30",
+        "Sábado y domingo: cerrado",
+        "Julio y agosto: lunes a viernes, 9:30–13:30 y 16:30–20:30; sábado, 11:30–20:30"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-josefina-de-la-torre",
+      "last_verified": "2026-09-18"
+    },
+    "GC01:103": {
+      "bica_library_id": "GC01",
+      "bica_branch_id": "103",
+      "name": "Biblioteca Pública Municipal Pepe Dámaso",
+      "municipality": "Las Palmas de Gran Canaria",
+      "island": "Gran Canaria",
+      "address": "Plaza de Nuestra Señora de la Luz, 35009 Las Palmas de Gran Canaria",
+      "phone": "928 466 478",
+      "email": "bibliotecapd@promocionlaspalmas.com",
+      "opening_hours": [
+        "Lunes a viernes: 9:30–13:30 y 16:30–20:30",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 9:30–13:30"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-pepe-damaso",
+      "last_verified": "2026-09-18"
+    },
+    "GC01:107": {
+      "bica_library_id": "GC01",
+      "bica_branch_id": "107",
+      "name": "Biblioteca Pública Municipal Dolores Campos-Herrero",
+      "municipality": "Las Palmas de Gran Canaria",
+      "island": "Gran Canaria",
+      "address": "Calle Zaragoza (esquina Sor Simona), 35012 Las Palmas de Gran Canaria",
+      "phone": "928 206 514",
+      "email": "bibliotecadch@promocionlaspalmas.com",
+      "opening_hours": [
+        "Lunes a viernes: 9:30–13:30 y 16:30–20:30",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-dolores-campos-herrero",
+      "last_verified": "2026-09-18"
+    },
+    "GC01:108": {
+      "bica_library_id": "GC01",
+      "bica_branch_id": "108",
+      "name": "Biblioteca Pública Municipal Jane Millares Sall",
+      "municipality": "Las Palmas de Gran Canaria",
+      "island": "Gran Canaria",
+      "address": "Calle Gelu Barbu Bailarín, 19, 35220 Las Palmas de Gran Canaria",
+      "phone": "928 716 071",
+      "email": "bibliotecajm@promocionlaspalmas.com",
+      "opening_hours": [
+        "Lunes a viernes: 9:30–13:30 y 16:30–20:30",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 9:30–13:30"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-jane-millares-sall",
+      "last_verified": "2026-09-18"
+    },
+    "GC01:110": {
+      "bica_library_id": "GC01",
+      "bica_branch_id": "110",
+      "name": "Biblioteca Pública Municipal San Juan",
+      "municipality": "Las Palmas de Gran Canaria",
+      "island": "Gran Canaria",
+      "address": "Calle Batería de San Juan, 1, 35015 Las Palmas de Gran Canaria",
+      "phone": "928 311 795",
+      "email": "bibliotecasanjuan@promocionlaspalmas.com",
+      "opening_hours": [
+        "Lunes a viernes: 9:30–13:30 y 16:30–20:30",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 9:30–13:30"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-san-juan",
+      "last_verified": "2026-09-18"
+    },
+    "GC01:115": {
+      "bica_library_id": "GC01",
+      "bica_branch_id": "115",
+      "name": "Biblioteca Pública Municipal La Isleta",
+      "municipality": "Las Palmas de Gran Canaria",
+      "island": "Gran Canaria",
+      "address": "Calle La Naval, 229 A-Bajo, 35009 Las Palmas de Gran Canaria",
+      "phone": "928 448 503",
+      "email": "bibliotecaisleta@promocionlaspalmas.com",
+      "opening_hours": [
+        "Lunes a viernes: 9:30–13:30 y 16:30–20:30",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 9:30–13:30"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-la-isleta",
+      "last_verified": "2026-09-18"
+    },
+    "GC02:173": {
+      "bica_library_id": "GC02",
+      "bica_branch_id": "173",
+      "name": "Biblioteca Pública Municipal de Valsequillo \"Benito Pérez Galdós\"",
+      "municipality": "Valsequillo de Gran Canaria",
+      "island": "Gran Canaria",
+      "address": "Plaza de San Miguel, 8, 35217 Valsequillo de Gran Canaria",
+      "phone": "928 570 028",
+      "email": "biblioteca@valsequillogc.net",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–20:00",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 8:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-de-valsequillo-benito-perez-galdos",
+      "last_verified": "2026-09-18"
+    },
+    "GC03:118": {
+      "bica_library_id": "GC03",
+      "bica_branch_id": "118",
+      "name": "Biblioteca Pública Municipal de Arguineguín",
+      "municipality": "Mogán",
+      "island": "Gran Canaria",
+      "address": "Complejo Deportivo David Jiménez Silva, Avenida Alcalde Paco González, s/n, 35120 Arguineguín, Mogán",
+      "phone": "928 158 800",
+      "email": "biblioteca@mogansc.es",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–21:00",
+        "Sábado: 9:00–14:00",
+        "Domingo: cerrado",
+        "Del 1 de julio al 15 de agosto: lunes a viernes, 9:00–13:30 y 16:00–20:30"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-de-arguineguin",
+      "last_verified": "2026-09-18"
+    },
+    "GC04:119": {
+      "bica_library_id": "GC04",
+      "bica_branch_id": "119",
+      "name": "Biblioteca Pública Municipal de San Juan \"Montiano Placeres\"",
+      "municipality": "Telde",
+      "island": "Gran Canaria",
+      "address": "Calle Licenciado Calderín, 22, 35200 Telde",
+      "phone": "928 696 981",
+      "email": "bibliotecasdetelde@gmail.com",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–23:00",
+        "Sábado: 10:00–13:00",
+        "Domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-de-san-juan-montiano-placeres",
+      "last_verified": "2026-09-18"
+    },
+    "GC04:141": {
+      "bica_library_id": "GC04",
+      "bica_branch_id": "141",
+      "name": "Biblioteca Pública Saulo Torón (Arnao)",
+      "municipality": "Telde",
+      "island": "Gran Canaria",
+      "address": "Avenida del Cabildo, s/n, Parque Arnao, 35200 Telde",
+      "phone": "828 014 706",
+      "email": "bibliotecasdetelde@gmail.com",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–20:00",
+        "Sábado: 10:00–14:00"
+      ],
+      "directory_url": "https://www.telde.es/areas/ocio-cultura-y-juventud/bibliotecas/saulo-toron-arnao/",
+      "source_label": "Ayuntamiento de Telde",
+      "last_verified": "2026-09-18"
+    },
+    "GC04:153": {
+      "bica_library_id": "GC04",
+      "bica_branch_id": "153",
+      "name": "Biblioteca Pública Municipal \"María Morales\"",
+      "municipality": "Telde",
+      "island": "Gran Canaria",
+      "address": "Calle Ángel Guimerá, 2, 35220 Telde",
+      "phone": "928 683 396",
+      "email": "rremilio@eresmas.com",
+      "opening_hours": [
+        "Lunes a viernes: 15:00–21:00",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 16:00–20:30"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-maria-morales",
+      "last_verified": "2026-09-18"
+    },
+    "GC05:121": {
+      "bica_library_id": "GC05",
+      "bica_branch_id": "121",
+      "name": "Biblioteca Pública Municipal de Vega de San Mateo",
+      "municipality": "Vega de San Mateo",
+      "island": "Gran Canaria",
+      "address": "Calle del Agua, s/n, 35320 Vega de San Mateo",
+      "phone": "928 661 892",
+      "email": "biblioteca@vegadesanmateo.org",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–13:00 y 16:00–20:00",
+        "Periodos vacacionales: lunes a viernes, 9:00–13:00"
+      ],
+      "directory_url": "https://vegadesanmateo.es/instalacion/biblioteca-municipal",
+      "source_label": "Ayuntamiento de Vega de San Mateo",
+      "last_verified": "2026-09-18"
+    },
+    "GC06:122": {
+      "bica_library_id": "GC06",
+      "bica_branch_id": "122",
+      "name": "Biblioteca Pública Municipal de Moya",
+      "municipality": "Moya",
+      "island": "Gran Canaria",
+      "address": "Calle Juan Delgado, 5, 2ª planta, 35420 Moya",
+      "phone": "928 611 255 (ext. 220)",
+      "email": "biblioteca@villademoya.es",
+      "directory_url": "https://directoriobibliotecas.mcu.es/",
+      "source_label": "Directorio de Bibliotecas Españolas",
+      "last_verified": "2026-09-18"
+    },
+    "GC07:123": {
+      "bica_library_id": "GC07",
+      "bica_branch_id": "123",
+      "name": "Biblioteca Pública Municipal de Santa Brígida \"Francisco Morales Padrón\"",
+      "municipality": "Santa Brígida",
+      "island": "Gran Canaria",
+      "address": "Calle Calvario, 23, 35003 Santa Brígida",
+      "phone": "928 648 181 (ext. 0320)",
+      "email": "biblioteca@santabrigida.es",
+      "opening_hours": [
+        "Lunes: cerrado",
+        "Martes a viernes: 10:00–14:00 y 16:00–19:00",
+        "Sábado: 10:00–13:30",
+        "Domingo: cerrado"
+      ],
+      "directory_url": "https://bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-de-santa-brigida-francisco-morales-padron",
+      "last_verified": "2026-09-18"
+    },
+    "GC08:124": {
+      "bica_library_id": "GC08",
+      "bica_branch_id": "124",
+      "name": "Biblioteca Pública Municipal de Santa María de Guía \"Miguel Santiago\"",
+      "municipality": "Santa María de Guía de Gran Canaria",
+      "island": "Gran Canaria",
+      "address": "Calle Santiago Betancor Brito, 7, 35450 Santa María de Guía de Gran Canaria",
+      "phone": "928 895 477",
+      "email": "biblioteca@santamariadeguia.es",
+      "opening_hours": [
+        "Lunes a viernes: 7:30–22:00",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 8:00–20:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-de-santa-maria-de-guia-miguel-santiago",
+      "last_verified": "2026-09-18"
+    },
+    "GC10:127": {
+      "bica_library_id": "GC10",
+      "bica_branch_id": "127",
+      "name": "Biblioteca Pública Municipal Joaquín Artiles",
+      "municipality": "Agüimes",
+      "island": "Gran Canaria",
+      "address": "Calle Juan Alvarado y Saz, 55, 35260 Agüimes",
+      "phone": "928 787 677",
+      "email": "bibliotecas@aguimes.es",
+      "opening_hours": [
+        "Lunes a viernes: 16:00–21:00"
+      ],
+      "directory_url": "https://aguimes.es/bibliotecas/",
+      "source_label": "Ayuntamiento de Agüimes",
+      "last_verified": "2026-09-18"
+    },
+    "GC10:128": {
+      "bica_library_id": "GC10",
+      "bica_branch_id": "128",
+      "name": "Biblioteca Pública Municipal de Arinaga",
+      "municipality": "Agüimes",
+      "island": "Gran Canaria",
+      "address": "Avenida Polizón, 34, 35118 Arinaga, Agüimes",
+      "phone": "928 180 034",
+      "email": "bibliotecas@aguimes.es",
+      "opening_hours": [
+        "Lunes a viernes: 15:00–21:00"
+      ],
+      "directory_url": "https://aguimes.es/bibliotecas/",
+      "source_label": "Ayuntamiento de Agüimes",
+      "last_verified": "2026-09-18"
+    },
+    "GC10:129": {
+      "bica_library_id": "GC10",
+      "bica_branch_id": "129",
+      "name": "Biblioteca Pública Municipal Infantil y Juvenil Cruce de Arinaga",
+      "municipality": "Agüimes",
+      "island": "Gran Canaria",
+      "address": "Avenida de Ansite, 117, 35118 Cruce de Arinaga, Agüimes",
+      "phone": "928 180 200",
+      "email": "bibliotecas@aguimes.es",
+      "opening_hours": [
+        "Lunes a viernes: 16:00–20:00"
+      ],
+      "directory_url": "https://aguimes.es/bibliotecas/",
+      "source_label": "Ayuntamiento de Agüimes",
+      "last_verified": "2026-09-18"
+    },
+    "GC10:151": {
+      "bica_library_id": "GC10",
+      "bica_branch_id": "151",
+      "name": "Biblioteca Pública Municipal para adultos de Cruce de Arinaga",
+      "municipality": "Agüimes",
+      "island": "Gran Canaria",
+      "address": "Calle Beletén, s/n, 35118 Cruce de Arinaga, Agüimes",
+      "phone": "928 189 271",
+      "email": "bibliotecacruce@aguimes.es",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–22:00",
+        "Sábado: 9:00–13:00",
+        "Domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-para-adultos-de-cruce-de-arinaga",
+      "last_verified": "2026-09-18"
+    },
+    "GC11:130": {
+      "bica_library_id": "GC11",
+      "bica_branch_id": "130",
+      "name": "Biblioteca Pública Municipal de Arucas",
+      "municipality": "Arucas",
+      "island": "Gran Canaria",
+      "address": "Calle León y Castillo, 5, 35400 Arucas",
+      "phone": "928 633 461",
+      "email": "biblioteca@arucas.org",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–14:00 y 16:00–21:00",
+        "Sábado: 10:00–13:00",
+        "Domingo: cerrado",
+        "Agosto: lunes a viernes, 9:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-de-arucas",
+      "last_verified": "2026-09-18"
+    },
+    "GC12:132": {
+      "bica_library_id": "GC12",
+      "bica_branch_id": "132",
+      "name": "Biblioteca Central de Santa Lucía",
+      "municipality": "Santa Lucía de Tirajana",
+      "island": "Gran Canaria",
+      "address": "Calle Manuel Becerra, 28, 35110 Cruce de Sardina, Santa Lucía de Tirajana",
+      "phone": "928 759 526",
+      "email": "biblioteca@ateneosantalucia.es",
+      "opening_hours": [
+        "Lunes a viernes: 8:30–22:45",
+        "Sábado y domingo: 9:00–21:00",
+        "Verano y Navidad: lunes a viernes, 8:30–21:45"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-central-de-santa-lucia",
+      "last_verified": "2026-09-18"
+    },
+    "GC12:133": {
+      "bica_library_id": "GC12",
+      "bica_branch_id": "133",
+      "name": "Biblioteca Pública Municipal de Santa Lucía de Tirajana - El Cruce de Sardina",
+      "municipality": "Santa Lucía de Tirajana",
+      "island": "Gran Canaria",
+      "address": "Calle Primero de Mayo, 2, Parque del Cruce de Sardina, 35110 Santa Lucía de Tirajana",
+      "phone": "928 759 526",
+      "email": "biblioteca@ateneosantalucia.es",
+      "opening_hours": [
+        "Lunes a viernes: 15:00–20:00",
+        "Agosto: cerrado"
+      ],
+      "directory_url": "https://directoriobibliotecas.mcu.es/",
+      "source_label": "Directorio de Bibliotecas Españolas",
+      "last_verified": "2026-09-18"
+    },
+    "GC16:137": {
+      "bica_library_id": "GC16",
+      "bica_branch_id": "137",
+      "name": "Biblioteca Pública Municipal de Maspalomas",
+      "municipality": "San Bartolomé de Tirajana",
+      "island": "Gran Canaria",
+      "address": "Centro Cultural Maspalomas, Avenida Tejeda, 72, 35100 Maspalomas, San Bartolomé de Tirajana",
+      "phone": "928 723 400 (ext. 1815/1817/1818)",
+      "email": "biblioteca@maspalomas.com",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–21:45",
+        "Sábado y domingo, sala de estudio: 9:00–14:00 y 16:00–21:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-de-maspalomas",
+      "last_verified": "2026-09-18"
+    },
+    "GC16:138": {
+      "bica_library_id": "GC16",
+      "bica_branch_id": "138",
+      "name": "Biblioteca Pública Municipal de El Tablero",
+      "municipality": "San Bartolomé de Tirajana",
+      "island": "Gran Canaria",
+      "address": "Centro Cultural El Tablero, Calle Venezuela, s/n, 35109 El Tablero, San Bartolomé de Tirajana",
+      "phone": "928 723 400 (ext. 1820)",
+      "email": "biblioteca@maspalomas.com",
+      "opening_hours": [
+        "Lunes a viernes: 15:00–21:45",
+        "Sábado y domingo: cerrado",
+        "Agosto: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-de-el-tablero",
+      "last_verified": "2026-09-18"
+    },
+    "GC16:179": {
+      "bica_library_id": "GC16",
+      "bica_branch_id": "179",
+      "name": "Biblioteca Municipal Pancho Guerra",
+      "municipality": "San Bartolomé de Tirajana",
+      "island": "Gran Canaria",
+      "address": "Centro Cultural Pancho Guerra, Calle Santiago Cazorla, 1, 35290 Tunte, San Bartolomé de Tirajana",
+      "phone": "928 127 133",
+      "directory_url": "https://www.bibliotecaspublicas.es/maspalomas/La-Biblioteca/Localizacion-Horarios.html",
+      "source_label": "Red de Bibliotecas Públicas de San Bartolomé de Tirajana",
+      "last_verified": "2026-09-18"
+    },
+    "GC17:142": {
+      "bica_library_id": "GC17",
+      "bica_branch_id": "142",
+      "name": "Biblioteca Pública Municipal de Gáldar",
+      "municipality": "Gáldar",
+      "island": "Gran Canaria",
+      "address": "Calle Guaires, s/n, 35460 Gáldar",
+      "phone": "928 895 400",
+      "email": "biblioteca@galdar.es",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–21:00",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 8:30–20:00",
+        "Abre 12 sábados al año: 9:00–13:30"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-de-galdar",
+      "last_verified": "2026-09-18"
+    },
+    "GC19:149": {
+      "bica_library_id": "GC19",
+      "bica_branch_id": "149",
+      "name": "Biblioteca Pública Municipal \"Manuel Alemán\"",
+      "municipality": "Agaete",
+      "island": "Gran Canaria",
+      "address": "Calle Lago, 2, 35480 Agaete",
+      "phone": "928 554 428",
+      "email": "biblioteca@agaete.es",
+      "opening_hours": [
+        "Lunes: 10:00–14:00",
+        "Martes a viernes: 10:00–14:00 y 15:45–19:30",
+        "Sábado: 10:00–13:30"
+      ],
+      "directory_url": "https://agaete.es/directorio-instalaciones-municipales-cultura/biblioteca-publica-municipal-manuel-aleman",
+      "source_label": "Ayuntamiento de Agaete",
+      "last_verified": "2026-09-18"
+    },
+    "GC20:150": {
+      "bica_library_id": "GC20",
+      "bica_branch_id": "150",
+      "name": "Biblioteca Pública Municipal de Artenara",
+      "municipality": "Artenara",
+      "island": "Gran Canaria",
+      "address": "Avenida Matías Vega, 1, 35350 Artenara",
+      "phone": "928 666 117 (ext. 1)",
+      "email": "bibliotecamunicipalartenara@hotmail.com",
+      "opening_hours": [
+        "Lunes a jueves: 10:00–14:00 y 16:00–20:00",
+        "Viernes: 8:00–15:00"
+      ],
+      "directory_url": "https://www.artenara.es/portal-ciudadano/biblioteca-municipal/",
+      "source_label": "Ayuntamiento de Artenara",
+      "last_verified": "2026-09-18"
+    },
+    "GC21:152": {
+      "bica_library_id": "GC21",
+      "bica_branch_id": "152",
+      "name": "Biblioteca Insular de Gran Canaria",
+      "municipality": "Las Palmas de Gran Canaria",
+      "island": "Gran Canaria",
+      "address": "Calle Remedios, 7, 35002 Las Palmas de Gran Canaria",
+      "phone": "928 382 672",
+      "email": "bibliotecainsulargc@grancanaria.com",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–20:00",
+        "Sala de estudio y acceso a Internet: 24 horas",
+        "Julio a septiembre: 8:00–19:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-insular-de-gran-canaria",
+      "last_verified": "2026-09-18"
+    },
+    "GC32:166": {
+      "bica_library_id": "GC32",
+      "bica_branch_id": "166",
+      "name": "Biblioteca del Instituto Superior de Teología de las Islas Canarias - Sede Gran Canaria",
+      "municipality": "Las Palmas de Gran Canaria",
+      "island": "Gran Canaria",
+      "address": "Campus Universitario de Tafira, Apartado 75, Tafira Alta, 35017 Las Palmas de Gran Canaria",
+      "phone": "928 452 878",
+      "email": "biblioteca@istic.es",
+      "opening_hours": [
+        "Sala de lectura, lunes a viernes: 8:00–14:00 y 15:00–20:00",
+        "Atención a usuarios, lunes a viernes: 8:00–14:00 y 15:00–19:00",
+        "Julio y septiembre: 8:00–14:00",
+        "Agosto: cerrado"
+      ],
+      "directory_url": "https://istic.es/biblioteca/",
+      "source_label": "ISTIC",
+      "last_verified": "2026-09-18"
+    },
+    "GC41:176": {
+      "bica_library_id": "GC41",
+      "bica_branch_id": "176",
+      "name": "Biblioteca Pública Municipal de La Aldea de San Nicolás",
+      "municipality": "La Aldea de San Nicolás",
+      "island": "Gran Canaria",
+      "address": "Calle Juan del Río Ayala, 4, 35470 La Aldea de San Nicolás",
+      "phone": "928 892 158",
+      "email": "biblioteca@aytolaaldea.com",
+      "opening_hours": [
+        "Lunes a viernes: 16:00–20:00",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 17:00–20:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/gran-canaria/biblioteca-publica-municipal-de-la-aldea-de-san-nicolas",
+      "last_verified": "2026-09-18"
+    },
+    "LG00:700": {
+      "bica_library_id": "LG00",
+      "bica_branch_id": "700",
+      "name": "Biblioteca Pública Municipal de San Sebastián de La Gomera",
+      "municipality": "San Sebastián de La Gomera",
+      "island": "La Gomera",
+      "address": "Calle Real, 40, 38800 San Sebastián de La Gomera",
+      "phone": "922 871 554",
+      "email": "biblioteca@sansebastiangomera.org",
+      "opening_hours": [
+        "Lunes a viernes: 9:30–13:00 y 16:30–20:00",
+        "Sábado y domingo: cerrado",
+        "Verano: lunes a viernes, 9:00–15:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/la-gomera/biblioteca-publica-municipal-de-san-sebastian-de-la-gomera",
+      "last_verified": "2026-09-18"
+    },
+    "LP02:502": {
+      "bica_library_id": "LP02",
+      "bica_branch_id": "502",
+      "name": "Biblioteca Pública Municipal de Los Llanos de Aridane - María Nieves Pérez Acosta",
+      "municipality": "Los Llanos de Aridane",
+      "island": "La Palma",
+      "address": "Plaza de España, s/n, Casa de Cultura, 2ª planta, 38760 Los Llanos de Aridane",
+      "phone": "922 461 557",
+      "email": "biblioteca@aridane.org",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–21:00",
+        "Sábado: 9:00–14:00",
+        "Del 1 de julio al 30 de septiembre: lunes a viernes, 8:00–14:00"
+      ],
+      "directory_url": "https://directoriobibliotecas.mcu.es/dimbe.cmd?accion=detalle_biblioteca&apartado=buscador&filtro=4&ps=3800542",
+      "source_label": "Directorio de Bibliotecas Españolas",
+      "last_verified": "2026-09-18"
+    },
+    "LP05:505": {
+      "bica_library_id": "LP05",
+      "bica_branch_id": "505",
+      "name": "Biblioteca Pública Municipal de Puntallana",
+      "municipality": "Puntallana",
+      "island": "La Palma",
+      "address": "Casa de la Cultura, Calle República de Venezuela, 38715 Puntallana",
+      "phone": "922 430 200",
+      "email": "biblioteca@puntallana.es",
+      "opening_hours": [
+        "Lunes a viernes: 14:30–20:30",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 15:00–20:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/la-palma/biblioteca-publica-municipal-de-puntallana",
+      "last_verified": "2026-09-18"
+    },
+    "LP07:507": {
+      "bica_library_id": "LP07",
+      "bica_branch_id": "507",
+      "name": "Biblioteca Pública Municipal de Barlovento",
+      "municipality": "Barlovento",
+      "island": "La Palma",
+      "address": "Travesía del Casco Urbano, 7, 38726 Barlovento",
+      "phone": "671 065 304",
+      "email": "cultura@barlovento.es",
+      "opening_hours": [
+        "Lunes a jueves: 16:00–19:00",
+        "Viernes, sábado y domingo: cerrado",
+        "Septiembre: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/la-palma/biblioteca-publica-municipal-de-barlovento",
+      "last_verified": "2026-09-18"
+    },
+    "LP08:508": {
+      "bica_library_id": "LP08",
+      "bica_branch_id": "508",
+      "name": "Biblioteca Pública Municipal de Tijarafe",
+      "municipality": "Tijarafe",
+      "island": "La Palma",
+      "address": "Calle Real, 4, 38780 Tijarafe",
+      "phone": "922 490 363 / 695 822 517",
+      "email": "biblioteca@tijarafe.org",
+      "opening_hours": [
+        "Lunes a viernes: 16:00–20:00",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: 11:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/la-palma/biblioteca-publica-municipal-de-tijarafe",
+      "last_verified": "2026-09-18"
+    },
+    "LP09:509": {
+      "bica_library_id": "LP09",
+      "bica_branch_id": "509",
+      "name": "Biblioteca Pública Municipal de Tazacorte",
+      "municipality": "Tazacorte",
+      "island": "La Palma",
+      "address": "Avenida de la Constitución, bajos L4, 38770 Tazacorte",
+      "phone": "922 481 009",
+      "email": "biblioteca@tazacorte.es",
+      "opening_hours": [
+        "Lunes a jueves: 8:00–13:00 y 16:30–19:30",
+        "Viernes: 8:00–14:00",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 8:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/la-palma/biblioteca-publica-municipal-de-tazacorte",
+      "last_verified": "2026-09-18"
+    },
+    "LP10:510": {
+      "bica_library_id": "LP10",
+      "bica_branch_id": "510",
+      "name": "Biblioteca de la Casa de la Cultura de Velhoco",
+      "municipality": "Santa Cruz de La Palma",
+      "island": "La Palma",
+      "address": "Casa de la Cultura de Velhoco, Calle Velhoco, 70, 38700 Santa Cruz de La Palma",
+      "phone": "922 420 007",
+      "email": "culturapilar@santacruzdelapalma.es",
+      "opening_hours": [
+        "Lunes a viernes: 14:00–21:00",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: 9:00–12:00 y 16:00–20:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/la-palma/biblioteca-de-la-casa-de-la-cultura-de-velhoco",
+      "last_verified": "2026-09-18"
+    },
+    "LP11:513": {
+      "bica_library_id": "LP11",
+      "bica_branch_id": "513",
+      "name": "Biblioteca de la Real Sociedad Cosmológica",
+      "municipality": "Santa Cruz de La Palma",
+      "island": "La Palma",
+      "address": "Calle Van de Walle, 6, 38700 Santa Cruz de La Palma",
+      "phone": "922 414 230",
+      "email": "sociedadlacosmologica@gmail.com",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–21:00",
+        "Sábado: 9:00–14:00",
+        "Domingo: cerrado",
+        "Verano: lunes a viernes, 8:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/la-palma/biblioteca-de-la-real-sociedad-cosmologica",
+      "last_verified": "2026-09-18"
+    },
+    "LP13:515": {
+      "bica_library_id": "LP13",
+      "bica_branch_id": "515",
+      "name": "Biblioteca Pública Municipal de Puntagorda",
+      "municipality": "Puntagorda",
+      "island": "La Palma",
+      "address": "Calle Pino de la Virgen, s/n, 38789 Puntagorda",
+      "email": "bibliotecadepuntagorda@hotmail.com",
+      "opening_hours": [
+        "Lunes: 8:00–13:00 y 16:00–20:00",
+        "Martes: 16:00–20:00",
+        "Miércoles y jueves: 8:00–13:00 y 16:00–20:00",
+        "Viernes: 8:00–13:00",
+        "Sábado y domingo: cerrado",
+        "Agosto: lunes a viernes, 9:00–13:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/la-palma/biblioteca-publica-municipal-de-puntagorda",
+      "last_verified": "2026-09-18"
+    },
+    "LP14:519": {
+      "bica_library_id": "LP14",
+      "bica_branch_id": "519",
+      "name": "Biblioteca Pública Municipal de Breña Baja \"Mauro Fernández Santos\"",
+      "municipality": "Breña Baja",
+      "island": "La Palma",
+      "address": "Calle El Monacal, 55, 38712 San Antonio, Breña Baja",
+      "phone": "608 179 060",
+      "email": "biblioteca@bbaja.es",
+      "opening_hours": [
+        "Lunes a viernes: 10:00–14:00 y 17:00–21:00",
+        "Sábado: 9:00–14:00",
+        "Domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/la-palma/biblioteca-publica-municipal-de-brena-baja-mauro-fernandez-santos",
+      "last_verified": "2026-09-18"
+    },
+    "LP15:517": {
+      "bica_library_id": "LP15",
+      "bica_branch_id": "517",
+      "name": "Biblioteca Pública Municipal de Garafía \"Anselmo Pérez de Brito\"",
+      "municipality": "Villa de Garafía",
+      "island": "La Palma",
+      "address": "Calle Díaz y Suárez, s/n, 38787 Villa de Garafía",
+      "phone": "674 773 855",
+      "email": "biblioteca@garafia.org",
+      "opening_hours": [
+        "Lunes, miércoles y viernes: 14:30–20:00",
+        "Martes y jueves: 9:00–14:30",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/la-palma/biblioteca-publica-municipal-de-garafia-anselmo-perez-de-brito",
+      "last_verified": "2026-09-18"
+    },
+    "LZ00:417": {
+      "bica_library_id": "LZ00",
+      "bica_branch_id": "417",
+      "name": "Biblioteca Insular de Lanzarote",
+      "municipality": "Arrecife",
+      "island": "Lanzarote",
+      "address": "Avenida Medular, 42, 35500 Arrecife",
+      "phone": "928 810 100",
+      "email": "biblioteca@cabildodelanzarote.com",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–21:00",
+        "Sala de estudio: lunes a viernes, 21:00–23:00; fines de semana y festivos, 9:00–23:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/lanzarote/biblioteca-insular-de-lanzarote",
+      "last_verified": "2026-09-18"
+    },
+    "LZ01:401": {
+      "bica_library_id": "LZ01",
+      "bica_branch_id": "401",
+      "name": "Biblioteca Pública Central de Arrecife",
+      "municipality": "Arrecife",
+      "island": "Lanzarote",
+      "address": "Centro Cívico de Arrecife, El Forito, s/n (San Francisco Javier), 35500 Arrecife",
+      "phone": "630 706 805",
+      "email": "bibliotecacentral@arrecife.es",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–20:00",
+        "Verano y Navidad: lunes a viernes, 8:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/lanzarote/biblioteca-publica-central-de-arrecife",
+      "last_verified": "2026-09-18"
+    },
+    "LZ02:404": {
+      "bica_library_id": "LZ02",
+      "bica_branch_id": "404",
+      "name": "Biblioteca Pública Municipal de Tías",
+      "municipality": "Tías",
+      "island": "Lanzarote",
+      "address": "Calle San Antonio, 3, 35572 Tías",
+      "phone": "928 834 378",
+      "email": "biblioteca@ayuntamientodetias.es",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–21:00",
+        "Verano y Navidad: lunes a viernes, 8:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/lanzarote/biblioteca-publica-municipal-de-tias",
+      "last_verified": "2026-09-18"
+    },
+    "LZ02:405": {
+      "bica_library_id": "LZ02",
+      "bica_branch_id": "405",
+      "name": "Biblioteca Pública Municipal de Puerto del Carmen",
+      "municipality": "Tías",
+      "island": "Lanzarote",
+      "address": "Calle Bajamar, 15, 35510 Puerto del Carmen, Tías",
+      "phone": "928 513 013",
+      "email": "bibliotecapc@ayuntamientodetias.es",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–21:00",
+        "Verano y Navidad: lunes a viernes, 8:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/lanzarote/biblioteca-publica-municipal-de-puerto-del-carmen",
+      "last_verified": "2026-09-18"
+    },
+    "LZ03:406": {
+      "bica_library_id": "LZ03",
+      "bica_branch_id": "406",
+      "name": "Biblioteca Pública Municipal de Playa Honda",
+      "municipality": "San Bartolomé",
+      "island": "Lanzarote",
+      "address": "Calle Fayna, 32, 35509 Playa Honda, San Bartolomé",
+      "phone": "928 822 302",
+      "email": "ciberbiblioteca@sanbartolome.es",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–21:00",
+        "Sábado: 10:00–13:00",
+        "Verano, Navidad, Semana Santa y Carnavales: lunes a viernes, 8:00–13:30"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/lanzarote/biblioteca-publica-municipal-de-playa-honda",
+      "last_verified": "2026-09-18"
+    },
+    "LZ04:409": {
+      "bica_library_id": "LZ04",
+      "bica_branch_id": "409",
+      "name": "Biblioteca Municipal de Teguise \"Nieves Castillo Bonilla\"",
+      "municipality": "Teguise",
+      "island": "Lanzarote",
+      "address": "Plaza Clavijo y Fajardo, 10, 35530 Teguise",
+      "phone": "928 845 834",
+      "email": "biblioteca@teguise.es",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–20:00"
+      ],
+      "directory_url": "https://teguise.es/bibliotecas/",
+      "source_label": "Ayuntamiento de Teguise",
+      "last_verified": "2026-09-18"
+    },
+    "LZ04:412": {
+      "bica_library_id": "LZ04",
+      "bica_branch_id": "412",
+      "name": "Biblioteca de Tahíche",
+      "municipality": "Teguise",
+      "island": "Lanzarote",
+      "address": "Centro Sociocultural de Tahíche, 35507 Tahíche, Teguise",
+      "phone": "928 845 834",
+      "email": "biblioteca@teguise.es",
+      "directory_url": "https://teguise.es/teguise-activa-las-bibliotecas-de-sus-pueblos-con-el-proyecto-biblioviva/",
+      "source_label": "Ayuntamiento de Teguise",
+      "last_verified": "2026-09-18"
+    },
+    "LZ04:427": {
+      "bica_library_id": "LZ04",
+      "bica_branch_id": "427",
+      "name": "Biblioteca de Costa Teguise",
+      "municipality": "Teguise",
+      "island": "Lanzarote",
+      "address": "Centro Cívico de Costa Teguise, Calle La Fragata, 12, 35508 Costa Teguise",
+      "phone": "928 845 834",
+      "email": "biblioteca@teguise.es",
+      "opening_hours": [
+        "Biblioteca/espacio de lectura: lunes a viernes, 8:00–20:00",
+        "Centro Cívico: lunes a viernes, 8:00–21:00; sábado, 10:00–15:00"
+      ],
+      "directory_url": "https://teguise.es/teguise-registra-el-mayor-numero-de-prestamos-para-la-lectura-en-lanzarote-en-2023/",
+      "source_label": "Ayuntamiento de Teguise",
+      "last_verified": "2026-09-18"
+    },
+    "LZ05:413": {
+      "bica_library_id": "LZ05",
+      "bica_branch_id": "413",
+      "name": "Biblioteca Pública Municipal de Tinajo",
+      "municipality": "Tinajo",
+      "island": "Lanzarote",
+      "address": "Plaza de San Roque, 8, 35560 Tinajo",
+      "phone": "928 840 212",
+      "email": "biblioteca.tinajo@gmail.com",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–20:00",
+        "Verano y Navidad: lunes a viernes, 10:00–19:30"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/lanzarote/biblioteca-publica-municipal-de-tinajo",
+      "last_verified": "2026-09-18"
+    },
+    "LZ07:425": {
+      "bica_library_id": "LZ07",
+      "bica_branch_id": "425",
+      "name": "Biblioteca Pública Municipal de Haría \"María Luisa Perdomo Sosa\"",
+      "municipality": "Haría",
+      "island": "Lanzarote",
+      "address": "Calle La Longuera, 4, 35520 Haría",
+      "phone": "928 835 311 / 637 893 240",
+      "email": "biblioteca@ayuntamientodeharia.com",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–22:00",
+        "Sábado: 8:00–14:00",
+        "Horario especial de verano y Navidad: horario de mañana"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/lanzarote/biblioteca-publica-municipal-de-haria-maria-luisa-perdomo-sosa",
+      "status_note": "La ficha del Directorio indica cierre por obras; conviene comprobar el estado antes de desplazarse.",
+      "last_verified": "2026-09-18"
+    },
+    "TF00:200": {
+      "bica_library_id": "TF00",
+      "bica_branch_id": "200",
+      "name": "Biblioteca Pública del Estado en Santa Cruz de Tenerife",
+      "municipality": "Santa Cruz de Tenerife",
+      "island": "Tenerife",
+      "address": "Calle Comodoro Rolín, 1, 38007 Santa Cruz de Tenerife",
+      "phone": "922 479 312",
+      "email": "bpetf.bibliotecas@gobiernodecanarias.org",
+      "opening_hours": [
+        "Lunes a viernes: 8:30–20:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/santa-cruz-de-tenerife/contactanos",
+      "source_label": "Biblioteca de Canarias",
+      "last_verified": "2026-09-18"
+    },
+    "TF01:201": {
+      "bica_library_id": "TF01",
+      "bica_branch_id": "201",
+      "name": "Biblioteca Municipal Central de Santa Cruz de Tenerife (TEA)",
+      "municipality": "Santa Cruz de Tenerife",
+      "island": "Tenerife",
+      "address": "Calle Fuente Morales, s/n, Edificio TEA, Santa Cruz de Tenerife",
+      "phone": "922 849 060",
+      "email": "bibliotecamunicipalcentral@santacruzdetenerife.es",
+      "opening_hours": [
+        "Sala de estudio: todos los días, 24 horas",
+        "Servicio bibliotecario: lunes a viernes, 9:00–20:00"
+      ],
+      "directory_url": "https://www.tenerife.es/santa-cruz-de-tenerife",
+      "source_label": "Cabildo de Tenerife",
+      "last_verified": "2026-09-18"
+    },
+    "TF01:204": {
+      "bica_library_id": "TF01",
+      "bica_branch_id": "204",
+      "name": "Biblioguagua Municipal de Santa Cruz de Tenerife",
+      "municipality": "Santa Cruz de Tenerife",
+      "island": "Tenerife",
+      "address": "Calle Fuente Morales, s/n, 38003 Santa Cruz de Tenerife",
+      "phone": "922 849 060 / 609 127 422",
+      "email": "biblioguaguamunicipal@santacruzdetenerife.es",
+      "opening_hours": [
+        "Lunes a viernes: 13:30–20:30",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: 13:30–19:30"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioguagua-municipal-de-santa-cruz-de-tenerife",
+      "last_verified": "2026-09-18"
+    },
+    "TF05:208": {
+      "bica_library_id": "TF05",
+      "bica_branch_id": "208",
+      "name": "Biblioteca Pública Municipal de San Miguel de Abona",
+      "municipality": "San Miguel de Abona",
+      "island": "Tenerife",
+      "address": "Calle de la Iglesia, s/n, 38620 San Miguel de Abona",
+      "phone": "922 167 473",
+      "email": "biblioteca@sanmigueldeabona.org",
+      "opening_hours": [
+        "Lunes a viernes: 7:45–20:00",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-san-miguel-de-abona",
+      "last_verified": "2026-09-18"
+    },
+    "TF06:209": {
+      "bica_library_id": "TF06",
+      "bica_branch_id": "209",
+      "name": "Biblioteca Pública Municipal de Tegueste",
+      "municipality": "Tegueste",
+      "island": "Tenerife",
+      "address": "Centro Cultural Príncipe Felipe, Calle El Casino, 7, 2ª planta, 38280 Tegueste",
+      "phone": "922 316 128",
+      "email": "biblioteca@tegueste.org",
+      "opening_hours": [
+        "Lunes a viernes: 7:30–21:30",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 8:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-tegueste",
+      "last_verified": "2026-09-18"
+    },
+    "TF07:210": {
+      "bica_library_id": "TF07",
+      "bica_branch_id": "210",
+      "name": "Biblioteca Pública Municipal de Puerto de la Cruz \"Tomás de Iriarte\"",
+      "municipality": "Puerto de la Cruz",
+      "island": "Tenerife",
+      "address": "Calle Puerto Viejo, 11, 38400 Puerto de la Cruz",
+      "phone": "922 380 015",
+      "email": "bibliopuertodelacruz@gmail.com",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–20:30",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-puerto-de-la-cruz-tomas-de-iriarte",
+      "last_verified": "2026-09-18"
+    },
+    "TF09:213": {
+      "bica_library_id": "TF09",
+      "bica_branch_id": "213",
+      "name": "Biblioteca Municipal Adrián Alemán de Armas",
+      "municipality": "San Cristóbal de La Laguna",
+      "island": "Tenerife",
+      "address": "Calle Juan de Vera, 9, 38201 San Cristóbal de La Laguna",
+      "phone": "922 259 940",
+      "email": "bibliotecamunicipal@aytolalaguna.es",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–21:00",
+        "Verano (julio a septiembre): lunes a viernes, 9:00–20:00"
+      ],
+      "directory_url": "https://www.aytolalaguna.es/servicios/cultura/biblioteca/",
+      "source_label": "Ayuntamiento de San Cristóbal de La Laguna",
+      "last_verified": "2026-09-18"
+    },
+    "TF10:214": {
+      "bica_library_id": "TF10",
+      "bica_branch_id": "214",
+      "name": "Biblioteca Pública Municipal de La Orotava",
+      "municipality": "La Orotava",
+      "island": "Tenerife",
+      "address": "Calle Tomás Pérez, 3, 38300 La Orotava",
+      "phone": "922 335 804",
+      "email": "biblioteca@villadelaorotava.org",
+      "opening_hours": [
+        "Lunes a viernes: 8:30–21:00",
+        "Sábado: 9:00–14:00",
+        "Domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-la-orotava",
+      "last_verified": "2026-09-18"
+    },
+    "TF11:215": {
+      "bica_library_id": "TF11",
+      "bica_branch_id": "215",
+      "name": "Biblioteca Pública Municipal de Los Cristianos",
+      "municipality": "Arona",
+      "island": "Tenerife",
+      "address": "Centro Cultural de Los Cristianos, Plaza del Pescador, 1, 38650 Los Cristianos, Arona",
+      "phone": "922 757 006 (ext. 3336)",
+      "email": "sfernandez@arona.org",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–20:30",
+        "Sábado y domingo: cerrado",
+        "Sala de estudio: fines de semana y festivos, 9:00–19:30"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-los-cristianos",
+      "last_verified": "2026-09-18"
+    },
+    "TF11:217": {
+      "bica_library_id": "TF11",
+      "bica_branch_id": "217",
+      "name": "Biblioteca Arona",
+      "municipality": "Arona",
+      "island": "Tenerife",
+      "address": "CEIP Óscar Domínguez, Calle El Calvario, 20, 38640 Arona",
+      "phone": "608 641 303",
+      "email": "redbibliotecasarona@arona.org",
+      "opening_hours": [
+        "Lunes a viernes: 15:30–19:30",
+        "Actualmente figura como temporalmente cerrada"
+      ],
+      "directory_url": "https://www.bibliotecaspublicas.es/arona/Conocenos/nuestras-bibliotecas-salas-de-estudios.html",
+      "source_label": "Red de Bibliotecas Públicas de Arona",
+      "last_verified": "2026-09-18"
+    },
+    "TF11:218": {
+      "bica_library_id": "TF11",
+      "bica_branch_id": "218",
+      "name": "Biblioteca Pública Municipal de Cabo Blanco",
+      "municipality": "Arona",
+      "island": "Tenerife",
+      "address": "Centro Cívico de Cabo Blanco, Calle Vista Martín, 8, 38626 Cabo Blanco, Arona",
+      "phone": "922 720 143",
+      "email": "sfernandez@arona.org",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–20:30",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-cabo-blanco",
+      "last_verified": "2026-09-18"
+    },
+    "TF11:219": {
+      "bica_library_id": "TF11",
+      "bica_branch_id": "219",
+      "name": "Sala de Estudios El Fraile",
+      "municipality": "Arona",
+      "island": "Tenerife",
+      "address": "Centro Cívico El Fraile, Calle Salvador González Alayón, 80, 38632 El Fraile, Arona",
+      "phone": "922 761 600",
+      "email": "redbibliotecasarona@arona.org",
+      "opening_hours": [
+        "Lunes a viernes: 15:00–20:00",
+        "Actualmente figura como temporalmente cerrada"
+      ],
+      "directory_url": "https://www.bibliotecaspublicas.es/arona/Conocenos/nuestras-bibliotecas-salas-de-estudios.html",
+      "source_label": "Red de Bibliotecas Públicas de Arona",
+      "last_verified": "2026-09-18"
+    },
+    "TF11:222": {
+      "bica_library_id": "TF11",
+      "bica_branch_id": "222",
+      "name": "Sala de Estudios La Camella",
+      "municipality": "Arona",
+      "island": "Tenerife",
+      "address": "Centro Cívico de La Camella, Carretera General TF-28, 38627 La Camella, Arona",
+      "phone": "922 761 600",
+      "email": "redbibliotecasarona@arona.org",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–20:30"
+      ],
+      "directory_url": "https://www.bibliotecaspublicas.es/arona/Conocenos/nuestras-bibliotecas-salas-de-estudios.html",
+      "source_label": "Red de Bibliotecas Públicas de Arona",
+      "last_verified": "2026-09-18"
+    },
+    "TF12:223": {
+      "bica_library_id": "TF12",
+      "bica_branch_id": "223",
+      "name": "Biblioteca Pública Municipal de Granadilla de Abona",
+      "municipality": "Granadilla de Abona",
+      "island": "Tenerife",
+      "address": "Plaza González Mena, s/n, 38600 Granadilla de Abona",
+      "phone": "922 759 983",
+      "email": "bibliotecagranadilla@granadilladeabona.org",
+      "opening_hours": [
+        "Lunes, miércoles y viernes: 8:00–15:00",
+        "Martes y jueves: 13:00–20:00",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 8:00–18:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-granadilla-de-abona",
+      "last_verified": "2026-09-18"
+    },
+    "TF12:242": {
+      "bica_library_id": "TF12",
+      "bica_branch_id": "242",
+      "name": "Biblioteca Pública Municipal de San Isidro",
+      "municipality": "Granadilla de Abona",
+      "island": "Tenerife",
+      "address": "Calle Santa María de la Cabeza, 3, 38611 San Isidro, Granadilla de Abona",
+      "phone": "922 759 983",
+      "email": "bibliotecasanisidro@granadilladeabona.org",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–20:00",
+        "Sábado y domingo: cerrado",
+        "Verano, Navidad, Carnaval y Semana Santa: lunes a viernes, 8:00–19:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-san-isidro",
+      "last_verified": "2026-09-18"
+    },
+    "TF13:224": {
+      "bica_library_id": "TF13",
+      "bica_branch_id": "224",
+      "name": "Biblioteca Pública Municipal de Los Realejos \"Viera y Clavijo\"",
+      "municipality": "Los Realejos",
+      "island": "Tenerife",
+      "address": "Plaza La Unión, 1, 38410 Los Realejos",
+      "phone": "922 341 007",
+      "email": "biblioteca.viera.clavijo@losrealejos.es",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–20:00",
+        "Sábado: 9:00–18:00, solo sala de estudio",
+        "Domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-los-realejos-viera-y-clavijo",
+      "last_verified": "2026-09-18"
+    },
+    "TF14:226": {
+      "bica_library_id": "TF14",
+      "bica_branch_id": "226",
+      "name": "Biblioteca Pública Municipal de la Villa de Candelaria",
+      "municipality": "Candelaria",
+      "island": "Tenerife",
+      "address": "Calle Alcalde Juan Castellano Castellano, s/n, 38530 Candelaria",
+      "phone": "922 956 210",
+      "email": "bibliocandelaria@candelaria.es",
+      "opening_hours": [
+        "Lunes a viernes: 8:00–20:00",
+        "Sábado: 9:00–14:00",
+        "Domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-la-villa-de-candelaria",
+      "last_verified": "2026-09-18"
+    },
+    "TF14:227": {
+      "bica_library_id": "TF14",
+      "bica_branch_id": "227",
+      "name": "Biblioteca Pública Municipal de Las Caletillas",
+      "municipality": "Candelaria",
+      "island": "Tenerife",
+      "address": "Bajos Plaza del CIT, 38530 Las Caletillas, Candelaria",
+      "phone": "922 956 212",
+      "email": "bibliocaletillas@candelaria.es",
+      "opening_hours": [
+        "Lunes a viernes: 16:00–20:00",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-las-caletillas",
+      "last_verified": "2026-09-18"
+    },
+    "TF14:228": {
+      "bica_library_id": "TF14",
+      "bica_branch_id": "228",
+      "name": "Biblioteca Pública Municipal de Igueste de Candelaria",
+      "municipality": "Candelaria",
+      "island": "Tenerife",
+      "address": "Plaza de La Libertad, s/n, 38520 Igueste de Candelaria",
+      "phone": "922 505 548",
+      "email": "biblioigueste@candelaria.es",
+      "opening_hours": [
+        "Lunes a viernes: 16:00–20:00",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-igueste-de-candelaria",
+      "last_verified": "2026-09-18"
+    },
+    "TF14:231": {
+      "bica_library_id": "TF14",
+      "bica_branch_id": "231",
+      "name": "Biblioteca Pública Municipal de Araya",
+      "municipality": "Candelaria",
+      "island": "Tenerife",
+      "address": "Calle Simón Higuera Mederos, s/n, 38540 Araya, Candelaria",
+      "phone": "922 956 213",
+      "email": "biblioaraya@candelaria.es",
+      "opening_hours": [
+        "Lunes a viernes: 16:00–20:00",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-araya",
+      "last_verified": "2026-09-18"
+    },
+    "TF16:241": {
+      "bica_library_id": "TF16",
+      "bica_branch_id": "241",
+      "name": "Biblioteca Pública Municipal de Guía de Isora",
+      "municipality": "Guía de Isora",
+      "island": "Tenerife",
+      "address": "Calle del Campo, 13, 38680 Guía de Isora",
+      "phone": "922 853 089",
+      "email": "biblioteca@guiadeisora.org",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–13:00 y 15:00–20:00",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-guia-de-isora",
+      "last_verified": "2026-09-18"
+    },
+    "TF17:261": {
+      "bica_library_id": "TF17",
+      "bica_branch_id": "261",
+      "name": "Biblioteca Pública Municipal de Buenavista del Norte",
+      "municipality": "Buenavista del Norte",
+      "island": "Tenerife",
+      "address": "Plaza de los Remedios, s/n, 38480 Buenavista del Norte",
+      "phone": "922 127 865",
+      "email": "biblioteca@buenavistadelnorte.es",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–13:30 y 17:00–20:00",
+        "Sábado y domingo: cerrado",
+        "Julio y agosto: lunes, miércoles y viernes 9:00–14:00; martes y jueves 9:00–14:00 y 19:00–21:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-buenavista-del-norte",
+      "last_verified": "2026-09-18"
+    },
+    "TF18:262": {
+      "bica_library_id": "TF18",
+      "bica_branch_id": "262",
+      "name": "Biblioteca Pública Municipal de La Zarza",
+      "municipality": "Fasnia",
+      "island": "Tenerife",
+      "address": "Calle El Calvario, 4, 38579 La Zarza, Fasnia",
+      "phone": "922 530 792",
+      "email": "biblionieves@yahoo.es",
+      "opening_hours": [
+        "Lunes a viernes: 16:00–17:45",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-la-zarza",
+      "last_verified": "2026-09-18"
+    },
+    "TF19:244": {
+      "bica_library_id": "TF19",
+      "bica_branch_id": "244",
+      "name": "Biblioteca Pública Municipal de Garachico",
+      "municipality": "Garachico",
+      "island": "Tenerife",
+      "address": "Plaza de la Libertad, 1, 38450 Garachico",
+      "phone": "922 830 000 (ext. 216/288) / 922 830 340",
+      "email": "bibliotecacasco@garachico.es",
+      "opening_hours": [
+        "Lunes a viernes: 11:00–18:00",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 9:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-garachico",
+      "last_verified": "2026-09-18"
+    },
+    "TF19:245": {
+      "bica_library_id": "TF19",
+      "bica_branch_id": "245",
+      "name": "Biblioteca Pública Municipal de Genovés",
+      "municipality": "Garachico",
+      "island": "Tenerife",
+      "address": "Calle Real, 71, 38459 Genovés, Garachico",
+      "phone": "922 830 000 (ext. 216/288) / 922 830 344",
+      "email": "bibliotecagenoves@garachico.es",
+      "opening_hours": [
+        "Lunes a viernes: 15:00–19:00",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 10:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-genoves",
+      "last_verified": "2026-09-18"
+    },
+    "TF20:247": {
+      "bica_library_id": "TF20",
+      "bica_branch_id": "247",
+      "name": "Biblioteca Pública Municipal de Tabaiba",
+      "municipality": "El Rosario",
+      "island": "Tenerife",
+      "address": "Calle Francia, 2, 38190 Tabaiba, El Rosario",
+      "phone": "922 682 303",
+      "email": "bibliotecatabaiba@ayuntamientoelrosario.org",
+      "opening_hours": [
+        "Lunes, martes, miércoles y viernes: 15:00–20:30",
+        "Jueves: 8:30–14:00",
+        "Sábado y domingo: cerrado",
+        "Julio y agosto: lunes 15:00–20:30; martes a viernes 8:30–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-tabaiba",
+      "last_verified": "2026-09-18"
+    },
+    "TF22:249": {
+      "bica_library_id": "TF22",
+      "bica_branch_id": "249",
+      "name": "Biblioteca Pública Municipal de La Corujera",
+      "municipality": "Santa Úrsula",
+      "island": "Tenerife",
+      "address": "Calle Guanches, 71, 38390 La Corujera, Santa Úrsula",
+      "phone": "922 304 471",
+      "email": "bibliocorujera@aytosantaursula.com",
+      "opening_hours": [
+        "Lunes a viernes: 16:00–19:00",
+        "Sábado y domingo: cerrado",
+        "Cierre especial: agosto y primera mitad de septiembre; última semana de diciembre y primera de enero"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-la-corujera",
+      "last_verified": "2026-09-18"
+    },
+    "TF22:260": {
+      "bica_library_id": "TF22",
+      "bica_branch_id": "260",
+      "name": "Biblioteca Pública Municipal de Santa Úrsula",
+      "municipality": "Santa Úrsula",
+      "island": "Tenerife",
+      "address": "Calle Alcalde Alejo Pérez, 3, 38390 Santa Úrsula",
+      "phone": "922 304 463",
+      "email": "bibliocasco@aytosantaursula.com",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–14:00 y 16:00–20:00",
+        "Sábado y domingo: cerrado",
+        "Agosto: lunes a viernes, 9:00–14:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-santa-ursula",
+      "last_verified": "2026-09-18"
+    },
+    "TF23:250": {
+      "bica_library_id": "TF23",
+      "bica_branch_id": "250",
+      "name": "Biblioteca Pública Municipal de El Sauzal",
+      "municipality": "El Sauzal",
+      "island": "Tenerife",
+      "address": "Centro Cultural del Casco, Calle Manuel Nepomuceno, 12, 38360 El Sauzal",
+      "phone": "922 570 000 (ext. 148)",
+      "email": "biblioteca@elsauzal.es",
+      "opening_hours": [
+        "Lunes a viernes: 16:00–21:00",
+        "Sábado y domingo: cerrado",
+        "Agosto: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-el-sauzal",
+      "last_verified": "2026-09-18"
+    },
+    "TF25:252": {
+      "bica_library_id": "TF25",
+      "bica_branch_id": "252",
+      "name": "Biblioteca Pública Municipal de La Guancha",
+      "municipality": "La Guancha",
+      "island": "Tenerife",
+      "address": "Rambla Cristóbal Barrios, 5, 38440 La Guancha",
+      "phone": "922 828 002 (ext. 415)",
+      "email": "biblioteca@laguancha.es",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–13:00 y 17:00–19:00",
+        "Sábado y domingo: cerrado",
+        "Agosto y Navidad: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-la-guancha",
+      "last_verified": "2026-09-18"
+    },
+    "TF26:253": {
+      "bica_library_id": "TF26",
+      "bica_branch_id": "253",
+      "name": "Biblioteca Pública Municipal de Güímar",
+      "municipality": "Güímar",
+      "island": "Tenerife",
+      "address": "Calle Poeta Arístides Hernández Mora, s/n, 38500 Güímar",
+      "phone": "922 514 330",
+      "email": "bibliotecaguimar@gmail.com",
+      "opening_hours": [
+        "Lunes a domingo: 9:00–21:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-guimar",
+      "last_verified": "2026-09-18"
+    },
+    "TF27:254": {
+      "bica_library_id": "TF27",
+      "bica_branch_id": "254",
+      "name": "Biblioteca Pública Municipal de La Matanza de Acentejo",
+      "municipality": "La Matanza de Acentejo",
+      "island": "Tenerife",
+      "address": "Avenida Tinguaro, 17, 38370 La Matanza de Acentejo",
+      "phone": "922 577 120 (ext. 285)",
+      "email": "centrodeestudios@matanceros.es",
+      "opening_hours": [
+        "Lunes a viernes: 17:00–21:00",
+        "Sábado y domingo: cerrado",
+        "Cerrada del 31 de julio al 31 de agosto"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-la-matanza-de-acentejo",
+      "last_verified": "2026-09-18"
+    },
+    "TF29:256": {
+      "bica_library_id": "TF29",
+      "bica_branch_id": "256",
+      "name": "Biblioteca Pública Municipal de Puerto de Santiago",
+      "municipality": "Santiago del Teide",
+      "island": "Tenerife",
+      "address": "Calle Los Ángeles, 53, 38683 Puerto de Santiago, Santiago del Teide",
+      "phone": "922 861 257",
+      "email": "biblioteca.puerto@santiagodelteide.org",
+      "opening_hours": [
+        "Lunes a viernes: 15:30–20:00",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-puerto-de-santiago",
+      "last_verified": "2026-09-18"
+    },
+    "TF29:283": {
+      "bica_library_id": "TF29",
+      "bica_branch_id": "283",
+      "name": "Biblioteca Pública Municipal de Santiago del Teide",
+      "municipality": "Santiago del Teide",
+      "island": "Tenerife",
+      "address": "Calle Juan Cabeza, 5, 38680 Santiago del Teide",
+      "phone": "922 863 611",
+      "email": "biblioteca@santiagodelteide.org",
+      "opening_hours": [
+        "Lunes a viernes: 15:00–20:00",
+        "Sábado y domingo: cerrado",
+        "Verano y Navidad: lunes a viernes, 9:00–13:00"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-santiago-del-teide",
+      "last_verified": "2026-09-18"
+    },
+    "TF29:284": {
+      "bica_library_id": "TF29",
+      "bica_branch_id": "284",
+      "name": "Biblioteca Pública Municipal de Tamaimo",
+      "municipality": "Santiago del Teide",
+      "island": "Tenerife",
+      "address": "Centro Cultural Guaninfa, Avenida Coronel Gorrín, 28, 2ª planta, 38684 Tamaimo, Santiago del Teide",
+      "phone": "922 863 964",
+      "email": "biblioteca.tamaimo@santiagodelteide.org",
+      "opening_hours": [
+        "Lunes a viernes: 10:00–14:00 y 15:00–20:00",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-tamaimo",
+      "last_verified": "2026-09-18"
+    },
+    "TF30:257": {
+      "bica_library_id": "TF30",
+      "bica_branch_id": "257",
+      "name": "Biblioteca Pública Municipal de Tacoronte",
+      "municipality": "Tacoronte",
+      "island": "Tenerife",
+      "address": "Carretera General del Norte, 85, 38350 Tacoronte",
+      "phone": "922 563 213",
+      "email": "biblioteca@aytotacoronte.org",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–21:00",
+        "Sábado y domingo: cerrado"
+      ],
+      "directory_url": "https://www.bibliotecadecanarias.org/biblioteca/tenerife/biblioteca-publica-municipal-de-tacoronte",
+      "last_verified": "2026-09-18"
+    },
+    "TF32:259": {
+      "bica_library_id": "TF32",
+      "bica_branch_id": "259",
+      "name": "Biblioteca Municipal de Vilaflor",
+      "municipality": "Vilaflor de Chasna",
+      "island": "Tenerife",
+      "address": "Casa de la Cruz, Calle El Calvario, s/n, 38613 Vilaflor de Chasna",
+      "phone": "922 709 244",
+      "email": "bibliovilaflor@gmail.com",
+      "opening_hours": [
+        "Lunes a viernes: 9:00–13:00 y 16:00–20:00"
+      ],
+      "directory_url": "https://vilaflordechasna.es/cultura",
+      "source_label": "Ayuntamiento de Vilaflor de Chasna",
+      "last_verified": "2026-09-18"
+    },
+    "TF53:278": {
+      "bica_library_id": "TF53",
+      "bica_branch_id": "278",
+      "name": "Centro de Documentación de Canarias y América (CEDOCAM)",
+      "municipality": "San Cristóbal de La Laguna",
+      "island": "Tenerife",
+      "address": "Calle Anchieta, 9, 38201 San Cristóbal de La Laguna",
+      "phone": "922 266 312",
+      "email": "cedocam@museosdetenerife.org",
+      "opening_hours": [
+        "Lunes, miércoles, jueves y viernes: 8:00–15:00",
+        "Martes: 10:00–17:00",
+        "Fines de semana y festivos: cerrado"
+      ],
+      "directory_url": "https://www.museosdetenerife.org/cedocam-centro-de-documentacion-de-canarias-y-america/visitas/",
+      "source_label": "Museos de Tenerife",
+      "last_verified": "2026-09-18"
+    }
+  }
+}
