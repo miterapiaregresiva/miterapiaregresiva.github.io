@@ -10,7 +10,7 @@ URL canónica:
 /autores/{autor-slug}/libros/{libro-slug}/
 ```
 
-No usar `<base href="/">`. En páginas servidas desde el subdominio, los recursos internos del sitio se expresan desde raíz (`/assets/...`, `/autores/...`) y las anclas de la propia ficha como `#leer-online` y `#bibliotecas-canarias`.
+No usar `<base href="/">`. Las fichas se publican en miterapiaregresiva.com; los recursos internos del sitio se expresan desde raíz (`/assets/...`, `/autores/...`) y las anclas de la propia ficha como `#leer-online` y `#bibliotecas-canarias`.
 
 Breadcrumb obligatorio:
 
@@ -139,7 +139,7 @@ Cada ficha incluye:
 - portada;
 - BreadcrumbList.
 
-En staging: `<meta name="robots" content="noindex,nofollow">`. No usar meta keywords.
+En producción, sin `noindex`. No usar meta keywords.
 
 ## Coherencia
 

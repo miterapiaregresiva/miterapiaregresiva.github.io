@@ -25,7 +25,7 @@
     "9781567184853"
   ],
   "cover": {
-    "src": "/assets/images/books/michael-newton-el-viaje-de-las-almas.jpg",
+    "src": "/assets/images/books/michael-newton-el-viaje-de-las-almas.webp",
     "alt": "Portada de El viaje de las almas de Michael Newton",
     "credit_source": "Grupo Gaia · Arkano Books",
     "credit_url": "https://www.grupogaia.es/libros/el-viaje-de-las-almas/9788415292333/"
@@ -60,7 +60,7 @@
       "slug": "destino-de-las-almas",
       "author_slug": "michael-newton",
       "original_title": "Destiny of Souls",
-      "cover": "/assets/images/books/michael-newton-destino-de-las-almas.jpg",
+      "cover": "/assets/images/books/michael-newton-destino-de-las-almas.webp",
       "credit": {
         "source": "Grupo Gaia · Arkano Books",
         "url": "https://www.grupogaia.es/libros/el-destino-de-las-almas/9788496111561/"
@@ -70,7 +70,7 @@
       "title": "Life Between Lives",
       "slug": "life-between-lives",
       "author_slug": "michael-newton",
-      "cover": "/assets/images/books/michael-newton-life-between-lives.jpg",
+      "cover": "/assets/images/books/michael-newton-life-between-lives.webp",
       "credit": {
         "source": "The Nile",
         "url": "https://images.thenile.io/r1000/9780738704654.jpg"
@@ -81,7 +81,7 @@
       "slug": "memorias-de-las-almas",
       "author_slug": "michael-newton",
       "original_title": "Memories of the Afterlife: Life Between Lives Stories of Personal Transformation",
-      "cover": "/assets/images/books/michael-newton-memorias-de-las-almas.jpg",
+      "cover": "/assets/images/books/michael-newton-memorias-de-las-almas.webp",
       "credit": {
         "source": "Grupo Gaia · Arkano Books",
         "url": "https://www.grupogaia.es/libros/memorias-de-las-almas/9788417851767/"
@@ -104,7 +104,7 @@
       "title": "Exploring Reincarnation",
       "slug": "exploring-reincarnation",
       "author_slug": "hans-tendam",
-      "cover": "/assets/images/books/hans-tendam-exploring-reincarnation.jpg",
+      "cover": "/assets/images/books/hans-tendam-exploring-reincarnation.webp",
       "credit": {
         "source": "Open Library",
         "url": "https://openlibrary.org/works/OL29037657W"
