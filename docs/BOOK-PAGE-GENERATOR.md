@@ -74,3 +74,19 @@ Responsabilidades:
 7. Solo entonces retirar HTML manual redundante.
 
 No ejecutar una migración masiva antes del paso 3.
+
+## Construcción completa
+
+Después de cambiar cualquier dato de `data/book-pages/`:
+
+```bash
+node scripts/build.mjs
+```
+
+Ejecuta, en este orden:
+
+1. `scripts/generate-book-pages.mjs --all`: las fichas de libro.
+2. `scripts/generate-library.mjs`: la página de la Biblioteca, con estantes por autor, temas (campo `topics` de cada ficha) e índice A–Z.
+3. `scripts/seo.mjs`: etiquetas Open Graph y Twitter de todas las páginas, y `sitemap.xml` con la fecha de última modificación según git.
+
+El workflow diario de RED BICA ejecuta `build.mjs` cuando cambia la disponibilidad, para que el resumen de préstamo del HTML no quede desfasado.

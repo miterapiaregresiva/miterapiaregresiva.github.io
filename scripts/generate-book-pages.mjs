@@ -71,6 +71,31 @@ function loanSummary(availability, workSlug, title) {
   };
 }
 
+// Título para buscadores: la opción más completa que quepa en 65 caracteres,
+// que es lo que Google suele mostrar sin cortar.
+function pageTitle(title, authors, firstAuthor, hasLoan) {
+  const suffix = hasLoan ? ' | Préstamo en Canarias' : ' | Mi Terapia Regresiva';
+  const options = [`${title}, de ${authors}${suffix}`, `${title}, de ${firstAuthor}${suffix}`, `${title}, de ${firstAuthor}`, `${title}${suffix}`, title];
+  return options.find(t => t.length <= 65) || title;
+}
+
+// Descripción de 70–160 caracteres: la más completa que quepa.
+function metaDescription(title, authors, firstAuthor, hasLoan, hasArchive) {
+  const what = [
+    'de qué trata',
+    hasLoan ? 'en qué bibliotecas públicas de Canarias puedes pedirlo prestado' : '',
+    hasArchive ? 'cómo leerlo online' : '',
+    hasLoan ? '' : 'dónde comprarlo'
+  ].filter(Boolean);
+  const list = what.length > 1 ? `${what.slice(0, -1).join(', ')} y ${what.at(-1)}` : what[0];
+  const options = [
+    `${title}, de ${authors}: ${list}.`,
+    `${title}, de ${firstAuthor}: ${list}.`,
+    `${title}: ${list}.`
+  ];
+  return options.find(d => d.length <= 160) || options.at(-1);
+}
+
 function creditLine(source, url) {
   if (!source) return '';
   return url
@@ -197,8 +222,8 @@ for (const input of inputs) {
     ABOUT: data.about.map(x => `<p>${esc(x)}</p>`).join(''), BRIDGE: bridge,
     LOAN_BLOCK: loanBlock, MORE_OPTIONS: (onlineBlock || purchaseBlock) ? `<div class="book-more-options">${onlineBlock}${purchaseBlock}</div>` : '',
     RELATED: related, JSON_LD: jsonLd, CANONICAL: canonical,
-    DESCRIPTION: esc(data.meta_description || `${title}, de ${authorsDisplay}: de qué trata${hasLoan ? ', en qué bibliotecas de Canarias puedes pedirlo prestado' : ''}${hasArchive ? ' y cómo leerlo online' : ''}.`),
-    PAGE_TITLE: esc(`${title}, de ${authorsDisplay}${hasLoan ? ' | Préstamo en bibliotecas de Canarias' : ' | Mi Terapia Regresiva'}`),
+    DESCRIPTION: esc(data.meta_description || metaDescription(title, authorsDisplay, author.name, hasLoan, hasArchive)),
+    PAGE_TITLE: esc(pageTitle(title, authorsDisplay, author.name, hasLoan)),
     AVAILABILITY_SOURCE: esc(hasLoan ? availabilitySource : ''), WORK_SLUG: esc(data.work_slug)
   };
   // Jekyll procesa las fichas (para incluir el pie común): ningún dato puede
