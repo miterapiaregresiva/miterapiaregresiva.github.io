@@ -201,6 +201,11 @@ for (const input of inputs) {
     PAGE_TITLE: esc(`${title}, de ${authorsDisplay}${hasLoan ? ' | Préstamo en bibliotecas de Canarias' : ' | Mi Terapia Regresiva'}`),
     AVAILABILITY_SOURCE: esc(hasLoan ? availabilitySource : ''), WORK_SLUG: esc(data.work_slug)
   };
+  // Jekyll procesa las fichas (para incluir el pie común): ningún dato puede
+  // contener sintaxis Liquid, o GitHub Pages la interpretaría.
+  for (const [k, v] of Object.entries(values)) {
+    if (/{{|{%/.test(v)) throw new Error(`${input}: el campo ${k} contiene «{{» o «{%», que Jekyll interpretaría.`);
+  }
   let html = template;
   for (const [k, v] of Object.entries(values)) html = html.split(`{{${k}}}`).join(v);
   if (/{{[A-Z0-9_]+}}/.test(html)) throw new Error(`${input}: la plantilla contiene variables sin resolver.`);

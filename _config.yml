@@ -2,3 +2,6 @@
 exclude:
   - PRODUCT.md
   - DESIGN.md
+  # La plantilla lleva front matter y Jekyll la publicaría como página.
+  - templates/
+  - scripts/
