@@ -5,3 +5,5 @@ exclude:
   # La plantilla lleva front matter y Jekyll la publicaría como página.
   - templates/
   - scripts/
+  # Documentación interna; sus ejemplos de Liquid no deben procesarse.
+  - docs/
