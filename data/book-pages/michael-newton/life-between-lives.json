@@ -23,10 +23,10 @@
     "9780738704654"
   ],
   "cover": {
-    "src": "https://dynamic.indigoimages.ca/v1/books/books/0738704652/1.jpg",
+    "src": "/assets/images/books/michael-newton-life-between-lives.jpg",
     "alt": "Portada de Life Between Lives de Michael Newton",
-    "credit_source": "Llewellyn",
-    "credit_url": "https://www.llewellyn.com/product.php?ean=9780738704654"
+    "credit_source": "Open Library",
+    "credit_url": "https://openlibrary.org/books/OL7911356M"
   },
   "archive_copies": [
     {
@@ -51,7 +51,7 @@
       "title": "El viaje de las almas",
       "slug": "el-viaje-de-las-almas",
       "original_title": "Journey of Souls",
-      "cover": "https://www.grupogaia.es/media/img/portadas/2023/6/29/9788415292333.jpg",
+      "cover": "/assets/images/books/michael-newton-el-viaje-de-las-almas.jpg",
       "credit": {
         "source": "Grupo Gaia · Arkano Books",
         "url": "https://www.grupogaia.es/libros/el-viaje-de-las-almas/9788415292333/"
@@ -61,7 +61,7 @@
       "title": "El destino de las almas",
       "slug": "destino-de-las-almas",
       "original_title": "Destiny of Souls",
-      "cover": "https://www.grupogaia.es/media/img/portadas/2026/7/17/9788496111561.jpg",
+      "cover": "/assets/images/books/michael-newton-destino-de-las-almas.jpg",
       "credit": {
         "source": "Grupo Gaia · Arkano Books",
         "url": "https://www.grupogaia.es/libros/el-destino-de-las-almas/9788496111561/"
@@ -71,7 +71,7 @@
       "title": "Memorias de las almas",
       "slug": "memorias-de-las-almas",
       "original_title": "Memories of the Afterlife: Life Between Lives Stories of Personal Transformation",
-      "cover": "https://www.grupogaia.es/media/img/portadas/2022/5/12/9788417851767.jpg",
+      "cover": "/assets/images/books/michael-newton-memorias-de-las-almas.jpg",
       "credit": {
         "source": "Grupo Gaia · Arkano Books",
         "url": "https://www.grupogaia.es/libros/memorias-de-las-almas/9788417851767/"
@@ -84,7 +84,7 @@
       "slug": "muchas-vidas-muchos-maestros",
       "original_title": "Many Lives, Many Masters",
       "author_slug": "brian-weiss",
-      "cover": "https://www.penguinlibros.com/es/2638748-thickbox_default/muchas-vidas-muchos-maestros.webp",
+      "cover": "/assets/images/books/brian-weiss-muchas-vidas-muchos-maestros.webp",
       "credit": {
         "source": "Penguin Libros",
         "url": "https://www.penguinlibros.com/es/libros-de-espiritualidad/16413-ebook-muchas-vidas-muchos-maestros-9788466645843"
@@ -95,7 +95,7 @@
       "slug": "a-traves-del-tiempo",
       "original_title": "Through Time Into Healing",
       "author_slug": "brian-weiss",
-      "cover": "https://www.penguinlibros.com/es/2322304-thickbox_default/a-traves-del-tiempo.webp",
+      "cover": "/assets/images/books/brian-weiss-a-traves-del-tiempo.webp",
       "credit": {
         "source": "Penguin Libros",
         "url": "https://www.penguinlibros.com/es/2322304-thickbox_default/a-traves-del-tiempo.webp"
@@ -106,7 +106,7 @@
       "slug": "lazos-de-amor",
       "original_title": "Only Love Is Real",
       "author_slug": "brian-weiss",
-      "cover": "https://www.penguinlibros.com/es/1999383-thickbox_default/lazos-de-amor.webp",
+      "cover": "/assets/images/books/brian-weiss-lazos-de-amor.webp",
       "credit": {
         "source": "Penguin Libros",
         "url": "https://www.penguinlibros.com/es/1999383-thickbox_default/lazos-de-amor.webp"
@@ -117,7 +117,7 @@
       "slug": "los-mensajes-de-los-sabios",
       "original_title": "Messages from the Masters",
       "author_slug": "brian-weiss",
-      "cover": "https://www.penguinlibros.com/es/1981454-thickbox_default/los-mensajes-de-los-sabios.webp",
+      "cover": "/assets/images/books/brian-weiss-los-mensajes-de-los-sabios.webp",
       "credit": {
         "source": "Penguin Libros",
         "url": "https://www.penguinlibros.com/es/libros-de-filosofia/8367-libro-los-mensajes-de-los-sabios-9788490708323"
