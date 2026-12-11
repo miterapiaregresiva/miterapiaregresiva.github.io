@@ -62,17 +62,12 @@ const jsonLd = JSON.stringify({
         '@type': 'ItemList', numberOfItems: books.length,
         itemListElement: sorted.map((d, i) => ({ '@type': 'ListItem', position: i + 1, url: `${SITE}${url(d)}`, name: d.title }))
       }
-    },
-    {
-      '@type': 'BreadcrumbList', itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${SITE}/` },
-        { '@type': 'ListItem', position: 2, name: 'Biblioteca', item: `${SITE}/biblioteca-de-terapia-regresiva/` }
-      ]
     }
+    // El BreadcrumbList lo genera _includes/migas.html.
   ]
 }).replace(/</g, '\\u003c');
 
-const values = { DESCRIPTION: esc(description), JSON_LD: jsonLd, COUNT: esc(count), AUTHORS_VIEW: authorsView, TOPICS_VIEW: topicsView, AZ_VIEW: azView };
+const values = { MIGAS: JSON.stringify('Biblioteca'), DESCRIPTION: esc(description), JSON_LD: jsonLd, COUNT: esc(count), AUTHORS_VIEW: authorsView, TOPICS_VIEW: topicsView, AZ_VIEW: azView };
 for (const [k, v] of Object.entries(values)) if (/{{|{%/.test(v)) throw new Error(`${k} contiene sintaxis Liquid.`);
 let html = await readFile(resolve(ROOT, 'templates/library.html'), 'utf8');
 for (const [k, v] of Object.entries(values)) html = html.split(`{{${k}}}`).join(v);

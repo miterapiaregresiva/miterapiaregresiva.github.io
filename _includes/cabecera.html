@@ -1,0 +1,16 @@
+{%- comment -%}
+Cabecera común. Marca la página actual con aria-current="page" y, dentro de
+una sección (un artículo, un autor o un libro), el enlace de la sección con
+aria-current="true". Rutas absolutas: sirven con y sin <base href="/">.
+{%- endcomment -%}
+{%- assign u = page.url -%}
+{%- assign seccion = "" -%}
+{%- assign inicio = u | slice: 0, 10 -%}
+{%- if inicio == "/articulos" -%}{%- assign seccion = "/articulos/" -%}{%- endif -%}
+{%- assign inicio = u | slice: 0, 9 -%}
+{%- if inicio == "/autores/" -%}{%- assign seccion = "/biblioteca-de-terapia-regresiva/" -%}{%- endif -%}
+<header class="site-header"><div class="nav"><a class="brand brand-lockup" href="/" aria-label="Mi Terapia Regresiva, inicio"><img class="brand-symbol" src="/assets/images/branding/mi-terapia-regresiva-simbolo.svg" alt="" width="68" height="68"><span class="brand-copy"><span class="brand-domain"><strong>miterapiaregresiva</strong><span class="domain-tld">.com</span></span><span class="brand-tagline">Explora tu historia. Comprende tu presente.</span><span class="brand-service">Terapia regresiva en Tenerife</span></span></a><nav class="menu" aria-label="Principal">
+{%- for item in site.data.menu -%}
+<a href="{{ item.url }}"{% if u == item.url %} aria-current="page"{% elsif seccion == item.url %} aria-current="true"{% endif %}>{{ item.texto }}</a>
+{%- endfor -%}
+</nav></div></header>

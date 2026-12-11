@@ -1,0 +1,15 @@
+# Menú principal, en orden. Lo usa _includes/cabecera.html.
+- texto: Terapia regresiva
+  url: /terapia-regresiva/
+- texto: Cómo trabajo
+  url: /como-trabajo/
+- texto: Sobre mí
+  url: /sobre-mi/
+- texto: Preguntas frecuentes
+  url: /preguntas-frecuentes/
+- texto: Artículos
+  url: /articulos/
+- texto: Biblioteca
+  url: /biblioteca-de-terapia-regresiva/
+- texto: Contacto
+  url: /contacto/
