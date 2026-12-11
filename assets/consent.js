@@ -73,7 +73,7 @@
   const ensureStyles=()=>{
     if(document.getElementById('mtr-consent-css')||document.querySelector('link[href*="consent.css"]'))return;
     const l=document.createElement('link');
-    l.id='mtr-consent-css';l.rel='stylesheet';l.href='/assets/consent.css?v=20261211-1';
+    l.id='mtr-consent-css';l.rel='stylesheet';l.href='/assets/consent.css?v=20261211-2';
     document.head.appendChild(l);
   };
 
@@ -81,6 +81,7 @@
   let opener=null;
   const closeBanner=()=>{
     banner?.remove();banner=null;
+    document.documentElement.classList.remove('consent-banner-open');
     if(opener&&document.contains(opener))opener.focus();
     opener=null;
   };
@@ -113,6 +114,7 @@
     });
     banner.addEventListener('keydown',e=>{if(e.key==='Escape'&&read())closeBanner()});
     document.body.appendChild(banner);
+    document.documentElement.classList.add('consent-banner-open');
     if(fromUser)banner.querySelector('button')?.focus();
   };
 
@@ -140,12 +142,25 @@
     legal.append(' · ',b);
   };
 
+  // Botón flotante abajo a la izquierda (WhatsApp ocupa la derecha).
+  const COOKIE_ICON='<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.3A9 9 0 1 1 11.7 3a3 3 0 0 0 3.8 3.8 3 3 0 0 0 3.8 3.8c.5.6 1.1 1.2 1.7 1.7z"/><circle cx="8.5" cy="9.5" r=".9" fill="currentColor"/><circle cx="8" cy="15" r=".9" fill="currentColor"/><circle cx="13" cy="13" r=".9" fill="currentColor"/><circle cx="15.5" cy="17" r=".9" fill="currentColor"/></svg>';
+  const addFloatingButton=()=>{
+    if(document.querySelector('.consent-float'))return;
+    const b=document.createElement('button');
+    b.type='button';b.className='consent-open consent-float';
+    b.setAttribute('aria-label','Configurar cookies');
+    b.innerHTML=`${COOKIE_ICON}<span class="consent-float-label" aria-hidden="true">Configurar cookies</span>`;
+    document.body.appendChild(b);
+  };
+
   document.addEventListener('click',e=>{
     if(e.target.closest('.consent-open')){e.preventDefault();showBanner(true)}
   });
 
   const init=()=>{
+    ensureStyles();
     addFooterLink();
+    addFloatingButton();
     updateStatus();
     const state=read();
     if(state==='granted')grant();
