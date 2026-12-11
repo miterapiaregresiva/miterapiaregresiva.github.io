@@ -13,7 +13,7 @@ import { execFileSync } from 'node:child_process';
 
 const ROOT = resolve(process.cwd());
 const SITE = 'https://miterapiaregresiva.com';
-const DEFAULT_IMAGE = { src: '/assets/images/social/mi-terapia-regresiva-compartir.jpg', width: 1200, height: 630, alt: 'Mi Terapia Regresiva: terapia regresiva en Tenerife' };
+const DEFAULT_IMAGE = { src: '/assets/images/social/mi-terapia-regresiva-compartir.jpg', width: 1200, height: 630, alt: 'Mi Terapia Regresiva: terapia regresiva presencial en Tenerife' };
 const FALLBACK_COVER = '/assets/images/books/portada-no-disponible.webp';
 const SKIP_DIRS = new Set(['.git', '.github', '_includes', 'templates', 'scripts', 'data', 'assets', 'node_modules', '.impeccable', 'docs']);
 
