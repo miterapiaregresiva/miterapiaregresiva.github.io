@@ -1,0 +1,39 @@
+{%- comment -%}
+Migas de pan a partir de la URL de la página, y su BreadcrumbList para
+buscadores, desde la misma fuente para que nunca difieran.
+
+- La etiqueta de cada nivel es el campo `migas` del front matter de su
+  página. Un nivel sin página (o sin `migas`) se omite.
+- /autores/ cuelga de la Biblioteca, aunque su URL no lo diga.
+- Sin `migas` en la página actual (la portada, la 404) no se pinta nada.
+{%- endcomment -%}
+{%- if page.migas and page.url != "/" -%}
+{%- assign sitio = "https://miterapiaregresiva.com" -%}
+{%- capture enlaces -%}<a href="/">Inicio</a>{%- endcapture -%}
+{%- capture lista -%}{"@type":"ListItem","position":1,"name":"Inicio","item":"{{ sitio }}/"}{%- endcapture -%}
+{%- assign posicion = 1 -%}
+{%- assign partes = page.url | split: "/" -%}
+{%- assign ruta = "/" -%}
+{%- for parte in partes -%}
+{%- if parte == "" -%}{%- continue -%}{%- endif -%}
+{%- if ruta == "/" and parte == "autores" -%}
+{%- assign padre = site.pages | where: "url", "/biblioteca-de-terapia-regresiva/" | first -%}
+{%- if padre.migas -%}
+{%- assign posicion = posicion | plus: 1 -%}
+{%- capture enlaces -%}{{ enlaces }} → <a href="{{ padre.url }}">{{ padre.migas | escape }}</a>{%- endcapture -%}
+{%- capture lista -%}{{ lista }},{"@type":"ListItem","position":{{ posicion }},"name":{{ padre.migas | jsonify }},"item":"{{ sitio }}{{ padre.url }}"}{%- endcapture -%}
+{%- endif -%}
+{%- endif -%}
+{%- assign ruta = ruta | append: parte | append: "/" -%}
+{%- if ruta == page.url -%}{%- break -%}{%- endif -%}
+{%- assign padre = site.pages | where: "url", ruta | first -%}
+{%- if padre.migas -%}
+{%- assign posicion = posicion | plus: 1 -%}
+{%- capture enlaces -%}{{ enlaces }} → <a href="{{ padre.url }}">{{ padre.migas | escape }}</a>{%- endcapture -%}
+{%- capture lista -%}{{ lista }},{"@type":"ListItem","position":{{ posicion }},"name":{{ padre.migas | jsonify }},"item":"{{ sitio }}{{ padre.url }}"}{%- endcapture -%}
+{%- endif -%}
+{%- endfor -%}
+{%- assign posicion = posicion | plus: 1 -%}
+<nav class="breadcrumbs" aria-label="Migas de pan">{{ enlaces }} → <span aria-current="page">{{ page.migas | escape }}</span></nav>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{{ lista }},{"@type":"ListItem","position":{{ posicion }},"name":{{ page.migas | jsonify }},"item":"{{ sitio }}{{ page.url }}"}]}</script>
+{%- endif -%}

@@ -210,12 +210,13 @@ for (const input of inputs) {
     author: data.authors.map(x => ({'@type':'Person', name:x.name, ...(x.slug ? {url:`${SITE}/autores/${x.slug}/`} : {})})),
     inLanguage: data.languages || ['es'],
     ...(data.primary_isbn ? {isbn: data.primary_isbn} : {}),
-    ...(hasCover ? {image: coverSrc} : {})
+    ...(hasCover ? {image: `${SITE}${coverSrc}`} : {})
   };
-  const crumbs = [['Inicio', `${SITE}/`], ['Biblioteca', `${SITE}/biblioteca-de-terapia-regresiva/`], ['Autores', `${SITE}/autores/`], [author.name, `${SITE}/autores/${authorSlug}/`], [title, canonical]];
-  const jsonLd = JSON.stringify({'@context':'https://schema.org', '@graph':[bookLd, {'@type':'BreadcrumbList', itemListElement: crumbs.map(([name, item], i) => ({'@type':'ListItem', position:i+1, name, item}))}]}).replace(/</g, '\\u003c');
+  // El BreadcrumbList lo genera _includes/migas.html a partir de la URL.
+  const jsonLd = JSON.stringify({'@context':'https://schema.org', ...bookLd}).replace(/</g, '\\u003c');
 
   const values = {
+    MIGAS: JSON.stringify(title),
     TITLE: esc(title), AUTHOR: esc(author.name), AUTHORS_DISPLAY: esc(authorsDisplay), AUTHORS_LINKED: authorsLinked, AUTHOR_SLUG: esc(authorSlug),
     ORIGINAL_LINE: hasOriginal ? `<p class="book-original">Título original: <em>${esc(data.original_title)}</em></p>` : '',
     LEAD: esc(data.lead), COVER_BLOCK: coverBlock, HERO_ACTIONS: heroActions ? `<div class="actions">${heroActions}</div>` : '', EDITION_DETAILS: editionDetails,
