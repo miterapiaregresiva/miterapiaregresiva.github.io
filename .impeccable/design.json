@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T00:00:00Z",
+  "title": "Design System: Mi Terapia Regresiva",
+  "extensions": {
+    "colorMeta": {
+      "amatista": { "role": "primary", "displayName": "Amatista", "canonical": "#6b3f78", "tonalRamp": ["#2a1630", "#3d2045", "#4d2958", "#6b3f78", "#8a5e98", "#ad8bba", "#d6c5dc", "#f4eef6"] },
+      "amatista-oscura": { "role": "primary", "displayName": "Amatista oscura", "canonical": "#4d2958" },
+      "amatista-velo": { "role": "primary", "displayName": "Velo amatista", "canonical": "#eee4f1" },
+      "amatista-foco": { "role": "primary", "displayName": "Amatista foco", "canonical": "#9a5caf" },
+      "lavanda-alba": { "role": "neutral", "displayName": "Lavanda alba", "canonical": "#fbf9fc" },
+      "lavanda-bruma": { "role": "neutral", "displayName": "Bruma lavanda", "canonical": "#f4eef6" },
+      "lavanda-pie": { "role": "neutral", "displayName": "Lavanda de pie", "canonical": "#f6f1f7" },
+      "blanco": { "role": "neutral", "displayName": "Blanco", "canonical": "#ffffff" },
+      "tinta": { "role": "neutral", "displayName": "Tinta", "canonical": "#241f25", "tonalRamp": ["#241f25", "#3f393f", "#474047", "#514b52", "#625963", "#8a818b", "#d9cfdd", "#fbf9fc"] },
+      "tinta-suave": { "role": "neutral", "displayName": "Tinta suave", "canonical": "#474047" },
+      "ceniza": { "role": "neutral", "displayName": "Ceniza", "canonical": "#625963" },
+      "ceniza-lockup": { "role": "neutral", "displayName": "Ceniza del lockup", "canonical": "#514b52" },
+      "linea": { "role": "neutral", "displayName": "Línea", "canonical": "#d9cfdd" },
+      "whatsapp": { "role": "functional", "displayName": "Verde WhatsApp", "canonical": "#167d3f" },
+      "whatsapp-hover": { "role": "functional", "displayName": "Verde WhatsApp hover", "canonical": "#0e6b37" }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Solo el titular del hero." },
+      "display-accent": { "displayName": "Acento del display", "purpose": "Palabra en <em> dentro del titular del hero, en Georgia." },
+      "headline": { "displayName": "Headline", "purpose": "Títulos h2 de sección y de prosa." },
+      "title": { "displayName": "Title", "purpose": "Títulos de tarjeta." },
+      "lead": { "displayName": "Lead", "purpose": "Entradilla bajo el titular." },
+      "body": { "displayName": "Body", "purpose": "Texto de lectura." },
+      "eyebrow": { "displayName": "Eyebrow", "purpose": "Antetítulo en mayúsculas sobre el titular." },
+      "label": { "displayName": "Label", "purpose": "Etiquetas, metadatos y migas de pan." }
+    },
+    "shadows": [
+      { "name": "dusk-high", "value": "0 18px 42px rgba(55,34,63,.10)", "purpose": "Imágenes de hero, retratos de autor y paneles destacados." },
+      { "name": "dusk-low", "value": "0 9px 26px rgba(55,34,63,.05)", "purpose": "Tarjetas." },
+      { "name": "dusk-banner", "value": "0 18px 42px rgba(55,34,63,.18)", "purpose": "Banner de cookies." },
+      { "name": "dusk-float", "value": "0 10px 26px rgba(55,34,63,.18)", "purpose": "Botón flotante de cookies." },
+      { "name": "dusk-tip", "value": "0 8px 22px rgba(55,34,63,.12)", "purpose": "Burbujas de ayuda de los botones flotantes." },
+      { "name": "whatsapp", "value": "0 12px 30px rgba(24,93,50,.28)", "purpose": "Botón flotante de WhatsApp." }
+    ],
+    "motion": [
+      { "name": "skip-link", "value": "transform .15s ease", "purpose": "Aparición del enlace Saltar al contenido." },
+      { "name": "tip-fade", "value": "opacity .15s ease", "purpose": "Burbujas de ayuda." },
+      { "name": "wa-pop", "value": ".45s ease-out", "purpose": "Entrada del botón de WhatsApp." },
+      { "name": "wa-pulse", "value": "1.7s ease-in-out 1.5s, 2 veces", "purpose": "Latido del botón de WhatsApp." }
+    ],
+    "breakpoints": [
+      { "name": "xs", "value": "520px" },
+      { "name": "sm", "value": "700px" },
+      { "name": "md", "value": "900px" },
+      { "name": "lg", "value": "1110px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón primario",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acción principal, como Contacta conmigo.",
+      "html": "<a class=\"ds-btn ds-btn-primary\" href=\"#\">Contacta conmigo</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.72rem 1.05rem;border-radius:999px;border:1.5px solid #6b3f78;font:600 1rem/1.7 system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;text-decoration:none}.ds-btn-primary{background:#6b3f78;color:#fff}.ds-btn-primary:hover{background:#4d2958}.ds-btn-primary:active{background:#4d2958}.ds-btn:focus-visible{outline:3px solid #9a5caf;outline-offset:4px}"
+    },
+    {
+      "name": "Botón secundario",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Acción secundaria, como Conoce cómo trabajo.",
+      "html": "<a class=\"ds-btn ds-btn-secondary\" href=\"#\">Conoce cómo trabajo</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:.72rem 1.05rem;border-radius:999px;border:1.5px solid #6b3f78;font:600 1rem/1.7 system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;text-decoration:none}.ds-btn-secondary{background:#fff;color:#4d2958}.ds-btn-secondary:hover,.ds-btn-secondary:active{background:#eee4f1}.ds-btn:focus-visible{outline:3px solid #9a5caf;outline-offset:4px}"
+    },
+    {
+      "name": "Enlace de menú",
+      "kind": "nav",
+      "refersTo": "menu-link",
+      "description": "Enlaces de navegación en píldora; el activo usa velo amatista.",
+      "html": "<nav class=\"ds-menu\"><a href=\"#\">Terapia regresiva</a><a href=\"#\" aria-current=\"page\">Cómo trabajo</a><a href=\"#\">Contacto</a></nav>",
+      "css": ".ds-menu{display:flex;gap:.25rem;flex-wrap:wrap;font-family:system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif}.ds-menu a{display:flex;align-items:center;min-height:44px;padding:.55rem .7rem;border-radius:999px;text-decoration:none;color:#241f25;font-size:.94rem}.ds-menu a:hover,.ds-menu a[aria-current=page]{background:#eee4f1;color:#4d2958}.ds-menu a:focus-visible{outline:3px solid #9a5caf;outline-offset:4px}.ds-menu a:active{background:#eee4f1}"
+    },
+    {
+      "name": "Tarjeta",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Tarjeta blanca de 30px para contenidos destacados.",
+      "html": "<article class=\"ds-card\"><h3>¿Qué es la terapia regresiva?</h3><p>La regresión se utiliza como herramienta para acceder a recuerdos y emociones del pasado.</p><a class=\"ds-card-link\" href=\"#\">Leer más</a></article>",
+      "css": ".ds-card{background:#fff;border:1px solid #d9cfdd;border-radius:30px;padding:1.4rem;box-shadow:0 9px 26px rgba(55,34,63,.05);color:#241f25;font:1rem/1.7 system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;max-width:360px}.ds-card h3{margin:.1rem 0 .65rem;font-size:1.18rem;line-height:1.2}.ds-card-link{color:#4d2958;text-underline-offset:.18em}.ds-card-link:hover{text-decoration-thickness:.13em}.ds-card-link:focus-visible{outline:3px solid #9a5caf;outline-offset:4px;border-radius:.25rem}.ds-card-link:active{color:#6b3f78}"
+    },
+    {
+      "name": "Nota",
+      "kind": "custom",
+      "refersTo": "note",
+      "description": "Aviso con borde izquierdo amatista.",
+      "html": "<div class=\"ds-note\">Este acompañamiento no sustituye la atención médica, psicológica o psiquiátrica.</div>",
+      "css": ".ds-note{padding:1.1rem 1.25rem;border:1px solid #d6c5dc;border-left:5px solid #6b3f78;border-radius:0 18px 18px 0;background:#eee4f1;color:#241f25;font:1rem/1.7 system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif}"
+    },
+    {
+      "name": "Pregunta frecuente",
+      "kind": "custom",
+      "refersTo": "faq-item",
+      "description": "Acordeón details de 18px.",
+      "html": "<details class=\"ds-faq\"><summary>¿Se pierde el control durante la regresión?</summary><p>No. Mantienes la conciencia y puedes hablar, escuchar y expresar lo que estás experimentando.</p></details>",
+      "css": ".ds-faq{background:#fff;border:1px solid #d9cfdd;border-radius:18px;overflow:hidden;color:#241f25;font:1rem/1.7 system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;max-width:560px}.ds-faq summary{cursor:pointer;font-weight:650;padding:1rem 1.15rem;min-height:48px}.ds-faq summary:hover{color:#4d2958}.ds-faq summary:focus-visible{outline:3px solid #9a5caf;outline-offset:4px;border-radius:.25rem}.ds-faq summary:active{color:#6b3f78}.ds-faq p{padding:0 1.15rem 1rem;margin-top:0}"
+    },
+    {
+      "name": "Etiqueta",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Etiqueta en píldora para metadatos.",
+      "html": "<span class=\"ds-tag\">Vidas anteriores</span>",
+      "css": ".ds-tag{display:inline-block;padding:.2rem .55rem;border:1px solid #d9cfdd;border-radius:999px;font:.82rem/1.7 system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;background:#fff;color:#241f25}"
+    },
+    {
+      "name": "Titular de sección",
+      "kind": "custom",
+      "refersTo": "headline",
+      "description": "Eyebrow amatista y h2 en Georgia.",
+      "html": "<header class=\"ds-head\"><p class=\"ds-eyebrow\">Atención presencial</p><h2>Sesiones de terapia regresiva en Tenerife</h2></header>",
+      "css": ".ds-head{color:#241f25}.ds-eyebrow{text-transform:uppercase;letter-spacing:.14em;font:700 .78rem system-ui,-apple-system,BlinkMacSystemFont,\"Segoe UI\",sans-serif;color:#6b3f78;margin:0}.ds-head h2{font-family:Georgia,\"Times New Roman\",serif;font-weight:400;font-size:clamp(1.7rem,3.2vw,2.65rem);line-height:1.15;margin:.3rem 0 0}"
+    },
+    {
+      "name": "Botón flotante de WhatsApp",
+      "kind": "button",
+      "refersTo": "whatsapp-float",
+      "description": "Contacto directo, abajo a la derecha.",
+      "html": "<a class=\"ds-wa\" href=\"#\" aria-label=\"Escribir por WhatsApp\"><svg viewBox=\"0 0 32 32\" width=\"30\" height=\"30\" aria-hidden=\"true\"><path fill=\"#fff\" d=\"M16.75 2.25c-7.1 0-12.87 5.76-12.87 12.86 0 2.27.6 4.49 1.73 6.44L3.77 28.25l6.86-1.8a12.87 12.87 0 1 0 6.12-24.2zm0 23.33c-1.94 0-3.84-.53-5.49-1.54l-.39-.23-4.07 1.07 1.09-3.97-.26-.41a10.42 10.42 0 1 1 9.12 5.08z\"/></svg></a>",
+      "css": ".ds-wa{width:58px;height:58px;border-radius:999px;display:flex;align-items:center;justify-content:center;background:#167d3f;box-shadow:0 12px 30px rgba(24,93,50,.28)}.ds-wa:hover,.ds-wa:active{background:#0e6b37}.ds-wa:focus-visible{outline:3px solid #9a5caf;outline-offset:4px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "La lavanda al atardecer",
+    "overview": "La web se siente como la última luz de la tarde: blanca casi lavanda, suave, cálida y dispuesta a la introspección. La amatista aparece solo donde hay que actuar o detenerse (botones, enlaces, el menú activo, una nota), y todo lo demás descansa en blancos con un leve tinte violeta y en texto de tinta oscura y legible. El tono es emotivo sin dramatismo: invita a mirar hacia dentro, nunca a impresionar.\n\nLa tipografía mezcla dos voces. La fuente del sistema lleva la información con claridad y sin adornos; Georgia, en los titulares de sección y en la palabra destacada del hero, aporta el registro íntimo y pausado. Las formas son redondeadas y amables: tarjetas de 30px y botones en píldora, con sombras amplias y muy tenues que apenas separan los planos.\n\nSe rechazan expresamente la imaginería mística o esotérica (galaxias, chakras, ojos, velas, espirales, dorados místicos), cualquier alusión religiosa, la estética clínica (azul sanitario, iconos médicos), la urgencia comercial (contadores, ofertas, llamadas agresivas) y las fotos de stock genéricas.",
+    "keyCharacteristics": [
+      "Fondo blanco que se funde en lavanda (degradado de `#fff` a lavanda alba en las primeras 26rem).",
+      "Un único acento, la amatista, usado con moderación.",
+      "Titulares de sección en Georgia; interfaz y lectura en la fuente del sistema.",
+      "Píldoras y esquinas generosas; sombras ambientales casi imperceptibles.",
+      "Lectura cómoda: interlineado de 1.7 y medida máxima de 74 caracteres."
+    ],
+    "rules": [
+      { "name": "The One Gem Rule", "body": "La amatista es la única gema de la paleta. Ningún otro color de acento entra en la interfaz salvo el verde funcional de WhatsApp.", "section": "colors" },
+      { "name": "The Tinted Neutral Rule", "body": "Ningún gris es neutro puro: fondos, líneas y textos secundarios llevan siempre un matiz violeta.", "section": "colors" },
+      { "name": "The Two Voices Rule", "body": "Georgia habla en los titulares de sección; la fuente del sistema habla en todo lo demás. Nunca Georgia en párrafos, botones ni menús.", "section": "typography" },
+      { "name": "The Dusk Shadow Rule", "body": "Las sombras siempre se tiñen con violeta oscuro (`rgba(55,34,63,…)`), nunca con negro puro, y su opacidad no supera 0.18.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do usar la amatista (#6b3f78) solo en elementos de acción, foco o énfasis puntual.",
+      "Do usar Georgia 400 en los `h2` de sección y como acento en `<em>` dentro del titular del hero.",
+      "Do mantener la prosa en 74ch como máximo y el interlineado en 1.7.",
+      "Do usar radios de 30px en tarjetas y 999px en botones y etiquetas.",
+      "Do teñir las sombras con `rgba(55,34,63,…)` y mantenerlas por debajo de 0.18 de opacidad.",
+      "Do garantizar objetivos táctiles de al menos 44px (48px en móvil) y el anillo de foco amatista.",
+      "Do dar el mismo peso visual a aceptar y rechazar en el consentimiento de cookies.",
+      "Do respetar `prefers-reduced-motion` en cualquier animación."
+    ],
+    "donts": [
+      "Don't usar imaginería mística o esotérica: galaxias, chakras, ojos, velas, espirales ni dorados místicos.",
+      "Don't incluir símbolos ni alusiones a ninguna religión.",
+      "Don't usar estética clínica: azul sanitario, iconos médicos ni apariencia de hospital.",
+      "Don't usar urgencia comercial: contadores, ofertas, banners llamativos ni llamadas a la acción agresivas.",
+      "Don't usar fotos de stock genéricas, como personas meditando en la playa.",
+      "Don't añadir otros colores de acento; el verde #167d3f es exclusivo del botón de WhatsApp.",
+      "Don't usar negro puro en textos ni sombras.",
+      "Don't usar Georgia en párrafos, botones ni menús."
+    ]
+  }
+}
