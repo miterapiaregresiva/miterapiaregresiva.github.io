@@ -127,7 +127,8 @@
     }
 
     const VISIBLE = 6;
-    const openCode = islands.some(i => i.code === 'TF') ? 'TF' : islands[0].code;
+    // Con una sola isla se muestra abierta; con varias, todas plegadas.
+    const openCode = islands.length === 1 ? islands[0].code : null;
     target.innerHTML = islands.map(island => {
       const municipalities = [...new Set(island.branches.map(b => b.municipality).filter(Boolean))];
       const long = island.branches.length > VISIBLE;
