@@ -1,0 +1,90 @@
+{
+  "schema_version": "1.0",
+  "title": "Life Between Life",
+  "slug": "life-between-life",
+  "original_title": "Life Between Life: Scientific Explorations into the Void Separating One Incarnation from the Next",
+  "authors": [
+    {
+      "name": "Joel L. Whitton",
+      "slug": "joel-l-whitton"
+    },
+    {
+      "name": "Joe Fisher"
+    }
+  ],
+  "lead": "El psiquiatra Joel L. Whitton y el periodista Joe Fisher presentan casos de hipnosis interpretados como recuerdos de vidas anteriores y de experiencias entre una encarnación y otra.",
+  "about": [
+    "Life Between Life, publicado por Doubleday en 1986, presenta el trabajo de Joel L. Whitton con hipnosis y los relatos de personas que describían recuerdos de vidas anteriores y del periodo entre ellas.",
+    "Joe Fisher colaboró en la exposición y contextualización del material."
+  ],
+  "languages": [
+    "en"
+  ],
+  "primary_isbn": "",
+  "isbns": [],
+  "cover": {
+    "src": "/assets/images/books/joel-l-whitton-life-between-life.jpg",
+    "alt": "Portada de Life Between Life, de Joel L. Whitton y Joe Fisher",
+    "credit_source": "Open Library",
+    "credit_url": "https://openlibrary.org/works/OL5258438W"
+  },
+  "archive_copies": [
+    {
+      "label": "Ejemplar en inglés",
+      "language": "en",
+      "url": "https://archive.org/details/lifebetweenlifes00whitrich"
+    }
+  ],
+  "work_slug": "life-between-life",
+  "availability_enabled": false,
+  "purchase": {
+    "todostuslibros": "https://www.todostuslibros.com/busquedas?titulo=Life+Between+Life&autor=Joel+L.+Whitton",
+    "iberlibro": "https://www.iberlibro.com/servlet/SearchResults?an=Joel%20L.%20Whitton&tn=Life%20Between%20Life",
+    "osdad": "https://osdad.org/listado-de-libros-de-segunda-mano/"
+  },
+  "therapy_bridge": [
+    "Life Between Life se centra en lo que Whitton describe entre una vida y otra. La terapia regresiva que realizo tiene otro punto de partida: lo que tú quieres comprender de tu vida actual, como una emoción, un miedo o un patrón que se repite.",
+    "Durante una regresión mantienes la conciencia, y pueden aparecer recuerdos de esta vida y experiencias que se presentan como pertenecientes a vidas anteriores. No hace falta compartir ninguna creencia: mi trabajo es acompañarte en lo que tú experimentes.",
+    "Las sesiones son presenciales, individuales y solo con personas adultas, en San Cristóbal de La Laguna (Tenerife)."
+  ],
+  "related_author_books": [],
+  "related_regression_books": [
+    {
+      "title": "Past Lives Therapy",
+      "slug": "past-lives-therapy",
+      "author_slug": "morris-netherton"
+    },
+    {
+      "title": "Regression Therapy",
+      "slug": "regression-therapy",
+      "author_slug": "winafred-blake-lucas",
+      "cover": "/assets/images/books/winafred-blake-lucas-regression-therapy.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL8893274W"
+      }
+    },
+    {
+      "title": "El viaje de las almas",
+      "slug": "el-viaje-de-las-almas",
+      "author_slug": "michael-newton",
+      "original_title": "Journey of Souls",
+      "cover": "/assets/images/books/michael-newton-el-viaje-de-las-almas.jpg",
+      "credit": {
+        "source": "Grupo Gaia · Arkano Books",
+        "url": "https://www.grupogaia.es/libros/el-viaje-de-las-almas/9788415292333/"
+      }
+    },
+    {
+      "title": "Regresiones",
+      "slug": "regresiones",
+      "author_slug": "raymond-a-moody",
+      "original_title": "Coming Back: A Psychiatrist Explores Past-Life Journeys",
+      "cover": "/assets/images/books/raymond-a-moody-regresiones.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL34836820W"
+      }
+    }
+  ]
+}

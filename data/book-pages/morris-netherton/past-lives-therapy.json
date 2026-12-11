@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "title": "Past Lives Therapy",
+  "slug": "past-lives-therapy",
+  "original_title": "Past Lives Therapy",
+  "authors": [
+    {
+      "name": "Morris Netherton",
+      "slug": "morris-netherton"
+    },
+    {
+      "name": "Nancy Shiffrin"
+    }
+  ],
+  "lead": "Obra de Morris Netherton y Nancy Shiffrin publicada en 1978 y vinculada a los primeros intentos de sistematizar la terapia de vidas pasadas.",
+  "about": [
+    "Past Lives Therapy expone el enfoque de Morris Netherton para trabajar en terapia con recuerdos que se presentan como de vidas pasadas, a partir de los problemas que la persona trae a consulta.",
+    "El libro, escrito junto a Nancy Shiffrin, es una de las primeras obras dedicadas a describir este tipo de terapia como un método."
+  ],
+  "languages": [
+    "en"
+  ],
+  "primary_isbn": "",
+  "isbns": [],
+  "archive_copies": [],
+  "work_slug": "past-lives-therapy",
+  "availability_enabled": false,
+  "purchase": {
+    "todostuslibros": "https://www.todostuslibros.com/busquedas?titulo=Past+Lives+Therapy&autor=Morris+Netherton",
+    "iberlibro": "https://www.iberlibro.com/servlet/SearchResults?an=Morris%20Netherton&tn=Past%20Lives%20Therapy",
+    "osdad": "https://osdad.org/listado-de-libros-de-segunda-mano/"
+  },
+  "therapy_bridge": [
+    "Past Lives Therapy plantea el trabajo con vidas pasadas a partir de lo que la persona trae a consulta. También en la terapia regresiva que realizo el punto de partida es lo que tú quieres comprender: una emoción, un bloqueo o un patrón que se repite en tu vida.",
+    "Durante una regresión mantienes la conciencia, y pueden aparecer recuerdos de esta vida y experiencias que se presentan como pertenecientes a vidas anteriores. No hace falta compartir ninguna creencia: mi trabajo es acompañarte en lo que tú experimentes.",
+    "Las sesiones son presenciales, individuales y solo con personas adultas, en San Cristóbal de La Laguna (Tenerife)."
+  ],
+  "related_author_books": [],
+  "related_regression_books": [
+    {
+      "title": "Life Between Life",
+      "slug": "life-between-life",
+      "author_slug": "joel-l-whitton",
+      "cover": "/assets/images/books/joel-l-whitton-life-between-life.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL5258438W"
+      }
+    },
+    {
+      "title": "Veinte casos que hacen pensar en la reencarnación",
+      "slug": "veinte-casos-que-hacen-pensar-en-la-reencarnacion",
+      "author_slug": "ian-stevenson",
+      "original_title": "Twenty Cases Suggestive of Reincarnation",
+      "cover": "/assets/images/books/ian-stevenson-twenty-cases-suggestive-of-reincarnation.jpeg",
+      "credit": {
+        "source": "Internet Archive",
+        "url": "https://archive.org/details/twentycasessugge00ians"
+      }
+    },
+    {
+      "title": "A través del tiempo",
+      "slug": "a-traves-del-tiempo",
+      "author_slug": "brian-weiss",
+      "original_title": "Through Time Into Healing",
+      "cover": "/assets/images/books/brian-weiss-a-traves-del-tiempo.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/2322304-thickbox_default/a-traves-del-tiempo.webp"
+      }
+    },
+    {
+      "title": "Other Lives, Other Selves",
+      "slug": "other-lives-other-selves",
+      "author_slug": "roger-j-woolger",
+      "cover": "/assets/images/books/roger-j-woolger-other-lives-other-selves.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL4967905W"
+      }
+    }
+  ]
+}

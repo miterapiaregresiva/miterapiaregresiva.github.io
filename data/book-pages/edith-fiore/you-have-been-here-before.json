@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "title": "Usted ya estuvo aquí",
+  "slug": "you-have-been-here-before",
+  "original_title": "You Have Been Here Before: A Psychologist Looks at Past Lives",
+  "authors": [
+    {
+      "name": "Edith Fiore",
+      "slug": "edith-fiore"
+    }
+  ],
+  "lead": "La psicóloga Edith Fiore describe casos de su consulta en los que, bajo hipnosis, aparecieron recuerdos que sus pacientes vivieron como pertenecientes a vidas anteriores.",
+  "about": [
+    "Usted ya estuvo aquí, publicado originalmente en 1978 como You Have Been Here Before, recoge el trabajo de Edith Fiore como psicóloga clínica con pacientes que, durante sesiones de hipnosis, relataban experiencias que se presentaban como de otras vidas.",
+    "Fiore relaciona esos relatos con los problemas por los que sus pacientes acudían a consulta y expone cómo los abordó dentro del proceso terapéutico.",
+    "En España, la editorial Edaf publicó la traducción con el subtítulo «revelación de vidas anteriores»."
+  ],
+  "languages": [
+    "es",
+    "en"
+  ],
+  "primary_isbn": "8471665972",
+  "isbns": [
+    "8471665972"
+  ],
+  "cover": {
+    "src": "/assets/images/books/edith-fiore-you-have-been-here-before.jpg",
+    "alt": "Portada de la edición original en inglés de You Have Been Here Before, de Edith Fiore",
+    "credit_source": "Open Library",
+    "credit_url": "https://openlibrary.org/works/OL4646779W"
+  },
+  "archive_copies": [
+    {
+      "label": "Ejemplar en inglés",
+      "language": "en",
+      "url": "https://archive.org/details/youhavebeenhereb00fior"
+    }
+  ],
+  "work_slug": "you-have-been-here-before",
+  "availability_source": "/data/availability/edith-fiore.json",
+  "purchase": {
+    "todostuslibros": "https://www.todostuslibros.com/busquedas?titulo=Usted+ya+estuvo+aqu%C3%AD&autor=Edith+Fiore",
+    "iberlibro": "https://www.iberlibro.com/servlet/SearchResults?an=Edith%20Fiore&tn=Usted%20ya%20estuvo%20aqu%C3%AD",
+    "osdad": "https://osdad.org/listado-de-libros-de-segunda-mano/"
+  },
+  "therapy_bridge": [
+    "Usted ya estuvo aquí parte, como la terapia regresiva, de lo que trae la persona a consulta. En las sesiones que realizo, el punto de partida es lo que tú quieres comprender: una emoción, un miedo o un patrón que se repite en tu vida.",
+    "Durante una regresión mantienes la conciencia, y pueden aparecer recuerdos de esta vida y experiencias que se presentan como pertenecientes a vidas anteriores. No hace falta compartir ninguna creencia: mi trabajo es acompañarte en lo que tú experimentes.",
+    "Las sesiones son presenciales, individuales y solo con personas adultas, en San Cristóbal de La Laguna (Tenerife)."
+  ],
+  "related_author_books": [],
+  "related_regression_books": [
+    {
+      "title": "Veinte casos que hacen pensar en la reencarnación",
+      "slug": "veinte-casos-que-hacen-pensar-en-la-reencarnacion",
+      "author_slug": "ian-stevenson",
+      "original_title": "Twenty Cases Suggestive of Reincarnation",
+      "cover": "/assets/images/books/ian-stevenson-twenty-cases-suggestive-of-reincarnation.jpeg",
+      "credit": {
+        "source": "Internet Archive",
+        "url": "https://archive.org/details/twentycasessugge00ians"
+      }
+    },
+    {
+      "title": "A través del tiempo",
+      "slug": "a-traves-del-tiempo",
+      "author_slug": "brian-weiss",
+      "original_title": "Through Time Into Healing",
+      "cover": "/assets/images/books/brian-weiss-a-traves-del-tiempo.webp",
+      "credit": {
+        "source": "Penguin Libros",
+        "url": "https://www.penguinlibros.com/es/2322304-thickbox_default/a-traves-del-tiempo.webp"
+      }
+    },
+    {
+      "title": "Other Lives, Other Selves",
+      "slug": "other-lives-other-selves",
+      "author_slug": "roger-j-woolger",
+      "cover": "/assets/images/books/roger-j-woolger-other-lives-other-selves.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL4967905W"
+      }
+    },
+    {
+      "title": "Past Lives Therapy",
+      "slug": "past-lives-therapy",
+      "author_slug": "morris-netherton"
+    }
+  ]
+}

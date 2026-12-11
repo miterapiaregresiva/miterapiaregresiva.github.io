@@ -87,6 +87,7 @@
     {
       "title": "A través del tiempo",
       "slug": "a-traves-del-tiempo",
+      "author_slug": "brian-weiss",
       "original_title": "Through Time Into Healing",
       "cover": "/assets/images/books/brian-weiss-a-traves-del-tiempo.webp",
       "credit": {
@@ -95,40 +96,9 @@
       }
     },
     {
-      "title": "Lazos de amor",
-      "slug": "lazos-de-amor",
-      "original_title": "Only Love Is Real",
-      "cover": "/assets/images/books/brian-weiss-lazos-de-amor.webp",
-      "credit": {
-        "source": "Penguin Libros",
-        "url": "https://www.penguinlibros.com/es/1999383-thickbox_default/lazos-de-amor.webp"
-      }
-    },
-    {
-      "title": "Los mensajes de los sabios",
-      "slug": "los-mensajes-de-los-sabios",
-      "original_title": "Messages from the Masters",
-      "cover": "/assets/images/books/brian-weiss-los-mensajes-de-los-sabios.webp",
-      "credit": {
-        "source": "Penguin Libros",
-        "url": "https://www.penguinlibros.com/es/1981454-thickbox_default/los-mensajes-de-los-sabios.webp"
-      }
-    },
-    {
-      "title": "Muchos cuerpos, una misma alma",
-      "slug": "muchos-cuerpos-una-misma-alma",
-      "original_title": "Same Soul, Many Bodies",
-      "cover": "/assets/images/books/brian-weiss-muchos-cuerpos-una-misma-alma.webp",
-      "credit": {
-        "source": "Penguin Libros",
-        "url": "https://www.penguinlibros.com/es/2381856-thickbox_default/muchos-cuerpos-una-misma-alma.webp"
-      }
-    }
-  ],
-  "related_regression_books": [
-    {
       "title": "Eliminar el estrés",
       "slug": "eliminar-el-estres",
+      "author_slug": "brian-weiss",
       "original_title": "Eliminating Stress, Finding Inner Peace",
       "cover": "/assets/images/books/brian-weiss-eliminar-el-estres.webp",
       "credit": {
@@ -137,18 +107,9 @@
       }
     },
     {
-      "title": "Meditación",
-      "slug": "meditacion",
-      "original_title": "Meditation",
-      "cover": "/assets/images/books/brian-weiss-meditacion.webp",
-      "credit": {
-        "source": "Penguin Libros",
-        "url": "https://www.penguinlibros.com/es/2251738-thickbox_default/meditacion.webp"
-      }
-    },
-    {
       "title": "Espejos del tiempo",
       "slug": "espejos-del-tiempo",
+      "author_slug": "brian-weiss",
       "original_title": "Mirrors of Time",
       "cover": "/assets/images/books/brian-weiss-espejos-del-tiempo.webp",
       "credit": {
@@ -157,14 +118,64 @@
       }
     },
     {
-      "title": "Los milagros existen",
-      "slug": "los-milagros-existen",
-      "original_title": "Miracles Happen",
-      "cover": "/assets/images/books/brian-weiss-los-milagros-existen.webp",
+      "title": "Lazos de amor",
+      "slug": "lazos-de-amor",
+      "author_slug": "brian-weiss",
+      "original_title": "Only Love Is Real",
+      "cover": "/assets/images/books/brian-weiss-lazos-de-amor.webp",
       "credit": {
         "source": "Penguin Libros",
-        "url": "https://www.penguinlibros.com/es/8483697-thickbox_default/los-milagros-existen.webp"
+        "url": "https://www.penguinlibros.com/es/1999383-thickbox_default/lazos-de-amor.webp"
       }
     }
+  ],
+  "related_regression_books": [
+    {
+      "title": "Vida antes de la vida",
+      "slug": "vida-antes-de-la-vida",
+      "author_slug": "helen-wambach",
+      "original_title": "Life Before Life",
+      "cover": "/assets/images/books/helen-wambach-vida-antes-de-la-vida.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL15396659W"
+      }
+    },
+    {
+      "title": "Life Between Life",
+      "slug": "life-between-life",
+      "author_slug": "joel-l-whitton",
+      "cover": "/assets/images/books/joel-l-whitton-life-between-life.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL5258438W"
+      }
+    },
+    {
+      "title": "Veinte casos que hacen pensar en la reencarnación",
+      "slug": "veinte-casos-que-hacen-pensar-en-la-reencarnacion",
+      "author_slug": "ian-stevenson",
+      "original_title": "Twenty Cases Suggestive of Reincarnation",
+      "cover": "/assets/images/books/ian-stevenson-twenty-cases-suggestive-of-reincarnation.jpeg",
+      "credit": {
+        "source": "Internet Archive",
+        "url": "https://archive.org/details/twentycasessugge00ians"
+      }
+    },
+    {
+      "title": "Other Lives, Other Selves",
+      "slug": "other-lives-other-selves",
+      "author_slug": "roger-j-woolger",
+      "cover": "/assets/images/books/roger-j-woolger-other-lives-other-selves.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL4967905W"
+      }
+    }
+  ],
+  "therapy_bridge": [
+    "Muchas vidas, muchos maestros narra un proceso terapéutico en el que la regresión ocupa el centro. En la terapia regresiva que realizo, el punto de partida es lo que tú quieres comprender: una emoción, un miedo o un patrón que se repite en tu vida.",
+    "Me formé en terapia regresiva en una escuela cuya creadora es discípula de Brian Weiss. No hace falta compartir sus ideas ni las mías para hacer una sesión: mi trabajo es acompañarte en lo que tú experimentes.",
+    "Las sesiones son presenciales, individuales y solo con personas adultas, en San Cristóbal de La Laguna (Tenerife)."
   ]
 }

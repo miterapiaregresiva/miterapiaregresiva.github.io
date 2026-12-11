@@ -53,6 +53,7 @@
     {
       "title": "El viaje de las almas",
       "slug": "el-viaje-de-las-almas",
+      "author_slug": "michael-newton",
       "original_title": "Journey of Souls",
       "cover": "/assets/images/books/michael-newton-el-viaje-de-las-almas.jpg",
       "credit": {
@@ -63,7 +64,7 @@
     {
       "title": "Life Between Lives",
       "slug": "life-between-lives",
-      "original_title": "Life Between Lives: Hypnotherapy for Spiritual Regression",
+      "author_slug": "michael-newton",
       "cover": "/assets/images/books/michael-newton-life-between-lives.jpg",
       "credit": {
         "source": "The Nile",
@@ -73,6 +74,7 @@
     {
       "title": "Memorias de las almas",
       "slug": "memorias-de-las-almas",
+      "author_slug": "michael-newton",
       "original_title": "Memories of the Afterlife: Life Between Lives Stories of Personal Transformation",
       "cover": "/assets/images/books/michael-newton-memorias-de-las-almas.jpg",
       "credit": {
@@ -83,47 +85,45 @@
   ],
   "related_regression_books": [
     {
-      "title": "Muchas vidas, muchos maestros",
-      "slug": "muchas-vidas-muchos-maestros",
-      "original_title": "Many Lives, Many Masters",
-      "author_slug": "brian-weiss",
-      "cover": "/assets/images/books/brian-weiss-muchas-vidas-muchos-maestros.webp",
+      "title": "Regression Therapy",
+      "slug": "regression-therapy",
+      "author_slug": "winafred-blake-lucas",
+      "cover": "/assets/images/books/winafred-blake-lucas-regression-therapy.jpg",
       "credit": {
-        "source": "Penguin Libros",
-        "url": "https://www.penguinlibros.com/es/libros-de-espiritualidad/16413-ebook-muchas-vidas-muchos-maestros-9788466645843"
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL8893274W"
       }
     },
     {
-      "title": "A través del tiempo",
-      "slug": "a-traves-del-tiempo",
-      "original_title": "Through Time Into Healing",
-      "author_slug": "brian-weiss",
-      "cover": "/assets/images/books/brian-weiss-a-traves-del-tiempo.webp",
+      "title": "Vida después de la vida",
+      "slug": "vida-despues-de-la-vida",
+      "author_slug": "raymond-a-moody",
+      "original_title": "Life After Life",
+      "cover": "/assets/images/books/raymond-a-moody-vida-despues-de-la-vida.jpg",
       "credit": {
-        "source": "Penguin Libros",
-        "url": "https://www.penguinlibros.com/es/2322304-thickbox_default/a-traves-del-tiempo.webp"
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL8367557W"
       }
     },
     {
-      "title": "Lazos de amor",
-      "slug": "lazos-de-amor",
-      "original_title": "Only Love Is Real",
-      "author_slug": "brian-weiss",
-      "cover": "/assets/images/books/brian-weiss-lazos-de-amor.webp",
+      "title": "Exploring Reincarnation",
+      "slug": "exploring-reincarnation",
+      "author_slug": "hans-tendam",
+      "cover": "/assets/images/books/hans-tendam-exploring-reincarnation.jpg",
       "credit": {
-        "source": "Penguin Libros",
-        "url": "https://www.penguinlibros.com/es/1999383-thickbox_default/lazos-de-amor.webp"
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL29037657W"
       }
     },
     {
-      "title": "Los mensajes de los sabios",
-      "slug": "los-mensajes-de-los-sabios",
-      "original_title": "Messages from the Masters",
-      "author_slug": "brian-weiss",
-      "cover": "/assets/images/books/brian-weiss-los-mensajes-de-los-sabios.webp",
+      "title": "Vida antes de la vida",
+      "slug": "vida-antes-de-la-vida",
+      "author_slug": "helen-wambach",
+      "original_title": "Life Before Life",
+      "cover": "/assets/images/books/helen-wambach-vida-antes-de-la-vida.jpg",
       "credit": {
-        "source": "Penguin Libros",
-        "url": "https://www.penguinlibros.com/es/libros-de-filosofia/8367-libro-los-mensajes-de-los-sabios-9788490708323"
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL15396659W"
       }
     }
   ],

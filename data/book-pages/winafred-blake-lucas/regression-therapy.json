@@ -1,0 +1,87 @@
+{
+  "schema_version": "1.0",
+  "title": "Regression Therapy",
+  "slug": "regression-therapy",
+  "original_title": "Regression Therapy: A Handbook for Professionals",
+  "authors": [
+    {
+      "name": "Winafred Blake Lucas",
+      "slug": "winafred-blake-lucas"
+    }
+  ],
+  "lead": "Compendio en dos volúmenes editado por Winafred Blake Lucas y publicado originalmente en 1993.",
+  "about": [
+    "La obra reúne una introducción histórica y metodológica de Lucas junto con aportaciones de distintos profesionales.",
+    "Aborda fundamentos, técnicas, indicaciones, controversias y ámbitos de trabajo como experiencias prenatales, nacimiento, infancia y muerte."
+  ],
+  "languages": [
+    "en"
+  ],
+  "primary_isbn": "",
+  "isbns": [],
+  "cover": {
+    "src": "/assets/images/books/winafred-blake-lucas-regression-therapy.jpg",
+    "alt": "Portada de Regression Therapy: A Handbook for Professionals, editado por Winafred Blake Lucas",
+    "credit_source": "Open Library",
+    "credit_url": "https://openlibrary.org/works/OL8893274W"
+  },
+  "archive_copies": [
+    {
+      "label": "Ejemplar en inglés",
+      "language": "en",
+      "url": "https://archive.org/details/regressiontherap01luca"
+    }
+  ],
+  "work_slug": "regression-therapy",
+  "availability_enabled": false,
+  "purchase": {
+    "todostuslibros": "https://www.todostuslibros.com/busquedas?titulo=Regression+Therapy&autor=Winafred+Blake+Lucas",
+    "iberlibro": "https://www.iberlibro.com/servlet/SearchResults?an=Winafred%20Blake%20Lucas&tn=Regression%20Therapy",
+    "osdad": "https://osdad.org/listado-de-libros-de-segunda-mano/"
+  },
+  "therapy_bridge": [
+    "Regression Therapy es un manual para profesionales sobre cómo se trabaja con la regresión en terapia. En las sesiones que realizo, el punto de partida es lo que tú quieres comprender: una emoción, un bloqueo o un patrón que se repite en tu vida.",
+    "Durante una regresión mantienes la conciencia, y pueden aparecer recuerdos de esta vida y experiencias que se presentan como pertenecientes a vidas anteriores. No hace falta compartir ninguna creencia: mi trabajo es acompañarte en lo que tú experimentes.",
+    "Las sesiones son presenciales, individuales y solo con personas adultas, en San Cristóbal de La Laguna (Tenerife)."
+  ],
+  "related_author_books": [],
+  "related_regression_books": [
+    {
+      "title": "Past Lives Therapy",
+      "slug": "past-lives-therapy",
+      "author_slug": "morris-netherton"
+    },
+    {
+      "title": "Memorias de las almas",
+      "slug": "memorias-de-las-almas",
+      "author_slug": "michael-newton",
+      "original_title": "Memories of the Afterlife: Life Between Lives Stories of Personal Transformation",
+      "cover": "/assets/images/books/michael-newton-memorias-de-las-almas.jpg",
+      "credit": {
+        "source": "Grupo Gaia · Arkano Books",
+        "url": "https://www.grupogaia.es/libros/memorias-de-las-almas/9788417851767/"
+      }
+    },
+    {
+      "title": "Vida después de la vida",
+      "slug": "vida-despues-de-la-vida",
+      "author_slug": "raymond-a-moody",
+      "original_title": "Life After Life",
+      "cover": "/assets/images/books/raymond-a-moody-vida-despues-de-la-vida.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL8367557W"
+      }
+    },
+    {
+      "title": "Exploring Reincarnation",
+      "slug": "exploring-reincarnation",
+      "author_slug": "hans-tendam",
+      "cover": "/assets/images/books/hans-tendam-exploring-reincarnation.jpg",
+      "credit": {
+        "source": "Open Library",
+        "url": "https://openlibrary.org/works/OL29037657W"
+      }
+    }
+  ]
+}
