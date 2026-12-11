@@ -1,5 +1,46 @@
 // Biblioteca: vistas (autores, temas, A–Z), búsqueda y flechas de los estantes.
 // Sin JavaScript la página muestra los estantes por autor, que ya son HTML.
+// Flechas de los estantes: en la Biblioteca y en las páginas de autor.
+const updateShelfArrows = (() => {
+  const rows = [...document.querySelectorAll('.library-shelf-row')];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function update(row) {
+    const list = row.querySelector('.library-books');
+    const max = list.scrollWidth - list.clientWidth;
+    const [prev, next] = row.querySelectorAll('.library-shelf-arrow');
+    const overflow = max > 2;
+    prev.hidden = next.hidden = !overflow;
+    list.tabIndex = overflow ? 0 : -1;
+    prev.disabled = list.scrollLeft <= 2;
+    next.disabled = list.scrollLeft >= max - 2;
+  }
+  rows.forEach(row => {
+    const list = row.querySelector('.library-books');
+    const mk = (cls, label, text) => {
+      const b = document.createElement('button');
+      b.type = 'button'; b.className = `library-shelf-arrow ${cls}`; b.setAttribute('aria-label', label); b.textContent = text;
+      row.append(b);
+      return b;
+    };
+    const prev = mk('prev', 'Ver libros anteriores', '‹');
+    const next = mk('next', 'Ver más libros', '›');
+    const step = () => Math.max(220, list.clientWidth * 0.8);
+    prev.addEventListener('click', () => list.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' }));
+    next.addEventListener('click', () => list.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' }));
+    list.addEventListener('scroll', () => update(row), { passive: true });
+    list.addEventListener('keydown', e => {
+      if (e.target !== list) return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); next.click(); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); prev.click(); }
+    });
+  });
+  const all = () => rows.forEach(r => { if (r.offsetParent) update(r); });
+  addEventListener('resize', all, { passive: true });
+  addEventListener('load', all);
+  requestAnimationFrame(all);
+  return all;
+})();
+
 (() => {
   const root = document.querySelector('[data-library]');
   if (!root) return;
@@ -56,47 +97,11 @@
     empty.hidden = n > 0;
     queryEl.textContent = input.value.trim();
     archive.href = 'https://archive.org/search?query=' + encodeURIComponent(input.value.trim() || 'terapia regresiva');
-    requestAnimationFrame(updateArrows);
+    requestAnimationFrame(updateShelfArrows);
   }
 
   buttons.forEach(b => b.addEventListener('click', () => show(b.dataset.viewButton, true)));
   input.addEventListener('input', filter);
-
-  // Estantes con desplazamiento horizontal: flechas solo si hacen falta.
-  const rows = [...root.querySelectorAll('.library-shelf-row')];
-  rows.forEach(row => {
-    const list = row.querySelector('.library-books');
-    const mk = (cls, label, text) => {
-      const b = document.createElement('button');
-      b.type = 'button'; b.className = `library-shelf-arrow ${cls}`; b.setAttribute('aria-label', label); b.textContent = text;
-      row.append(b);
-      return b;
-    };
-    const prev = mk('prev', 'Ver libros anteriores', '‹');
-    const next = mk('next', 'Ver más libros', '›');
-    const step = () => Math.max(220, list.clientWidth * 0.8);
-    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    prev.addEventListener('click', () => list.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' }));
-    next.addEventListener('click', () => list.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' }));
-    list.addEventListener('scroll', () => update(row), { passive: true });
-    list.addEventListener('keydown', e => {
-      if (e.target !== list) return;
-      if (e.key === 'ArrowRight') { e.preventDefault(); next.click(); }
-      if (e.key === 'ArrowLeft') { e.preventDefault(); prev.click(); }
-    });
-  });
-  function update(row) {
-    const list = row.querySelector('.library-books');
-    const max = list.scrollWidth - list.clientWidth;
-    const [prev, next] = row.querySelectorAll('.library-shelf-arrow');
-    const overflow = max > 2;
-    prev.hidden = next.hidden = !overflow;
-    list.tabIndex = overflow ? 0 : -1;
-    prev.disabled = list.scrollLeft <= 2;
-    next.disabled = list.scrollLeft >= max - 2;
-  }
-  function updateArrows() { rows.forEach(r => { if (r.offsetParent) update(r); }); }
-  addEventListener('resize', updateArrows, { passive: true });
 
   // ?tema=… abre la vista por temas filtrada; si no, la última vista usada.
   const params = new URLSearchParams(location.search);
