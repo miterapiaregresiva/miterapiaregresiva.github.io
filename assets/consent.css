@@ -14,3 +14,12 @@
 .consent-actions .consent-button{background:#fff;color:var(--accent-strong,#4d2958);border:1.5px solid var(--accent,#6b3f78)}
 .consent-actions .consent-button:hover{background:var(--accent-soft,#eee4f1)}
 .consent-record{font-size:.9rem;color:var(--muted,#625963);word-break:break-word}
+/* Botón flotante «Configurar cookies», abajo a la izquierda (WhatsApp está a la derecha) */
+.consent-float{position:fixed;left:max(1rem,env(safe-area-inset-left));bottom:calc(max(1rem,env(safe-area-inset-bottom)) + 4px);z-index:50;width:48px;height:48px;padding:0;border-radius:999px;display:flex;align-items:center;justify-content:center;background:#fff;color:var(--accent-strong,#4d2958);border:1.5px solid var(--accent,#6b3f78);box-shadow:0 10px 26px rgba(55,34,63,.18);cursor:pointer}
+.consent-float:hover{background:var(--accent-soft,#eee4f1)}
+.consent-float:focus-visible{outline:3px solid var(--focus,#9a5caf);outline-offset:4px}
+.consent-float-label{position:absolute;left:calc(100% + .6rem);white-space:nowrap;background:#fff;color:var(--text,#241f25);border:1px solid var(--line,#d9cfdd);border-radius:999px;padding:.38rem .7rem;font-size:.88rem;font-weight:650;line-height:1.2;box-shadow:0 8px 22px rgba(55,34,63,.12);opacity:0;pointer-events:none;transition:opacity .15s ease}
+.consent-float:hover .consent-float-label,.consent-float:focus-visible .consent-float-label{opacity:1}
+.consent-banner-open .consent-float{display:none}
+@media(prefers-reduced-motion:reduce){.consent-float-label{transition:none}}
+@media print{.consent-float{display:none}}
