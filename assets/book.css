@@ -170,3 +170,24 @@ button.book-object:hover{transform:perspective(1400px) rotateY(-7deg) translateY
   .book-object{transition:none}
   button.book-object:hover{transform:none}
 }
+
+/* Barra de contacto de una línea (assets/book-contact-bar.js) */
+.book-contact-bar{position:sticky;top:var(--site-header-h,0px);z-index:19;margin-bottom:-3.5rem;height:3.5rem;background:var(--accent-soft,#eee4f1);border-bottom:1px solid rgba(107,63,120,.2);box-shadow:0 6px 18px rgba(55,34,63,.08);animation:book-contact-bar-in .25s cubic-bezier(.22,1,.36,1)}
+.book-contact-bar[hidden]{display:none}
+.book-contact-bar-inner{display:flex;align-items:center;gap:.75rem;height:100%}
+.book-contact-bar-text{flex:1;min-width:0;margin:0;font-size:.95rem;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:var(--text)}
+.book-contact-bar-ask{font-weight:650}
+.book-contact-bar-ask em{font-family:Georgia,"Times New Roman",serif;font-weight:400}
+.book-contact-bar-short{display:none}
+.book-contact-bar-service{color:var(--muted)}
+.book-contact-bar-cta.button{min-height:40px;padding:.45rem 1rem;flex:none}
+.book-contact-bar-close{flex:none;width:40px;height:40px;border:0;border-radius:50%;background:transparent;color:var(--accent-strong);font:inherit;font-size:1.6rem;line-height:1;cursor:pointer}
+.book-contact-bar-close:hover{background:rgba(107,63,120,.1)}
+.has-book-contact-bar .book-page [id],.has-book-contact-bar .book-page .section{scroll-margin-top:calc(var(--site-header-h,0px) + 4.5rem)}
+@keyframes book-contact-bar-in{from{opacity:0;transform:translateY(-.5rem)}to{opacity:1;transform:none}}
+@media(max-width:900px){.book-contact-bar-ask .book-contact-bar-long{display:none}.book-contact-bar-ask .book-contact-bar-short{display:inline}}
+@media(max-width:700px){.book-contact-bar-service .book-contact-bar-long{display:none}.book-contact-bar-service .book-contact-bar-short{display:inline}}
+@media(max-width:700px){.book-contact-bar{height:3.75rem;margin-bottom:-3.75rem}.book-contact-bar-inner{gap:.5rem}.book-contact-bar-text{font-size:.88rem;white-space:normal;display:flex;flex-direction:column}.book-contact-bar-text>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.book-contact-bar-cta.button{min-height:40px;padding:.4rem .75rem}.book-contact-bar-close{width:32px;margin-right:-.35rem}}
+@media(max-width:700px){.book-contact-bar-service{font-size:.8rem}}
+@media(prefers-reduced-motion:reduce){.book-contact-bar{animation:none}}
+@media print{.book-contact-bar{display:none!important}}
