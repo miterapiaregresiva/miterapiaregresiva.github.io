@@ -62,7 +62,7 @@ export function card(d, { showAuthor = true } = {}) {
   const original = d.original_title && !fold(d.original_title).startsWith(fold(d.title)) ? `<span class="library-card-original">${esc(d.original_title)}</span>` : '';
   const author = showAuthor ? `<span class="library-card-author">${esc(authorsText(d))}</span>` : '';
   const loan = d._copies > 0 ? `<span class="library-card-loan">En bibliotecas de Canarias</span>` : '';
-  return `<li class="library-card" data-search="${esc(searchText(d))}"><a href="${url(d)}"><img src="${esc(hasCover ? d.cover.src : FALLBACK_COVER)}" alt="" width="160" height="240" loading="lazy" decoding="async"><span class="library-card-title">${esc(d.title)}</span>${original}${author}${loan}</a></li>`;
+  return `<li class="library-card" data-search="${esc(searchText(d))}"><a href="${url(d)}"><span class="library-card-cover"><img src="${esc(hasCover ? d.cover.src : FALLBACK_COVER)}" alt="" width="160" height="240" loading="lazy" decoding="async"></span><span class="library-card-title">${esc(d.title)}</span>${original}${author}${loan}</a></li>`;
 }
 
 // `level` permite usar el estante bajo un h2 (h3) o como sección propia (h2).
