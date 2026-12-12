@@ -12,6 +12,7 @@
 .prose p:not([class]){text-align:justify;hyphens:auto;-webkit-hyphens:auto;text-wrap:pretty}
 /* La cabecera de las páginas de texto no se limita a la medida de lectura, y queda más cerca del texto. */
 .wrap.prose>.hero{max-width:none}
+.wrap.prose>.hero .hero-media{max-width:var(--measure);margin-inline:0}
 .wrap.prose>.hero{padding-bottom:clamp(1rem,2vw,1.75rem)}
 /* Pie: zonas táctiles de 44 px. */
 .site-footer nav a{min-height:44px}
