@@ -51,7 +51,9 @@ for (const file of files) {
   let html = await readFile(file, 'utf8');
   const canonical = pick(html, /<link rel="canonical" href="([^"]+)"/);
   const noindex = /<meta name="robots" content="[^"]*noindex/i.test(html);
-  if (!canonical || noindex) continue;
+  // Las redirecciones de URL antiguas (meta refresh) no llevan etiquetas sociales ni van al sitemap.
+  const redirect = /<meta http-equiv="refresh"/i.test(html);
+  if (!canonical || noindex || redirect) continue;
 
   const title = pick(html, /<title>([\s\S]*?)<\/title>/);
   const description = pick(html, /<meta name="description" content="([^"]*)"/);
