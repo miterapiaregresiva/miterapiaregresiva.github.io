@@ -18,3 +18,7 @@
 /* footer-links-centered:20260914 */
 .site-footer .footer-grid>nav{align-items:center;text-align:center}
 @media(max-width:700px){.site-footer .footer-grid>nav:first-of-type,.site-footer .footer-grid>nav:last-of-type{align-items:center;text-align:center}}
+.footer-legal .footer-seal{margin:1.75rem 0 0;display:flex;justify-content:center}
+.footer-seal a{display:inline-flex;border-radius:.5rem}
+.footer-seal img{display:block;width:min(251px,70vw);height:auto}
+@media(max-width:700px){.site-footer{padding-bottom:6.5rem}}
