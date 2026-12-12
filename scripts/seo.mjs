@@ -61,7 +61,7 @@ for (const file of files) {
 
   let image = DEFAULT_IMAGE;
   if (isBook) {
-    const cover = html.match(/<figure class="book-cover"><img src="([^"]+)" alt="([^"]*)"/);
+    const cover = html.match(/<figure class="book-cover">(?:<button[^>]*>|<div class="book-object">)?<img src="([^"]+)" alt="([^"]*)"/);
     if (cover && cover[1] !== FALLBACK_COVER) image = { src: unesc(cover[1]), alt: unesc(cover[2]) };
   }
   const imageUrl = new URL(image.src, SITE).href;

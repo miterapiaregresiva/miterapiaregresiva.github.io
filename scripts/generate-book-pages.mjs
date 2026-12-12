@@ -24,6 +24,9 @@ const SITE = 'https://miterapiaregresiva.com';
 const FALLBACK_COVER = '/assets/images/books/portada-no-disponible.webp';
 
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Texto con enlaces internos opcionales: [texto](/ruta/) o [texto](#ancla).
+const inline = v => esc(v).replace(/\[([^\]]+)\]\(((?:\/|#)[^)\s]*)\)/g, (_, t, href) => `<a href="${href}">${t}</a>`);
+const plain = v => String(v ?? '').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
 const exists = p => access(p).then(() => true, () => false);
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 const LANG = {es:'español', en:'inglés', de:'alemán', fr:'francés', it:'italiano', pt:'portugués'};
@@ -200,7 +203,7 @@ for (const input of inputs) {
 
   const isbns = (data.isbns || [data.primary_isbn]).filter(Boolean);
   const languages = (data.languages || ['es']).map(c => LANG[c] || c);
-  const editionDetails = `<details class="book-edition"><summary>Datos de esta obra</summary><dl><div><dt>${languages.length > 1 ? 'Idiomas' : 'Idioma'}</dt><dd>${esc(languages.join(', '))}</dd></div>${isbns.length ? `<div><dt>${isbns.length > 1 ? 'ISBN localizados' : 'ISBN'}</dt><dd><ul class="book-isbns">${isbns.map(x => `<li>${esc(x)}</li>`).join('')}</ul></dd></div>` : ''}</dl></details>`;
+  const editionDetails = `<details class="book-edition"><summary>Datos de esta obra</summary><dl>${data.first_published ? `<div><dt>Primera edición</dt><dd>${esc(String(data.first_published))}${hasOriginal ? ` (<em>${esc(data.original_title)}</em>)` : ''}</dd></div>` : ''}<div><dt>${languages.length > 1 ? 'Idiomas' : 'Idioma'}</dt><dd>${esc(languages.join(', '))}</dd></div>${isbns.length ? `<div><dt>${isbns.length > 1 ? 'ISBN localizados' : 'ISBN'}</dt><dd><ul class="book-isbns">${isbns.map(x => `<li>${esc(x)}</li>`).join('')}</ul></dd></div>` : ''}</dl></details>`;
 
   const loanBlock = hasLoan
     ? `<div class="book-loan" id="bibliotecas-canarias">
@@ -233,6 +236,22 @@ for (const input of inputs) {
     ? `<section class="section alt book-bridge" aria-labelledby="puente"><div class="wrap"><div class="prose"><h2 id="puente">${esc(data.bridge_heading || `${title} y la terapia regresiva`)}</h2>${data.therapy_bridge.map(x => `<p>${esc(x)}</p>`).join('')}</div><div class="actions"><a class="button" href="/como-trabajo/">Conoce cómo trabajo</a><a class="button primary" href="/contacto/">Contacta conmigo</a></div></div></section>`
     : '';
 
+  // Secciones propias opcionales (temas, para quién es…) dentro de «Sobre…».
+  // Los textos admiten enlaces internos con la sintaxis [texto](/ruta/).
+  const extraSections = (data.sections || []).map(sec => {
+    if (!sec.heading || !sec.id) throw new Error(`${input}: cada sección necesita id y heading.`);
+    const paras = (sec.paragraphs || []).map(x => `<p>${inline(x)}</p>`).join('');
+    const list = (sec.list || []).length ? `<ul class="plain-list">${sec.list.map(x => `<li>${inline(x)}</li>`).join('')}</ul>` : '';
+    return `<h2 id="${esc(sec.id)}">${esc(sec.heading)}</h2>${paras}${list}`;
+  }).join('');
+
+  // Preguntas frecuentes opcionales: bloque visible y FAQPage en el JSON-LD.
+  const faq = data.faq || [];
+  for (const f of faq) if (!f.q || !f.a) throw new Error(`${input}: cada pregunta necesita q y a.`);
+  const faqBlock = faq.length
+    ? `<section class="section faq book-faq" aria-labelledby="preguntas"><div class="wrap"><div class="prose"><h2 id="preguntas">${esc(data.faq_heading || `Preguntas frecuentes sobre ${title}`)}</h2>${faq.map((f, i) => `<details name="preguntas-libro"${i === 0 ? ' open' : ''}><summary>${esc(f.q)}</summary><p>${inline(f.a)}</p></details>`).join('')}</div></div></section>`
+    : '';
+
   const relAuthor = await relatedCards(data.related_author_books, authorSlug, known);
   const relRegression = await relatedCards(data.related_regression_books, authorSlug, known);
   const related = [
@@ -246,21 +265,29 @@ for (const input of inputs) {
     author: data.authors.map(x => ({'@type':'Person', name:x.name, ...(x.slug ? {url:`${SITE}/autores/${x.slug}/`} : {})})),
     inLanguage: data.languages || ['es'],
     ...(data.primary_isbn ? {isbn: data.primary_isbn} : {}),
-    ...(hasCover ? {image: `${SITE}${coverSrc}`} : {})
+    ...(hasCover ? {image: `${SITE}${coverSrc}`} : {}),
+    ...(data.book_description ? {description: data.book_description} : {}),
+    ...(data.first_published ? {copyrightYear: String(data.first_published)} : {}),
+    ...(data.keywords ? {keywords: data.keywords.join(', ')} : {})
   };
+  const faqLd = faq.length ? {
+    '@type': 'FAQPage', '@id': `${canonical}#preguntas`, url: canonical, about: {'@id': `${canonical}#libro`},
+    mainEntity: faq.map(f => ({'@type':'Question', name: f.q, acceptedAnswer: {'@type':'Answer', text: plain(f.a)}}))
+  } : null;
   // El BreadcrumbList lo genera _includes/migas.html a partir de la URL.
-  const jsonLd = JSON.stringify({'@context':'https://schema.org', ...bookLd}).replace(/</g, '\\u003c');
+  const jsonLd = JSON.stringify(faqLd ? {'@context':'https://schema.org', '@graph':[bookLd, faqLd]} : {'@context':'https://schema.org', ...bookLd}).replace(/</g, '\\u003c');
 
   const values = {
     MIGAS: JSON.stringify(title),
     TITLE: esc(title), AUTHOR: esc(author.name), AUTHORS_DISPLAY: esc(authorsDisplay), AUTHORS_LINKED: authorsLinked, AUTHOR_SLUG: esc(authorSlug),
     ORIGINAL_LINE: hasOriginal ? `<p class="book-original">Título original: <em>${esc(data.original_title)}</em></p>` : '',
     LEAD: esc(data.lead), COVER_BLOCK: coverBlock, HERO_ACTIONS: heroActions ? `<div class="actions">${heroActions}</div>` : '', EDITION_DETAILS: editionDetails, FLAP: flap,
-    ABOUT: data.about.map(x => `<p>${esc(x)}</p>`).join(''), BRIDGE: bridge,
+    ABOUT_HEADING: esc(data.about_heading || `Sobre ${title}`),
+    ABOUT: data.about.map(x => `<p>${esc(x)}</p>`).join('') + extraSections, BRIDGE: bridge, FAQ: faqBlock,
     LOAN_BLOCK: loanBlock, MORE_OPTIONS: (onlineBlock || purchaseBlock) ? `<div class="book-more-options">${onlineBlock}${purchaseBlock}</div>` : '',
     RELATED: related, JSON_LD: jsonLd, CANONICAL: canonical,
     DESCRIPTION: esc(data.meta_description || metaDescription(title, authorsDisplay, author.name, hasLoan, hasArchive)),
-    PAGE_TITLE: esc(pageTitle(title, authorsDisplay, author.name, hasLoan)),
+    PAGE_TITLE: esc(data.page_title || pageTitle(title, authorsDisplay, author.name, hasLoan)),
     AVAILABILITY_SOURCE: esc(hasLoan ? availabilitySource : ''), WORK_SLUG: esc(data.work_slug)
   };
   // Jekyll procesa las fichas (para incluir el pie común): ningún dato puede
