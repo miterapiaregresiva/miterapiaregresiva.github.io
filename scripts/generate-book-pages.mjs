@@ -30,7 +30,10 @@ async function authorBio(slug) {
     const file = resolve(ROOT, `autores/${slug}/index.html`);
     const html = await exists(file) ? await readFile(file, 'utf8') : '';
     const m = html.match(/<p class="lead">([\s\S]*?)<\/p>/);
-    authorBios.set(slug, m ? m[1] : '');
+    // Retrato con licencia (si la página de autor lo tiene) y su crédito, que debe acompañarlo.
+    const photo = html.match(/<span class="author-photo"><img src="([^"]+)"/);
+    const credit = html.match(/<figure class="author-portrait">[\s\S]*?<figcaption>([\s\S]*?)<\/figcaption>/);
+    authorBios.set(slug, { bio: m ? m[1] : '', photo: photo ? photo[1] : '', credit: photo && credit ? credit[1] : '' });
   }
   return authorBios.get(slug);
 }
@@ -167,9 +170,9 @@ for (const input of inputs) {
 
   // Solapa: quién escribió el libro, como en la solapa de un ejemplar impreso.
   const flapAuthors = [];
-  for (const a of data.authors) if (a.slug) flapAuthors.push({...a, bio: await authorBio(a.slug)});
+  for (const a of data.authors) if (a.slug) flapAuthors.push({...a, ...(await authorBio(a.slug))});
   const flap = flapAuthors.some(a => a.bio)
-    ? `<details class="book-flap" open><summary>Solapa · sobre ${esc(flapAuthors.map(a => a.name).join(' y '))}</summary>${flapAuthors.filter(a => a.bio).map(a => `<div class="book-flap-author"><span class="book-flap-mark" aria-hidden="true">${esc(initials(a.name))}</span><div><p class="book-flap-name">${esc(a.name)}</p><p>${a.bio}</p><a href="/autores/${esc(a.slug)}/">Ver su estante</a></div></div>`).join('')}</details>`
+    ? `<details class="book-flap" open><summary>Solapa · sobre ${esc(flapAuthors.map(a => a.name).join(' y '))}</summary>${flapAuthors.filter(a => a.bio).map(a => `<div class="book-flap-author">${a.photo ? `<span class="book-flap-mark book-flap-photo"><img src="${esc(a.photo)}" alt="" width="52" height="52" loading="lazy" decoding="async"></span>` : `<span class="book-flap-mark" aria-hidden="true">${esc(initials(a.name))}</span>`}<div><p class="book-flap-name">${esc(a.name)}</p><p>${a.bio}</p><a href="/autores/${esc(a.slug)}/">Ver su estante</a>${a.credit ? `<p class="book-flap-credit">${a.credit}</p>` : ''}</div></div>`).join('')}</details>`
     : '';
 
   // Disponibilidad
