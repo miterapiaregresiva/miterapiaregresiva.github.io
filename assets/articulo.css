@@ -1,0 +1,43 @@
+/* Artículos: escala tipográfica de lectura.
+   Cuerpo de 17 px en móvil y 18 px desde 700 px. La medida pasa a 36em
+   (648 px a 18 px, unos 70–75 caracteres): con 66ch la columna crecía con la
+   fuente y estrechaba la ficha «En resumen». Titulares con
+   relación ~1,9 respecto al cuerpo (antes ~2,6 en escritorio). */
+main.articulo{font-size:1.0625rem;--measure:36em}
+@media(min-width:700px){main.articulo{font-size:1.125rem}}
+main.articulo p,main.articulo li{line-height:1.7}
+main.articulo>p{margin:0 0 1.15em}
+main.articulo .smallprint{font-size:.85em}
+
+/* Entrada: H1 36→52 px, entradilla 19→21 px. */
+main.articulo .hero h1{font-size:clamp(2.25rem,1.5rem + 3vw,3.25rem);line-height:1.05;text-wrap:balance}
+main.articulo .lead{font-size:clamp(1.1875rem,1rem + .6vw,1.3125rem);line-height:1.6}
+
+/* H2 de sección 24→34 px; H3 20 px en la fuente del sistema. */
+main.articulo>h2{font-size:clamp(1.5rem,1.15rem + 1.4vw,2.125rem);line-height:1.2;margin:3rem 0 1rem;text-wrap:balance}
+main.articulo h3{font-size:1.25rem;line-height:1.3;font-weight:650;margin:2rem 0 .6rem}
+
+/* Imágenes de sección a todo el ancho de la columna (sin la sangría por defecto de figure). */
+main.articulo>.feature-media{margin:1.25rem 0 1.6rem}
+@media(max-width:699px){main.articulo>.feature-media,main.articulo .hero-media{border-radius:22px}}
+
+/* Pregunta destacada y respuesta debajo. */
+.pregunta-respuesta{margin:2.2rem 0;padding-left:1.15rem;border-left:3px solid var(--accent)}
+.pregunta-respuesta .pregunta{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.3rem,1.1rem + .8vw,1.6rem);line-height:1.3;color:var(--accent-strong);margin:0 0 .6rem;text-wrap:balance}
+.pregunta-respuesta .respuesta{margin:0;text-wrap:pretty}
+.pregunta-respuesta .respuesta strong:first-child{color:var(--text)}
+/* En la entrada, la pregunta sustituye a la entradilla: algo mayor y sin línea lateral. */
+.hero .pregunta-respuesta{margin:0 0 1.75rem;max-width:760px}
+.hero .pregunta-respuesta .pregunta{font-size:clamp(1.45rem,1.15rem + 1.2vw,1.9rem)}
+.hero .pregunta-respuesta .respuesta{color:#474047}
+
+/* Respuesta breve tras una pregunta usada como titular. */
+main.articulo>.respuesta-breve{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.3rem,1.1rem + .8vw,1.6rem);line-height:1.3;color:var(--accent-strong);margin:0 0 .75rem}
+
+/* Sigue leyendo: bloque de cierre más discreto que un H2 de sección. */
+main.articulo>.related-articles{margin-top:3rem;padding-top:1.75rem;border-top:1px solid var(--line)}
+main.articulo .related-articles h2{font-size:clamp(1.35rem,1.2rem + .5vw,1.6rem);margin:0 0 .5rem}
+main.articulo .related-articles li{font-size:1rem}
+
+/* Móvil: texto alineado a la izquierda; justificado en 358 px abría huecos entre palabras. */
+@media(max-width:699px){main.articulo p:not([class]){text-align:left}}

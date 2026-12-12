@@ -13,6 +13,12 @@
     }
   ],
   "lead": "Obra de Morris Netherton y Nancy Shiffrin publicada en 1978 y vinculada a los primeros intentos de sistematizar la terapia de vidas pasadas.",
+  "cover": {
+    "src": "/assets/images/books/morris-netherton-past-lives-therapy.webp",
+    "alt": "Portada de Past Lives Therapy, de Morris Netherton y Nancy Shiffrin",
+    "credit_source": "Edición de Ace Books (1978)",
+    "credit_url": ""
+  },
   "about": [
     "Past Lives Therapy expone el enfoque de Morris Netherton para trabajar en terapia con recuerdos que se presentan como de vidas pasadas, a partir de los problemas que la persona trae a consulta.",
     "El libro, escrito junto a Nancy Shiffrin, es una de las primeras obras dedicadas a describir este tipo de terapia como un método."
