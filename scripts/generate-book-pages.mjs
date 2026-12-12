@@ -23,6 +23,19 @@ const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 const LANG = {es:'español', en:'inglés', de:'alemán', fr:'francés', it:'italiano', pt:'portugués'};
 const ISLAND_ORDER = ['TF','GC','LZ','FV','LP','LG','EH'];
 
+// Resumen de cada autor para la solapa: el «lead» de su página.
+const authorBios = new Map();
+async function authorBio(slug) {
+  if (!authorBios.has(slug)) {
+    const file = resolve(ROOT, `autores/${slug}/index.html`);
+    const html = await exists(file) ? await readFile(file, 'utf8') : '';
+    const m = html.match(/<p class="lead">([\s\S]*?)<\/p>/);
+    authorBios.set(slug, m ? m[1] : '');
+  }
+  return authorBios.get(slug);
+}
+const initials = name => name.split(/\s+/).filter(w => /^[A-ZÁÉÍÓÚ]/.test(w) && w.length > 2).map(w => w[0]).slice(0, 2).join('') || name[0];
+
 async function listBookPages() {
   const base = resolve(ROOT, 'data/book-pages');
   const out = [];
@@ -145,7 +158,19 @@ for (const input of inputs) {
   const hasCover = Boolean(data.cover?.src);
   const coverSrc = hasCover ? data.cover.src : FALLBACK_COVER;
   const coverAlt = hasCover ? (data.cover.alt || `Portada de ${title}`) : `Portada no disponible de ${title}`;
-  const coverBlock = `<figure class="book-cover"><img src="${esc(coverSrc)}" alt="${esc(coverAlt)}" width="300" height="450" fetchpriority="high" decoding="async">${hasCover ? `<figcaption>${creditLine(data.cover.credit_source, data.cover.credit_url).replace(/^<p class="book-credit">|<\/p>$/g, '')}</figcaption>` : ''}</figure>`;
+  // La portada se presenta como un objeto (lomo, esquinas y sombra de libro); si es real, se puede ampliar.
+  const coverImg = `<img src="${esc(coverSrc)}" alt="${esc(coverAlt)}" width="300" height="450" fetchpriority="high" decoding="async">`;
+  const coverBlock = hasCover
+    ? `<figure class="book-cover"><button class="book-object" type="button" data-cover-zoom aria-haspopup="dialog">${coverImg}<span class="book-zoom-hint" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5M10.5 7.5v6M7.5 10.5h6"/></svg></span><span class="visually-hidden">Ampliar la portada</span></button><figcaption>${creditLine(data.cover.credit_source, data.cover.credit_url).replace(/^<p class="book-credit">|<\/p>$/g, '')}</figcaption>`
+      + `<dialog class="book-zoom" aria-label="Portada de ${esc(title)}"><form method="dialog"><button class="book-zoom-close" type="submit" aria-label="Cerrar la portada ampliada">×</button></form><img src="${esc(coverSrc)}" alt="${esc(coverAlt)}" loading="lazy" decoding="async"></dialog></figure>`
+    : `<figure class="book-cover"><div class="book-object">${coverImg}</div></figure>`;
+
+  // Solapa: quién escribió el libro, como en la solapa de un ejemplar impreso.
+  const flapAuthors = [];
+  for (const a of data.authors) if (a.slug) flapAuthors.push({...a, bio: await authorBio(a.slug)});
+  const flap = flapAuthors.some(a => a.bio)
+    ? `<details class="book-flap" open><summary>Solapa · sobre ${esc(flapAuthors.map(a => a.name).join(' y '))}</summary>${flapAuthors.filter(a => a.bio).map(a => `<div class="book-flap-author"><span class="book-flap-mark" aria-hidden="true">${esc(initials(a.name))}</span><div><p class="book-flap-name">${esc(a.name)}</p><p>${a.bio}</p><a href="/autores/${esc(a.slug)}/">Ver su estante</a></div></div>`).join('')}</details>`
+    : '';
 
   // Disponibilidad
   const availabilityEnabled = data.availability_enabled !== false;
@@ -219,7 +244,7 @@ for (const input of inputs) {
     MIGAS: JSON.stringify(title),
     TITLE: esc(title), AUTHOR: esc(author.name), AUTHORS_DISPLAY: esc(authorsDisplay), AUTHORS_LINKED: authorsLinked, AUTHOR_SLUG: esc(authorSlug),
     ORIGINAL_LINE: hasOriginal ? `<p class="book-original">Título original: <em>${esc(data.original_title)}</em></p>` : '',
-    LEAD: esc(data.lead), COVER_BLOCK: coverBlock, HERO_ACTIONS: heroActions ? `<div class="actions">${heroActions}</div>` : '', EDITION_DETAILS: editionDetails,
+    LEAD: esc(data.lead), COVER_BLOCK: coverBlock, HERO_ACTIONS: heroActions ? `<div class="actions">${heroActions}</div>` : '', EDITION_DETAILS: editionDetails, FLAP: flap,
     ABOUT: data.about.map(x => `<p>${esc(x)}</p>`).join(''), BRIDGE: bridge,
     LOAN_BLOCK: loanBlock, MORE_OPTIONS: (onlineBlock || purchaseBlock) ? `<div class="book-more-options">${onlineBlock}${purchaseBlock}</div>` : '',
     RELATED: related, JSON_LD: jsonLd, CANONICAL: canonical,
