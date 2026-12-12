@@ -33,7 +33,7 @@ async function authorBio(slug) {
     // Retrato con licencia (si la página de autor lo tiene) y su crédito, que debe acompañarlo.
     const photo = html.match(/<span class="author-photo"><img src="([^"]+)"/);
     const credit = html.match(/<figure class="author-portrait">[\s\S]*?<figcaption>([\s\S]*?)<\/figcaption>/);
-    authorBios.set(slug, { bio: m ? m[1] : '', photo: photo ? photo[1] : '', credit: photo && credit ? credit[1] : '' });
+    authorBios.set(slug, { bio: m ? m[1] : '', photo: photo ? (/^(\/|https?:)/.test(photo[1]) ? photo[1] : '/' + photo[1]) : '', credit: photo && credit ? credit[1] : '' });
   }
   return authorBios.get(slug);
 }
