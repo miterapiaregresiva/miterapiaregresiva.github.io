@@ -44,9 +44,10 @@
 .author-initials,.author-photo{display:grid;place-items:center;width:150px;height:150px;border-radius:50%;box-shadow:var(--shadow)}
 .author-photo{overflow:hidden;background:var(--surface-soft)}
 .author-initials{background:radial-gradient(circle at 38% 32%,#fbf7fc,#dccbe3);color:var(--accent-strong);font-family:Georgia,"Times New Roman",serif;font-size:3.1rem;letter-spacing:.02em}
-.author-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transform:scale(2.4);transform-origin:47% 16%}
+.author-photo img{width:100%;height:100%;object-fit:cover}
 .author-portrait figcaption{margin-top:.6rem;font-size:.72rem;line-height:1.4;color:var(--muted)}
 .author-portrait figcaption a{color:inherit}
 .author-hero+.author-books{border-top:0;padding-top:0}
 @media(max-width:900px){.author-hero{grid-template-columns:96px minmax(0,1fr)}.author-portrait{width:96px;padding-top:.3rem}.author-initials,.author-photo{width:96px;height:96px}.author-initials{font-size:2rem}}
 @media(max-width:560px){.author-hero{grid-template-columns:1fr;gap:1rem}.author-portrait{width:auto}.author-initials,.author-photo{width:84px;height:84px}.author-initials{font-size:1.8rem}.author-portrait figcaption{max-width:32ch}.author-hero .author-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:.6rem;margin-top:1.3rem}.author-hero .author-fact{padding:.7rem .8rem;font-size:.92rem;line-height:1.4}}
+.author-card-visual.photo img{object-position:50% 30%}
