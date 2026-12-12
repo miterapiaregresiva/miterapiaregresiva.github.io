@@ -38,7 +38,7 @@ button.book-object:hover{transform:perspective(1400px) rotateY(-7deg) translateY
 .book-zoom-close:hover{background:var(--accent-soft)}
 .book-zoom-close:focus-visible{border-radius:50%}
 /* Solapa del autor */
-.book-flap{margin:1.8rem 0 0;max-width:46ch;border-left:2px solid var(--line);padding:0 0 .2rem 1.25rem}
+.book-flap{margin:1.8rem 0 0;max-width:46ch;padding:.35rem 1.25rem 1.1rem;border-radius:14px;background:var(--surface-soft)}
 .book-flap summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
 .book-flap summary{list-style:none}
 .book-flap summary::-webkit-details-marker{display:none}
@@ -46,7 +46,7 @@ button.book-object:hover{transform:perspective(1400px) rotateY(-7deg) translateY
 .book-flap[open] summary::before{transform:rotate(45deg) translate(-2px,-2px)}
 .book-flap-author{display:grid;grid-template-columns:52px minmax(0,1fr);gap:1rem;margin-top:.5rem}
 .book-flap-author+.book-flap-author{margin-top:1.2rem}
-.book-flap-mark{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--accent-soft);color:var(--accent-strong);font-family:Georgia,"Times New Roman",serif;font-size:1.15rem}
+.book-flap-mark{display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--surface);color:var(--accent-strong);font-family:Georgia,"Times New Roman",serif;font-size:1.15rem}
 .book-flap-name{margin:0;font-weight:650}
 .book-flap-author p:not(.book-flap-name){margin:.25rem 0 .55rem;font-size:.98rem;line-height:1.6}
 .book-flap-author a{font-weight:600}
