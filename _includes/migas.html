@@ -20,7 +20,7 @@ buscadores, desde la misma fuente para que nunca difieran.
 {%- assign padre = site.pages | where: "url", "/biblioteca-de-terapia-regresiva/" | first -%}
 {%- if padre.migas -%}
 {%- assign posicion = posicion | plus: 1 -%}
-{%- capture enlaces -%}{{ enlaces }} → <a href="{{ padre.url }}">{{ padre.migas | escape }}</a>{%- endcapture -%}
+{%- capture enlaces -%}{{ enlaces }} <span aria-hidden="true">→</span> <a href="{{ padre.url }}">{{ padre.migas | escape }}</a>{%- endcapture -%}
 {%- capture lista -%}{{ lista }},{"@type":"ListItem","position":{{ posicion }},"name":{{ padre.migas | jsonify }},"item":"{{ sitio }}{{ padre.url }}"}{%- endcapture -%}
 {%- endif -%}
 {%- endif -%}
@@ -29,11 +29,11 @@ buscadores, desde la misma fuente para que nunca difieran.
 {%- assign padre = site.pages | where: "url", ruta | first -%}
 {%- if padre.migas -%}
 {%- assign posicion = posicion | plus: 1 -%}
-{%- capture enlaces -%}{{ enlaces }} → <a href="{{ padre.url }}">{{ padre.migas | escape }}</a>{%- endcapture -%}
+{%- capture enlaces -%}{{ enlaces }} <span aria-hidden="true">→</span> <a href="{{ padre.url }}">{{ padre.migas | escape }}</a>{%- endcapture -%}
 {%- capture lista -%}{{ lista }},{"@type":"ListItem","position":{{ posicion }},"name":{{ padre.migas | jsonify }},"item":"{{ sitio }}{{ padre.url }}"}{%- endcapture -%}
 {%- endif -%}
 {%- endfor -%}
 {%- assign posicion = posicion | plus: 1 -%}
-<nav class="breadcrumbs" aria-label="Migas de pan">{{ enlaces }} → <span aria-current="page">{{ page.migas | escape }}</span></nav>
+<nav class="breadcrumbs" aria-label="Migas de pan">{{ enlaces }} <span aria-hidden="true">→</span> <span aria-current="page">{{ page.migas | escape }}</span></nav>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{{ lista }},{"@type":"ListItem","position":{{ posicion }},"name":{{ page.migas | jsonify }},"item":"{{ sitio }}{{ page.url }}"}]}</script>
 {%- endif -%}
