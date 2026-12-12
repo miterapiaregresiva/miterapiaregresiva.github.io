@@ -19,3 +19,25 @@ document.addEventListener('DOMContentLoaded',()=>{
 // Correos: la dirección va codificada en data-m (base64 del texto invertido)
 // para que no aparezca en el HTML; se compone aquí al cargar la página.
 document.querySelectorAll('a[data-m]').forEach(a=>{let m;try{m=new TextDecoder().decode(Uint8Array.from(atob(a.dataset.m),c=>c.charCodeAt(0))).split('').reverse().join('')}catch(e){return}const q=[];if(a.dataset.subject)q.push('subject='+encodeURIComponent(a.dataset.subject));if(a.hasAttribute('data-page'))q.push('body='+encodeURIComponent('Página: '+location.href+'\n\nDescribe el error:\n'));a.href='mailto:'+m+(q.length?'?'+q.join('&'):'');a.querySelectorAll('[data-mail-text]').forEach(t=>t.textContent=m)});
+// Cabecera móvil: el botón «Menú» pliega y despliega la navegación (≤700 px).
+document.querySelectorAll('.site-header').forEach(header=>{
+  const nav=header.querySelector('.nav'),menu=header.querySelector('.menu'),button=header.querySelector('.mobile-menu-toggle');
+  if(!nav||!menu||!button)return;
+  nav.classList.add('mobile-nav-enhanced');
+  const setOpen=open=>{
+    nav.classList.toggle('mobile-menu-open',open);
+    button.setAttribute('aria-expanded',String(open));
+    const label=button.querySelector('.mobile-menu-label'),icon=button.querySelector('.mobile-menu-icon');
+    if(label)label.textContent=open?'Cerrar':'Menú';
+    if(icon)icon.textContent=open?'×':'☰';
+  };
+  const close=(restoreFocus=false)=>{
+    if(!nav.classList.contains('mobile-menu-open'))return;
+    setOpen(false);
+    if(restoreFocus)button.focus();
+  };
+  button.addEventListener('click',()=>setOpen(!nav.classList.contains('mobile-menu-open')));
+  menu.addEventListener('click',e=>{if(e.target.closest('a'))close(false)});
+  document.addEventListener('click',e=>{if(!nav.contains(e.target))close(false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
+});
