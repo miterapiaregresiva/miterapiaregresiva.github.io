@@ -6,12 +6,18 @@
  *   node scripts/generate-book-pages.mjs data/book-pages/brian-weiss/lazos-de-amor.json [...más JSON]
  *   node scripts/generate-book-pages.mjs --all
  *
+ * Al terminar ejecuta scripts/seo.mjs para rehacer las etiquetas de redes
+ * sociales (Open Graph y Twitter) y el sitemap. Con --no-seo no lo hace (lo usa
+ * scripts/build.mjs, que ya ejecuta seo.mjs al final). Aun así, cada ficha
+ * conserva el bloque <!-- social --> que tuviera, para que nunca se quede sin él.
+ *
  * El HTML generado se versiona en el repositorio; la web no necesita Node.
  * La disponibilidad diaria la pinta assets/book-library.js en el navegador;
  * aquí solo se escribe un resumen estático para quien no ejecuta JavaScript.
  */
 import { readFile, writeFile, mkdir, readdir, access } from 'node:fs/promises';
 import { dirname, resolve, join, relative } from 'node:path';
+import { execFileSync } from 'node:child_process';
 
 const ROOT = resolve(process.cwd());
 const SITE = 'https://miterapiaregresiva.com';
@@ -49,9 +55,11 @@ async function listBookPages() {
   return out;
 }
 
+const flags = new Set(['--all', '--no-seo']);
 const args = process.argv.slice(2);
-if (!args.length) throw new Error('Indica uno o más JSON de data/book-pages/ o --all.');
-const inputs = args.includes('--all') ? await listBookPages() : args.map(a => resolve(ROOT, a));
+const files = args.filter(a => !flags.has(a));
+if (!files.length && !args.includes('--all')) throw new Error('Indica uno o más JSON de data/book-pages/ o --all.');
+const inputs = args.includes('--all') ? await listBookPages() : files.map(a => resolve(ROOT, a));
 const template = await readFile(resolve(ROOT, 'templates/book-detail.html'), 'utf8');
 const availabilityCache = new Map();
 
@@ -265,6 +273,13 @@ for (const input of inputs) {
   if (/{{[A-Z0-9_]+}}/.test(html)) throw new Error(`${input}: la plantilla contiene variables sin resolver.`);
   const output = resolve(ROOT, `autores/${authorSlug}/libros/${data.slug}/index.html`);
   await mkdir(dirname(output), {recursive:true});
+  // Conserva el bloque de etiquetas sociales que escribe scripts/seo.mjs.
+  const previous = await exists(output) ? await readFile(output, 'utf8') : '';
+  const social = previous.match(/<!-- social -->[\s\S]*?<!-- \/social -->/);
+  if (social && !html.includes('<!-- social -->')) html = html.replace('</head>', () => `${social[0]}\n</head>`);
   await writeFile(output, html, 'utf8');
   console.log(`Generada: ${relative(ROOT, output)}`);
 }
+
+// Etiquetas sociales y sitemap al día con lo que se acaba de generar.
+if (!args.includes('--no-seo')) execFileSync(process.execPath, [resolve(ROOT, 'scripts/seo.mjs')], { stdio: 'inherit', cwd: ROOT });

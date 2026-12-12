@@ -8,7 +8,7 @@
 import { execFileSync } from 'node:child_process';
 
 const run = (...args) => execFileSync(process.execPath, args, { stdio: 'inherit' });
-run('scripts/generate-book-pages.mjs', '--all');
+run('scripts/generate-book-pages.mjs', '--all', '--no-seo');
 run('scripts/generate-library.mjs');
 run('scripts/generate-author-shelves.mjs');
 run('scripts/seo.mjs');
