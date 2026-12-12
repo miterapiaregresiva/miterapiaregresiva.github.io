@@ -65,6 +65,9 @@
 .library-elsewhere>.wrap>p{max-width:62ch;color:var(--muted)}
 .library-sources{max-width:46rem;margin:1.2rem 0 2rem}
 .library-authors-link{margin:0}
+.library-cta h2{margin-top:0}
+.library-cta>.wrap>p:not([class]){max-width:62ch}
+.library-cta-action{margin:1.6rem 0 0}
 
 @media(max-width:820px){
   .library-tools{grid-template-columns:1fr}

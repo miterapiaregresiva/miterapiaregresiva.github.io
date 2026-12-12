@@ -18,7 +18,7 @@ import { ROOT, loadBooks, shelf, shelfOrder } from './library-shared.mjs';
 
 const exists = p => access(p).then(() => true, () => false);
 const MARK = /<!-- estante -->[\s\S]*?<!-- \/estante -->/;
-const CSS = '<link rel="stylesheet" href="/assets/library.css?v=20261212-1">';
+const CSS = '<link rel="stylesheet" href="/assets/library.css?v=20261212-2">';
 const JS = '<script src="/assets/library.js?v=20261212-1" defer></script>';
 
 const books = await loadBooks();
