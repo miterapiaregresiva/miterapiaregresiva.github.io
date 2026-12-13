@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Vida después de la vida",
+  "page_title": "Vida después de la vida, de Raymond A. Moody: resumen y claves",
+  "meta_description": "Resumen de Vida después de la vida, de Raymond A. Moody: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "vida-despues-de-la-vida",
   "original_title": "Life After Life",
   "authors": [
@@ -9,11 +11,12 @@
       "slug": "raymond-a-moody"
     }
   ],
-  "lead": "Raymond A. Moody reúne testimonios de personas que estuvieron clínicamente muertas o muy cerca de la muerte y describe los elementos que se repiten en sus relatos.",
+  "lead": "El libro de 1975 con el que Raymond A. Moody dio a conocer las experiencias cercanas a la muerte: testimonios de personas que estuvieron a punto de morir y los elementos que se repiten en sus relatos. Aquí tienes un resumen, sus temas y dónde leerlo.",
   "about": [
     "Vida después de la vida, publicado en 1975 como Life After Life, recoge entrevistas con personas que sobrevivieron a una muerte clínica o a una situación límite y relataron lo que vivieron.",
     "Moody agrupa los elementos que aparecen una y otra vez en esos relatos y popularizó la expresión «experiencia cercana a la muerte».",
-    "En España lo ha publicado la editorial Edaf en varias ediciones."
+    "En España lo ha publicado la editorial Edaf en varias ediciones.",
+    "Es un libro corto y fácil de leer, construido casi por completo con las palabras de los entrevistados. Moody insiste en que no pretende demostrar nada, sino ordenar lo que esas personas cuentan."
   ],
   "languages": [
     "es",
@@ -122,5 +125,56 @@
   ],
   "topics": [
     "Experiencias cercanas a la muerte"
+  ],
+  "book_description": "Testimonios de personas que estuvieron clínicamente muertas o muy cerca de la muerte, y los elementos que se repiten en sus relatos.",
+  "first_published": 1975,
+  "keywords": [
+    "experiencias cercanas a la muerte",
+    "vida después de la muerte",
+    "Raymond A. Moody"
+  ],
+  "about_heading": "Resumen de Vida después de la vida",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Qué cuentan las personas que han estado clínicamente muertas o muy cerca de morir.",
+        "Los rasgos que se repiten: la sensación de paz, salir del propio cuerpo, el túnel, la luz, el encuentro con otros y la revisión de la propia vida.",
+        "La dificultad de poner en palabras lo vivido y la reacción de familiares y médicos.",
+        "Cómo cambia la actitud ante la muerte de quien ha pasado por ello.",
+        "Los límites de lo que estos relatos pueden probar, según el propio autor."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es la lectura clásica si te interesan las experiencias cercanas a la muerte, si has perdido a alguien y te preguntas qué ocurre al morir, o si has vivido algo parecido y quieres saber que no eres la única persona.",
+        "No trata de regresión ni de vidas pasadas. Si es eso lo que buscas, [Muchas vidas, muchos maestros](/autores/brian-weiss/libros/muchas-vidas-muchos-maestros/) o la [biblioteca de terapia regresiva](/biblioteca-de-terapia-regresiva/) te servirán más."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Vida después de la vida?",
+      "a": "Recoge entrevistas con personas que estuvieron clínicamente muertas o muy cerca de la muerte y describe los elementos que aparecen una y otra vez en sus relatos, como la paz, la salida del cuerpo, el túnel o la luz."
+    },
+    {
+      "q": "¿Qué es una experiencia cercana a la muerte?",
+      "a": "Es el nombre que se da a lo que relatan algunas personas que han estado a punto de morir. Moody popularizó la expresión en este libro, publicado en 1975 como Life After Life."
+    },
+    {
+      "q": "¿Tiene continuación?",
+      "a": "Moody amplió el tema en [Reflexiones sobre vida después de la vida](/autores/raymond-a-moody/libros/reflexiones-sobre-vida-despues-de-la-vida/). Años después exploró las regresiones a vidas pasadas en [Regresiones](/autores/raymond-a-moody/libros/regresiones/)."
+    },
+    {
+      "q": "¿Dónde puedo leer Vida después de la vida?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    },
+    {
+      "q": "¿Hace falta creer en lo que cuenta el libro para hacer una regresión?",
+      "a": "No. Puedes hacer una sesión de terapia regresiva sin compartir las ideas del autor ni ninguna otra creencia. Lo explico con más detalle en las [preguntas frecuentes](/preguntas-frecuentes/)."
+    }
   ]
 }
