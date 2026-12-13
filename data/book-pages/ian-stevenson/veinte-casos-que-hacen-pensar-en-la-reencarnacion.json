@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Veinte casos que hacen pensar en la reencarnación",
+  "page_title": "Veinte casos que hacen pensar en la reencarnación: resumen",
+  "meta_description": "Resumen de Veinte casos que hacen pensar en la reencarnación, de Ian Stevenson: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "veinte-casos-que-hacen-pensar-en-la-reencarnacion",
   "original_title": "Twenty Cases Suggestive of Reincarnation",
   "authors": [
@@ -9,11 +11,12 @@
       "slug": "ian-stevenson"
     }
   ],
-  "lead": "El psiquiatra Ian Stevenson documenta veinte casos de niños que decían recordar una vida anterior, investigados sobre el terreno en distintos países.",
+  "lead": "El libro de 1966 en el que el psiquiatra Ian Stevenson documenta, sobre el terreno, veinte casos de niños que decían recordar una vida anterior. Aquí tienes un resumen, sus temas y dónde leerlo.",
   "about": [
     "Publicado originalmente en 1966, el libro reúne veinte casos de niños que hablaban de una vida anterior. Stevenson entrevistó a las familias y a los testigos y comparó lo que contaban los niños con los datos que pudo comprobar.",
     "Los casos proceden de países como India, Sri Lanka, Brasil, Líbano y Alaska. Es una de las obras de referencia en el estudio de los recuerdos espontáneos de vidas anteriores.",
-    "La editorial Mirach publicó la traducción al español en 1992."
+    "La editorial Mirach publicó la traducción al español en 1992.",
+    "Es un libro de investigación, con un estilo detallado y riguroso: no es una lectura ligera."
   ],
   "languages": [
     "es",
@@ -101,5 +104,47 @@
   ],
   "topics": [
     "Investigación de casos"
+  ],
+  "book_description": "Ian Stevenson documenta veinte casos de niños que decían recordar una vida anterior, investigados en distintos países.",
+  "first_published": 1966,
+  "keywords": [
+    "reencarnación",
+    "recuerdos de vidas anteriores en niños",
+    "Ian Stevenson"
+  ],
+  "about_heading": "Resumen de Veinte casos que hacen pensar en la reencarnación",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Niños que hablan espontáneamente de otra vida.",
+        "La comprobación de sus afirmaciones con familias y testigos.",
+        "Marcas de nacimiento y comportamientos asociados.",
+        "Las explicaciones alternativas que el autor considera."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es para quien busca el enfoque más riguroso sobre la reencarnación, alejado de la hipnosis.",
+        "Si prefieres un relato, [Muchas vidas, muchos maestros](/autores/brian-weiss/libros/muchas-vidas-muchos-maestros/) es más accesible."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Veinte casos que hacen pensar en la reencarnación?",
+      "a": "Ian Stevenson investigó a niños que decían recordar una vida anterior, entrevistó a familias y testigos, y comparó lo que contaban con los datos que pudo comprobar."
+    },
+    {
+      "q": "¿Tiene que ver con la regresión?",
+      "a": "No directamente: los casos de Stevenson son recuerdos espontáneos de niños, sin hipnosis. Por eso se cita a menudo como un enfoque distinto."
+    },
+    {
+      "q": "¿Dónde puedo leer Veinte casos que hacen pensar en la reencarnación?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    }
   ]
 }

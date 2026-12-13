@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Regresiones",
+  "page_title": "Regresiones, de Raymond A. Moody: resumen y claves",
+  "meta_description": "Resumen de Regresiones, de Raymond A. Moody: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "regresiones",
   "original_title": "Coming Back: A Psychiatrist Explores Past-Life Journeys",
   "authors": [
@@ -12,11 +14,12 @@
       "name": "Paul Perry"
     }
   ],
-  "lead": "Raymond A. Moody, conocido por su trabajo sobre experiencias cercanas a la muerte, explora la regresión a vidas pasadas, incluidas sus propias regresiones.",
+  "lead": "El libro de 1990 en el que Raymond A. Moody, conocido por sus estudios sobre experiencias cercanas a la muerte, explora la regresión a vidas pasadas y cuenta sus propias regresiones. Aquí tienes un resumen, sus temas y dónde leerlo.",
   "about": [
     "En Regresiones, publicado en 1990 como Coming Back, Moody cuenta cómo pasó del escepticismo a investigar la regresión a vidas pasadas y relata las regresiones que vivió él mismo.",
     "El libro, escrito con Paul Perry, reúne casos y reflexiona sobre el significado que pueden tener estas experiencias para quien las vive.",
-    "La editorial Edaf lo ha publicado en español en varias ediciones."
+    "La editorial Edaf lo ha publicado en español en varias ediciones.",
+    "Lo interesante es el punto de vista: un investigador escéptico que decide probarlo en primera persona."
   ],
   "languages": [
     "es",
@@ -123,5 +126,50 @@
   ],
   "topics": [
     "Regresión y vidas pasadas"
+  ],
+  "book_description": "Raymond A. Moody explora la regresión a vidas pasadas y relata las regresiones que vivió él mismo.",
+  "first_published": 1990,
+  "keywords": [
+    "regresión a vidas pasadas",
+    "Raymond A. Moody"
+  ],
+  "about_heading": "Resumen de Regresiones",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "El paso del escepticismo a la curiosidad.",
+        "Las regresiones del propio autor.",
+        "Casos de otras personas.",
+        "Qué significado pueden tener estas experiencias, más allá de si son literales."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es buena lectura si eres escéptico o escéptica y quieres un enfoque prudente, o si te interesa saber cómo vive una regresión alguien que no estaba convencido.",
+        "Si buscas el relato clásico de un caso, lee [Muchas vidas, muchos maestros](/autores/brian-weiss/libros/muchas-vidas-muchos-maestros/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Regresiones?",
+      "a": "Raymond A. Moody cuenta cómo pasó del escepticismo a investigar la regresión a vidas pasadas, relata sus propias regresiones y reflexiona sobre su significado."
+    },
+    {
+      "q": "¿Es el mismo autor de Vida después de la vida?",
+      "a": "Sí. Moody es conocido sobre todo por [Vida después de la vida](/autores/raymond-a-moody/libros/vida-despues-de-la-vida/), sobre experiencias cercanas a la muerte. Regresiones, escrito con Paul Perry, cambia de tema."
+    },
+    {
+      "q": "¿Dónde puedo leer Regresiones?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    },
+    {
+      "q": "¿Hace falta creer en lo que cuenta el libro para hacer una regresión?",
+      "a": "No. Puedes hacer una sesión de terapia regresiva sin compartir las ideas del autor ni ninguna otra creencia. Lo explico con más detalle en las [preguntas frecuentes](/preguntas-frecuentes/)."
+    }
   ]
 }

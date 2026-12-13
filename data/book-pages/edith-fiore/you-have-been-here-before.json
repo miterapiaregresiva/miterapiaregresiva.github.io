@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Usted ya estuvo aquí",
+  "page_title": "Usted ya estuvo aquí, de Edith Fiore: resumen y claves",
+  "meta_description": "Resumen de Usted ya estuvo aquí, de Edith Fiore: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "you-have-been-here-before",
   "original_title": "You Have Been Here Before: A Psychologist Looks at Past Lives",
   "authors": [
@@ -9,11 +11,12 @@
       "slug": "edith-fiore"
     }
   ],
-  "lead": "La psicóloga Edith Fiore describe casos de su consulta en los que, bajo hipnosis, aparecieron recuerdos que sus pacientes vivieron como pertenecientes a vidas anteriores.",
+  "lead": "El libro de 1978 en el que la psicóloga clínica Edith Fiore cuenta casos de su consulta en los que, bajo hipnosis, aparecieron recuerdos de otras vidas relacionados con los problemas de sus pacientes. Aquí tienes un resumen, sus temas y dónde leerlo.",
   "about": [
     "Usted ya estuvo aquí, publicado originalmente en 1978 como You Have Been Here Before, recoge el trabajo de Edith Fiore como psicóloga clínica con pacientes que, durante sesiones de hipnosis, relataban experiencias que se presentaban como de otras vidas.",
     "Fiore relaciona esos relatos con los problemas por los que sus pacientes acudían a consulta y expone cómo los abordó dentro del proceso terapéutico.",
-    "En España, la editorial Edaf publicó la traducción con el subtítulo «revelación de vidas anteriores»."
+    "En España, la editorial Edaf publicó la traducción con el subtítulo «revelación de vidas anteriores».",
+    "Es uno de los primeros libros que presentaron la regresión como herramienta terapéutica, una década antes de Brian Weiss."
   ],
   "languages": [
     "es",
@@ -96,5 +99,49 @@
   "topics": [
     "Regresión y vidas pasadas",
     "Investigación de casos"
+  ],
+  "book_description": "Edith Fiore describe casos de su consulta en los que, bajo hipnosis, aparecieron recuerdos de vidas anteriores.",
+  "first_published": 1978,
+  "keywords": [
+    "terapia de vidas pasadas",
+    "hipnosis",
+    "Edith Fiore"
+  ],
+  "about_heading": "Resumen de Usted ya estuvo aquí",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Fobias, dolencias y problemas de relación vistos desde otras vidas.",
+        "Cómo integra Fiore la hipnosis en la psicoterapia.",
+        "La curación de síntomas como objetivo."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es para quien quiere conocer los orígenes de la terapia de vidas pasadas, o compararla con la de [Brian Weiss](/autores/brian-weiss/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Usted ya estuvo aquí?",
+      "a": "Edith Fiore cuenta casos de su consulta en los que, bajo hipnosis, aparecieron recuerdos de vidas anteriores, y explica cómo los usó para tratar los problemas de sus pacientes."
+    },
+    {
+      "q": "¿Cuál es el título original?",
+      "a": "You Have Been Here Before: A Psychologist Looks at Past Lives, publicado en 1978."
+    },
+    {
+      "q": "¿Dónde puedo leer Usted ya estuvo aquí?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    },
+    {
+      "q": "¿Hace falta creer en lo que cuenta el libro para hacer una regresión?",
+      "a": "No. Puedes hacer una sesión de terapia regresiva sin compartir las ideas del autor ni ninguna otra creencia. Lo explico con más detalle en las [preguntas frecuentes](/preguntas-frecuentes/)."
+    }
   ]
 }
