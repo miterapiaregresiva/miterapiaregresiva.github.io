@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Exploring Reincarnation",
+  "page_title": "Exploring Reincarnation, de Hans TenDam: resumen en español",
+  "meta_description": "Exploring Reincarnation, de Hans TenDam, explicado en español: de qué trata, sus temas, para quién es y cómo conseguirlo.",
   "slug": "exploring-reincarnation",
   "original_title": "Exploring Reincarnation",
   "authors": [
@@ -88,5 +90,40 @@
   "topics": [
     "Regresión y vidas pasadas",
     "Investigación de casos"
+  ],
+  "book_description": "Hans TenDam repasa la idea de la reencarnación en distintas tradiciones e investigaciones y la relaciona con la terapia de vidas pasadas.",
+  "keywords": [
+    "reencarnación",
+    "terapia de vidas pasadas",
+    "Hans TenDam"
+  ],
+  "about_heading": "Resumen de Exploring Reincarnation en español",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "La reencarnación en distintas culturas y épocas.",
+        "Las investigaciones sobre recuerdos de vidas pasadas.",
+        "La terapia de vidas pasadas en Europa."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es para quien lee en inglés y busca una visión de conjunto, más amplia que un libro de casos. TenDam es una referencia en la formación de terapeutas regresivos en Europa."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Exploring Reincarnation?",
+      "a": "Es un repaso amplio a la idea de la reencarnación: cómo la han entendido distintas tradiciones e investigadores, con casos y con la experiencia de Hans TenDam en la terapia de vidas pasadas."
+    },
+    {
+      "q": "¿Está Exploring Reincarnation en español?",
+      "a": "No hemos localizado ninguna edición en español. Más abajo, en [cómo conseguirlo](#conseguir), tienes los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo en inglés."
+    }
   ]
 }

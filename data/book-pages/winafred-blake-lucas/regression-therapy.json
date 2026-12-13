@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Regression Therapy",
+  "page_title": "Regression Therapy, de Winafred Blake Lucas: resumen en español",
+  "meta_description": "Regression Therapy, de Winafred Blake Lucas, explicado en español: de qué trata, sus temas, para quién es y cómo conseguirlo.",
   "slug": "regression-therapy",
   "original_title": "Regression Therapy: A Handbook for Professionals",
   "authors": [
@@ -91,5 +93,41 @@
   ],
   "topics": [
     "Métodos y práctica"
+  ],
+  "book_description": "Compendio en dos volúmenes sobre terapia regresiva, editado por Winafred Blake Lucas con aportaciones de varios profesionales.",
+  "first_published": 1993,
+  "keywords": [
+    "terapia regresiva",
+    "Winafred Blake Lucas"
+  ],
+  "about_heading": "Resumen de Regression Therapy en español",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Historia y fundamentos de la terapia regresiva.",
+        "Técnicas e indicaciones.",
+        "Experiencias prenatales, nacimiento, infancia y muerte.",
+        "Controversias del campo."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es una obra de referencia para profesionales. Si te acercas por primera vez al tema, lee antes [qué es la terapia regresiva](/terapia-regresiva/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Regression Therapy?",
+      "a": "Es un manual en dos volúmenes, de 1993, que reúne la introducción histórica y metodológica de Winafred Blake Lucas y capítulos de otros profesionales sobre técnicas y ámbitos de la terapia regresiva."
+    },
+    {
+      "q": "¿Está Regression Therapy en español?",
+      "a": "No hemos localizado ninguna edición en español. Más abajo, en [cómo conseguirlo](#conseguir), tienes los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo en inglés."
+    }
   ]
 }

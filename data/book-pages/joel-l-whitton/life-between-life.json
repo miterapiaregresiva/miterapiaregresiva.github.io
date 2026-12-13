@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Life Between Life",
+  "page_title": "Life Between Life, de Joel L. Whitton: resumen en español",
+  "meta_description": "Life Between Life, de Joel L. Whitton, explicado en español: de qué trata, sus temas, para quién es y cómo conseguirlo.",
   "slug": "life-between-life",
   "original_title": "Life Between Life: Scientific Explorations into the Void Separating One Incarnation from the Next",
   "authors": [
@@ -94,5 +96,41 @@
   ],
   "topics": [
     "Vida entre vidas"
+  ],
+  "book_description": "Joel L. Whitton y Joe Fisher presentan casos de hipnosis sobre vidas anteriores y el periodo entre una vida y otra.",
+  "first_published": 1986,
+  "keywords": [
+    "vida entre vidas",
+    "hipnosis",
+    "Joel L. Whitton"
+  ],
+  "about_heading": "Resumen de Life Between Life en español",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Recuerdos de vidas anteriores bajo hipnosis.",
+        "El periodo entre una vida y otra.",
+        "La planificación de la vida siguiente."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Te interesará si te atrae la «vida entre vidas» y quieres leer un antecedente de los libros de [Michael Newton](/autores/michael-newton/), publicado años antes."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Life Between Life?",
+      "a": "Joel L. Whitton, psiquiatra, presenta casos de hipnosis en los que las personas describen vidas anteriores y el periodo entre una vida y otra. Lo escribió con el periodista Joe Fisher y se publicó en 1986."
+    },
+    {
+      "q": "¿Está Life Between Life en español?",
+      "a": "No hemos localizado ninguna edición en español. Más abajo, en [cómo conseguirlo](#conseguir), tienes los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo en inglés."
+    }
   ]
 }
