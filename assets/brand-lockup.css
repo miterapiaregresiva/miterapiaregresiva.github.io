@@ -20,7 +20,7 @@
 @media(max-width:700px){.site-footer .footer-grid>nav:first-of-type,.site-footer .footer-grid>nav:last-of-type{align-items:center;text-align:center}}
 .footer-legal .footer-seal{margin:1.75rem 0 0;display:flex;justify-content:center}
 .footer-seal a{display:inline-flex;border-radius:.5rem}
-.footer-seal img{display:block;width:56px;height:56px}
+.footer-seal img{display:block;width:40px;height:40px}
 @media(max-width:700px){.site-footer{padding-bottom:6.5rem}}
 
 /* Cabecera móvil compacta (≤700 px): marca en una línea y menú plegable con botón «Menú».
