@@ -51,3 +51,8 @@
   .mobile-menu-toggle{padding-inline:.6rem}
   .site-header .mobile-nav-enhanced.mobile-menu-open .menu{padding-inline:1rem}
 }
+/* Entrada «Contacta» del menú como botón (menu.yml: boton: true) */
+.site-header .menu a.menu-cta{background:var(--accent);color:#fff;font-weight:600;padding-inline:1rem}
+.site-header .menu a.menu-cta:hover,.site-header .menu a.menu-cta[aria-current]{background:var(--accent-strong);color:#fff}
+@media(min-width:901px){.site-header .menu a.menu-cta{margin-left:.4rem}}
+.site-header .mobile-nav-enhanced.mobile-menu-open .menu a.menu-cta{justify-content:center!important;text-align:center!important;margin-top:.35rem;border-radius:999px}

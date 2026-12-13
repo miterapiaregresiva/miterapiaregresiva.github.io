@@ -110,7 +110,12 @@
     {
       "title": "Past Lives Therapy",
       "slug": "past-lives-therapy",
-      "author_slug": "morris-netherton"
+      "author_slug": "morris-netherton",
+      "cover": "/assets/images/books/morris-netherton-past-lives-therapy.webp",
+      "credit": {
+        "source": "Edición de Ace Books (1978)",
+        "url": ""
+      }
     },
     {
       "title": "Regression Therapy",
