@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Past Lives Therapy",
+  "page_title": "Past Lives Therapy, de Morris Netherton: resumen en español",
+  "meta_description": "Past Lives Therapy, de Morris Netherton, explicado en español: de qué trata, sus temas, para quién es y cómo conseguirlo.",
   "slug": "past-lives-therapy",
   "original_title": "Past Lives Therapy",
   "authors": [
@@ -89,5 +91,40 @@
   "topics": [
     "Regresión y vidas pasadas",
     "Métodos y práctica"
+  ],
+  "book_description": "Morris Netherton y Nancy Shiffrin describen uno de los primeros métodos de terapia de vidas pasadas.",
+  "first_published": 1978,
+  "keywords": [
+    "terapia de vidas pasadas",
+    "Morris Netherton"
+  ],
+  "about_heading": "Resumen de Past Lives Therapy en español",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Cómo parte la terapia de los problemas actuales de la persona.",
+        "El trabajo con recuerdos de otras vidas sin hipnosis profunda.",
+        "Casos de consulta."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es para quien quiere conocer los orígenes de la terapia de vidas pasadas como método, en paralelo a [Usted ya estuvo aquí](/autores/edith-fiore/libros/you-have-been-here-before/), de Edith Fiore."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Past Lives Therapy?",
+      "a": "Morris Netherton expone su forma de trabajar en terapia con recuerdos de vidas pasadas, partiendo de los problemas que la persona trae a la consulta. Se publicó en 1978."
+    },
+    {
+      "q": "¿Está Past Lives Therapy en español?",
+      "a": "No hemos localizado ninguna edición en español. Más abajo, en [cómo conseguirlo](#conseguir), tienes los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo en inglés."
+    }
   ]
 }

@@ -1,5 +1,7 @@
 {
   "title": "Life Between Lives",
+  "page_title": "Life Between Lives, de Michael Newton: resumen en español",
+  "meta_description": "Life Between Lives, de Michael Newton, explicado en español: de qué trata, sus temas, para quién es y cómo conseguirlo.",
   "slug": "life-between-lives",
   "original_title": "Life Between Lives: Hypnotherapy for Spiritual Regression",
   "authors": [
@@ -133,5 +135,43 @@
   "topics": [
     "Vida entre vidas",
     "Métodos y práctica"
+  ],
+  "book_description": "Manual de Michael Newton sobre su método de hipnosis para la regresión espiritual o vida entre vidas.",
+  "first_published": 2004,
+  "keywords": [
+    "vida entre vidas",
+    "regresión espiritual",
+    "hipnosis",
+    "Michael Newton"
+  ],
+  "about_heading": "Resumen de Life Between Lives en español",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "La preparación de la persona antes de la sesión.",
+        "La profundización del trance.",
+        "El paso de las vidas pasadas a la «vida entre vidas».",
+        "Las preguntas durante la sesión."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Está pensado sobre todo para profesionales de la hipnosis. Si te interesan los relatos más que la técnica, empieza por [El viaje de las almas](/autores/michael-newton/libros/el-viaje-de-las-almas/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Life Between Lives?",
+      "a": "Es el manual en el que Michael Newton explica paso a paso el método de hipnosis que usaba para sus sesiones de regresión espiritual o «vida entre vidas»."
+    },
+    {
+      "q": "¿Está Life Between Lives en español?",
+      "a": "No hemos localizado ninguna edición en español. Más abajo, en [cómo conseguirlo](#conseguir), tienes los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo en inglés."
+    }
   ]
 }
