@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Muchas vidas, muchos maestros",
+  "page_title": "Muchas vidas, muchos maestros, de Brian Weiss: resumen y claves",
+  "meta_description": "Resumen sin spoilers de Muchas vidas, muchos maestros (Brian Weiss): de qué trata, sus temas, para quién es y dónde leerlo o pedirlo prestado.",
   "slug": "muchas-vidas-muchos-maestros",
   "original_title": "Many Lives, Many Masters",
   "authors": [
@@ -9,11 +11,12 @@
       "slug": "brian-weiss"
     }
   ],
-  "lead": "Relato de Brian Weiss sobre el tratamiento de una paciente a la que identifica como Catherine y las experiencias de regresión que describe durante las sesiones.",
+  "lead": "El libro de 1988 en el que el psiquiatra Brian Weiss cuenta cómo las sesiones de regresión con una paciente, Catherine, cambiaron su manera de entender la terapia. Aquí tienes un resumen sin destripar el final, sus temas principales y dónde leerlo.",
   "about": [
-    "Muchas vidas, muchos maestros relata el tratamiento de Catherine, una paciente que acude a Brian Weiss por ansiedad, fobias y otros problemas emocionales. Durante las sesiones, el autor describe el uso de hipnosis y regresión y recoge escenas que la paciente presenta como pertenecientes a otras vidas.",
-    "El libro sigue el desarrollo de esas sesiones, los vínculos que se establecen entre determinados episodios relatados y los síntomas de Catherine, y la aparición de mensajes atribuidos a unas figuras que el texto denomina «Maestros».",
-    "La narración incluye también el cambio que estas experiencias producen en la forma en que Weiss aborda su práctica y sus reflexiones sobre la muerte, la reencarnación y el trabajo terapéutico."
+    "Brian Weiss era un psiquiatra de formación académica, jefe de psiquiatría en un hospital de Miami, y se describe a sí mismo como escéptico ante todo lo que no pudiera medirse. A su consulta llega Catherine, una mujer joven con ansiedad, fobias, pesadillas y ataques de pánico que la terapia convencional apenas alivia.",
+    "Tras meses sin avances, Weiss prueba con la hipnosis para que Catherine recuerde episodios olvidados de su infancia. En una de esas sesiones ella empieza a describir escenas que sitúa en otras épocas y en otras vidas. El autor cuenta su desconcierto y cómo, a medida que las sesiones avanzan, los síntomas de Catherine empiezan a ceder.",
+    "En los estados más profundos aparecen además mensajes que Catherine atribuye a unas figuras que el libro llama «Maestros», con reflexiones sobre la muerte, el aprendizaje del alma y el sentido de la vida. Algunos de esos mensajes tocan la vida personal del propio Weiss, y el libro acaba siendo también la historia de cómo cambia él.",
+    "Es una lectura breve y narrativa, escrita como un relato de casos más que como un ensayo. No hace falta saber nada de regresión para seguirla."
   ],
   "languages": [
     "es"
@@ -180,5 +183,71 @@
   ],
   "topics": [
     "Regresión y vidas pasadas"
+  ],
+  "book_description": "Relato de Brian Weiss sobre el tratamiento de una paciente, Catherine, y las experiencias de regresión a vidas pasadas que describe durante las sesiones.",
+  "first_published": 1988,
+  "keywords": [
+    "regresión a vidas pasadas",
+    "reencarnación",
+    "hipnosis",
+    "terapia regresiva",
+    "Brian Weiss"
+  ],
+  "about_heading": "Resumen de Muchas vidas, muchos maestros (sin spoilers)",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Las vidas pasadas y la reencarnación, contadas a través de un caso concreto.",
+        "La relación entre recuerdos de otras vidas y síntomas actuales, como miedos o fobias que no se explican por la biografía.",
+        "La muerte y lo que ocurre después, según los relatos de la paciente.",
+        "Los mensajes de los «Maestros»: el amor, la paciencia y el aprendizaje como sentido de la existencia.",
+        "El choque entre la formación científica del autor y lo que presencia en su consulta.",
+        "El vínculo entre terapeuta y paciente, y cómo un proceso terapéutico transforma a ambos."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es una buena puerta de entrada si te acercas por primera vez a la regresión o a la idea de las vidas pasadas, si te interesa la experiencia de un médico que se enfrenta a algo que no esperaba, o si has oído hablar de la terapia regresiva y quieres entender de dónde viene buena parte de su popularidad.",
+        "Si buscas un estudio científico o un manual técnico, este no es ese libro: es un testimonio en primera persona. Para una mirada más amplia, la [biblioteca de terapia regresiva](/biblioteca-de-terapia-regresiva/) reúne otros autores y enfoques."
+      ]
+    },
+    {
+      "id": "leerlo-hoy",
+      "heading": "Qué tener en cuenta al leerlo hoy",
+      "paragraphs": [
+        "El libro cuenta un caso tal como lo vivió y lo interpretó su autor. Cada lector decide qué hace con lo que narra, y no hace falta creer en la reencarnación para disfrutarlo ni para sacarle partido.",
+        "Una sesión de terapia regresiva actual no tiene por qué parecerse a las de Catherine: cada persona vive la regresión a su manera, y no todo el mundo ve imágenes ni recuerda otras vidas. Si te lo preguntas, lo explico en [qué es la terapia regresiva](/terapia-regresiva/) y en las [preguntas frecuentes](/preguntas-frecuentes/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Muchas vidas, muchos maestros?",
+      "a": "Del tratamiento de Catherine, una paciente con ansiedad y fobias, por parte del psiquiatra Brian Weiss. Bajo hipnosis, ella describe escenas que sitúa en vidas pasadas y transmite mensajes que atribuye a unos «Maestros». El libro narra esas sesiones y cómo cambian a la paciente y al propio autor."
+    },
+    {
+      "q": "¿Es una historia real?",
+      "a": "Brian Weiss la presenta como un caso real de su consulta, con la paciente identificada como Catherine. Lo que el libro recoge son los relatos de la paciente y la interpretación del autor; no hay forma independiente de comprobar esos recuerdos, así que cada lector lo valora a su manera."
+    },
+    {
+      "q": "¿Cuándo se publicó?",
+      "a": "Se publicó en Estados Unidos en 1988 con el título Many Lives, Many Masters. En español ha tenido varias ediciones y sigue reeditándose."
+    },
+    {
+      "q": "¿Tiene continuación?",
+      "a": "No hay una segunda parte directa, pero Weiss siguió escribiendo sobre el tema. [A través del tiempo](/autores/brian-weiss/libros/a-traves-del-tiempo/) recoge más casos de su consulta, [Los mensajes de los sabios](/autores/brian-weiss/libros/los-mensajes-de-los-sabios/) desarrolla las enseñanzas de los «Maestros» y [Lazos de amor](/autores/brian-weiss/libros/lazos-de-amor/) cuenta otra historia de pacientes vinculados entre vidas."
+    },
+    {
+      "q": "¿Dónde puedo leerlo gratis?",
+      "a": "Puedes pedirlo prestado en las [bibliotecas públicas de Canarias](#bibliotecas-canarias) o consultar los ejemplares de préstamo digital de [Internet Archive](#leer-online). Más abajo tienes también enlaces para comprarlo nuevo o de segunda mano."
+    },
+    {
+      "q": "¿Hace falta creer en la reencarnación para hacer una regresión?",
+      "a": "No. Puedes hacer una sesión de terapia regresiva sin compartir las ideas de Brian Weiss ni ninguna otra creencia. Lo explico con más detalle en las [preguntas frecuentes](/preguntas-frecuentes/)."
+    }
   ]
 }
