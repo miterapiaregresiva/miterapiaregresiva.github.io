@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded',()=>{
 });
 // Correos: la dirección va codificada en data-m (base64 del texto invertido)
 // para que no aparezca en el HTML; se compone aquí al cargar la página.
-document.querySelectorAll('a[data-m]').forEach(a=>{let m;try{m=new TextDecoder().decode(Uint8Array.from(atob(a.dataset.m),c=>c.charCodeAt(0))).split('').reverse().join('')}catch(e){return}const q=[];if(a.dataset.subject)q.push('subject='+encodeURIComponent(a.dataset.subject));if(a.hasAttribute('data-page'))q.push('body='+encodeURIComponent('Página: '+location.href+'\n\nDescribe el error:\n'));a.href='mailto:'+m+(q.length?'?'+q.join('&'):'');a.querySelectorAll('[data-mail-text]').forEach(t=>t.textContent=m)});
+document.querySelectorAll('a[data-m]').forEach(a=>{let m;try{m=new TextDecoder().decode(Uint8Array.from(atob(a.dataset.m),c=>c.charCodeAt(0))).split('').reverse().join('')}catch(e){return}const q=[];if(a.dataset.subject)q.push('subject='+encodeURIComponent(a.dataset.subject));if(a.hasAttribute('data-page')){const u=new URL(location.href);u.searchParams.delete('interno');q.push('body='+encodeURIComponent('Página: '+u.href+'\n\nDescribe el error:\n'))};a.href='mailto:'+m+(q.length?'?'+q.join('&'):'');a.querySelectorAll('[data-mail-text]').forEach(t=>t.textContent=m)});
 // Cabecera móvil: el botón «Menú» pliega y despliega la navegación (≤700 px).
 document.querySelectorAll('.site-header').forEach(header=>{
   const nav=header.querySelector('.nav'),menu=header.querySelector('.menu'),button=header.querySelector('.mobile-menu-toggle');
@@ -41,3 +41,21 @@ document.querySelectorAll('.site-header').forEach(header=>{
   document.addEventListener('click',e=>{if(!nav.contains(e.target))close(false)});
   document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)});
 });
+// Analítica: eventos de contacto explícitos (correo, WhatsApp y teléfono de
+// la consulta). Delegación en document para que cubra todas las páginas, los
+// enlaces creados por JS y el botón flotante. Sin preventDefault ni retrasos:
+// el enlace se abre igual. Si GA no está cargado (otro dominio o sin
+// consentimiento; consent.js marca window.mtrGaActivo) no se hace nada, así
+// no quedan en cola clics anteriores a aceptar. No cuenta el correo de Gofio Design
+// («Notificar un error»), ni los teléfonos y correos de las bibliotecas.
+document.addEventListener('click',e=>{
+  const a=e.target.closest&&e.target.closest('a[href]');
+  if(!a||typeof window.gtag!=='function'||!window.mtrGaActivo)return;
+  const href=a.getAttribute('href')||'';
+  if(/gofiodesign/i.test(href))return;
+  const ubicacion=a.classList.contains('whatsapp-float')?'boton_flotante':a.closest('header')?'cabecera':a.closest('footer')?'pie':'contenido';
+  const datos=metodo=>({metodo,ubicacion,pagina:location.pathname});
+  if(/^mailto:miterapiaregresiva@/i.test(href))window.gtag('event','contacto_email',datos('email'));
+  else if(/^https?:\/\/(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)\//i.test(href)&&/34650805613/.test(href))window.gtag('event','contacto_whatsapp',datos('whatsapp'));
+  else if(/^tel:\+?(34)?650805613$/i.test(href.replace(/[\s.-]/g,'')))window.gtag('event','contacto_telefono',datos('telefono'));
+},{capture:true});

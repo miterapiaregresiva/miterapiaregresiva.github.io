@@ -13,6 +13,25 @@
   const NOTICE_VERSION=2;
   const MAX_AGE=365*24*60*60*1000;
   const POLICY='/politica-de-cookies/';
+  // GA solo mide en el dominio de producción: copias locales, vistas previas
+  // o cualquier otro dominio no cargan gtag.js ni envían datos a la propiedad.
+  const MTR_HOST_OK=/^(www\.)?miterapiaregresiva\.com$/.test(location.hostname);
+
+  // Tráfico interno sin depender de la IP: abrir cualquier página con
+  // ?interno=1 marca este navegador (localStorage, técnico) y ?interno=0 lo
+  // desmarca. El parámetro se quita de la barra de direcciones para que no
+  // llegue a GA, al enlace «Notificar un error» ni a lo que se copie o comparta.
+  (()=>{
+    try{
+      const p=new URLSearchParams(location.search);
+      if(!p.has('interno'))return;
+      if(p.get('interno')==='1')localStorage.setItem('mtr_interno','1');
+      if(p.get('interno')==='0')localStorage.removeItem('mtr_interno');
+      p.delete('interno');
+      const q=p.toString();
+      history.replaceState(history.state,'',location.pathname+(q?`?${q}`:'')+location.hash);
+    }catch{}
+  })();
 
   // Consent Mode v2: valores por defecto antes de cualquier etiqueta de Google.
   window.dataLayer=window.dataLayer||[];
@@ -51,10 +70,15 @@
   let loaded=false;
   const grant=()=>{
     window.gtag('consent','update',{analytics_storage:'granted'});
-    if(loaded)return;
+    if(loaded||!MTR_HOST_OK)return;
     loaded=true;
+    let mtrInterno=false;
+    try{mtrInterno=localStorage.getItem('mtr_interno')==='1'}catch{}
+    const config={allow_google_signals:false,allow_ad_personalization_signals:false};
+    if(mtrInterno)config.traffic_type='internal';
     window.gtag('js',new Date());
-    window.gtag('config',GA_ID,{allow_google_signals:false,allow_ad_personalization_signals:false});
+    window.gtag('config',GA_ID,config);
+    window.mtrGaActivo=true;
     const s=document.createElement('script');
     s.async=true;
     s.src=`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`;
