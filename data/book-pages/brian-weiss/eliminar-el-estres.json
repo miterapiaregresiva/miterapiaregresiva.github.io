@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Eliminar el estrés",
+  "page_title": "Eliminar el estrés, de Brian Weiss: resumen y claves",
+  "meta_description": "Resumen de Eliminar el estrés, de Brian Weiss: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "eliminar-el-estres",
   "original_title": "Eliminating Stress, Finding Inner Peace",
   "authors": [
@@ -9,11 +11,12 @@
       "slug": "brian-weiss"
     }
   ],
-  "lead": "Guía práctica de Brian Weiss centrada en el estrés, la relajación, la meditación y la visualización.",
+  "lead": "La guía de Brian Weiss contra el estrés, publicada en 2003: técnicas de relajación, respiración, meditación y visualización para la vida diaria. Aquí tienes un resumen, sus temas y dónde leerlo.",
   "about": [
     "Eliminar el estrés presenta la visión de Brian Weiss sobre el estrés cotidiano y reúne técnicas de relajación, respiración, meditación y visualización.",
     "El libro describe distintas formas en que el estrés puede aparecer en la vida diaria y propone ejercicios para trabajar la tensión, la atención y la calma.",
-    "La obra adopta un formato práctico, con explicaciones breves y ejercicios orientados a incorporar estas técnicas a la rutina personal."
+    "La obra adopta un formato práctico, con explicaciones breves y ejercicios orientados a incorporar estas técnicas a la rutina personal.",
+    "Es un libro de práctica más que de lectura: está pensado para volver a él cuando haga falta."
   ],
   "languages": [
     "es"
@@ -146,5 +149,48 @@
   ],
   "topics": [
     "Relajación y meditación"
+  ],
+  "book_description": "Guía práctica de Brian Weiss con técnicas de relajación, respiración, meditación y visualización contra el estrés.",
+  "first_published": 2003,
+  "keywords": [
+    "estrés",
+    "relajación",
+    "meditación",
+    "Brian Weiss"
+  ],
+  "about_heading": "Resumen de Eliminar el estrés",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "De dónde viene el estrés cotidiano según el autor.",
+        "Respiración y relajación.",
+        "Meditación y visualización.",
+        "La paz interior como objetivo."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es para quien busca herramientas sencillas para el estrés y conoce o le interesa la mirada de Weiss.",
+        "No trata de regresión. Si es eso lo que buscas, mira [Espejos del tiempo](/autores/brian-weiss/libros/espejos-del-tiempo/) o [A través del tiempo](/autores/brian-weiss/libros/a-traves-del-tiempo/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Eliminar el estrés?",
+      "a": "Es una guía práctica con técnicas de relajación, respiración, meditación y visualización para manejar el estrés del día a día."
+    },
+    {
+      "q": "¿Habla de vidas pasadas?",
+      "a": "Muy poco. Es un libro de técnicas para la calma, no de regresión."
+    },
+    {
+      "q": "¿Dónde puedo leer Eliminar el estrés?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    }
   ]
 }

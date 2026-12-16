@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Reflexiones sobre vida después de la vida",
+  "page_title": "Reflexiones sobre vida después de la vida: resumen y claves",
+  "meta_description": "Resumen de Reflexiones sobre vida después de la vida, de Raymond A. Moody: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "reflexiones-sobre-vida-despues-de-la-vida",
   "original_title": "Reflections on Life After Life",
   "authors": [
@@ -9,10 +11,11 @@
       "slug": "raymond-a-moody"
     }
   ],
-  "lead": "Continuación de Vida después de la vida en la que Raymond A. Moody añade nuevos testimonios y responde a cuestiones que había planteado el primer libro.",
+  "lead": "La continuación de Vida después de la vida, publicada en 1977: Raymond A. Moody suma nuevos testimonios de experiencias cercanas a la muerte y responde a las preguntas que suscitó el primer libro. Aquí tienes un resumen y dónde leerlo.",
   "about": [
     "Publicado en 1977, Reflexiones sobre vida después de la vida amplía el trabajo del libro anterior con nuevos casos de experiencias cercanas a la muerte.",
-    "Moody dedica parte de la obra a las preguntas y objeciones que recibió tras la publicación de Vida después de la vida."
+    "Moody dedica parte de la obra a las preguntas y objeciones que recibió tras la publicación de Vida después de la vida.",
+    "Es más breve que el primero y tiene sentido leerlo después de él."
   ],
   "languages": [
     "es",
@@ -120,5 +123,44 @@
   ],
   "topics": [
     "Experiencias cercanas a la muerte"
+  ],
+  "book_description": "Continuación de Vida después de la vida, con nuevos testimonios de experiencias cercanas a la muerte.",
+  "first_published": 1977,
+  "keywords": [
+    "experiencias cercanas a la muerte",
+    "Raymond A. Moody"
+  ],
+  "about_heading": "Resumen de Reflexiones sobre vida después de la vida",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Nuevos testimonios de experiencias cercanas a la muerte.",
+        "Elementos que no aparecían en el primer libro.",
+        "Las preguntas y objeciones de lectores y médicos."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es para quien ya leyó [Vida después de la vida](/autores/raymond-a-moody/libros/vida-despues-de-la-vida/) y quiere más."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Reflexiones sobre vida después de la vida?",
+      "a": "Amplía Vida después de la vida con nuevos casos de experiencias cercanas a la muerte y responde a las preguntas y críticas que recibió el primer libro."
+    },
+    {
+      "q": "¿Hay que leer antes Vida después de la vida?",
+      "a": "Sí, es lo recomendable: este libro da por conocido el primero, [Vida después de la vida](/autores/raymond-a-moody/libros/vida-despues-de-la-vida/)."
+    },
+    {
+      "q": "¿Dónde puedo leer Reflexiones sobre vida después de la vida?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    }
   ]
 }

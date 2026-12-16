@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Meditación",
+  "page_title": "Meditación, de Brian Weiss: resumen y claves",
+  "meta_description": "Resumen de Meditación, de Brian Weiss: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "meditacion",
   "original_title": "Meditation",
   "authors": [
@@ -9,7 +11,7 @@
       "slug": "brian-weiss"
     }
   ],
-  "lead": "Introducción práctica de Brian Weiss a la meditación, con ejercicios de relajación, atención y visualización.",
+  "lead": "Una introducción breve de Brian Weiss a la meditación, publicada en 2002, con ejercicios de respiración, atención y visualización. Aquí tienes un resumen, sus temas y dónde leerlo.",
   "about": [
     "Meditación reúne explicaciones y ejercicios de Brian Weiss destinados a introducir al lector en prácticas de relajación, atención y meditación.",
     "La obra incluye pautas de respiración, visualización y concentración, junto con reflexiones sobre la calma, el estrés y el bienestar personal.",
@@ -143,5 +145,47 @@
   ],
   "topics": [
     "Relajación y meditación"
+  ],
+  "book_description": "Introducción práctica de Brian Weiss a la meditación, con ejercicios de relajación, atención y visualización.",
+  "first_published": 2002,
+  "keywords": [
+    "meditación",
+    "relajación",
+    "Brian Weiss"
+  ],
+  "about_heading": "Resumen de Meditación",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Qué es meditar y para qué sirve, según el autor.",
+        "Respiración y relajación.",
+        "Atención y visualización.",
+        "La calma como base del bienestar."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es para quien quiere empezar a meditar con un texto corto y sencillo.",
+        "Si te interesa la regresión, este no es el libro: prueba [Espejos del tiempo](/autores/brian-weiss/libros/espejos-del-tiempo/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Meditación?",
+      "a": "Es una introducción breve a la meditación, con pautas de respiración, atención y visualización."
+    },
+    {
+      "q": "¿Incluye audio?",
+      "a": "Algunas ediciones se publicaron con material de audio para seguir los ejercicios guiados."
+    },
+    {
+      "q": "¿Dónde puedo leer Meditación?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    }
   ]
 }
