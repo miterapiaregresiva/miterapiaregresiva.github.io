@@ -28,7 +28,7 @@ const PAGE_IMAGES = {
   '/articulos/que-es-la-hipnosis-regresiva/': social('og-que-es-la-hipnosis-regresiva.jpg', 'Amanecer sobre las colinas de Anaga con el sol en espiral'),
   '/articulos/terapia-regresiva-vs-regresion/': social('og-terapia-regresiva-vs-regresion.jpg', 'Dos espirales de nubes sobre el Teide'),
   '/biblioteca-de-terapia-regresiva/': social('og-biblioteca.jpg', 'Álbum antiguo abierto con paisajes difuminados y una espiral'),
-  '/contacto/': social('og-contacto.jpg', 'Arco de piedra volcánica abierto a un paisaje canario con una espiral')
+  '/contacto/': social('og-contacto.jpg', 'Banco de madera con cojines en un mirador frente al mar de Tenerife al atardecer, con una espiral en el cielo')
 };
 // Tipos de JSON-LD que describen la propia página y llevan la misma imagen.
 const PAGE_TYPES = new Set(['Article', 'WebPage', 'CollectionPage', 'FAQPage', 'AboutPage', 'ContactPage']);
