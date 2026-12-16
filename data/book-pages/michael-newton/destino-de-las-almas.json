@@ -1,5 +1,7 @@
 {
   "title": "El destino de las almas",
+  "page_title": "El destino de las almas, de Michael Newton: resumen y claves",
+  "meta_description": "Resumen de El destino de las almas, de Michael Newton: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "destino-de-las-almas",
   "original_title": "Destiny of Souls",
   "authors": [
@@ -9,7 +11,7 @@
     }
   ],
   "eyebrow": "Libro de Michael Newton",
-  "lead": "Continuación de El viaje de las almas en la que Michael Newton amplía su modelo de vida entre vidas mediante nuevos casos y temas más detallados.",
+  "lead": "La continuación de El viaje de las almas, publicada en 2000: Michael Newton amplía con nuevos casos su modelo de la «vida entre vidas». Aquí tienes un resumen sin spoilers, sus temas y dónde leerlo.",
   "about": [
     "El destino de las almas continúa el trabajo presentado en El viaje de las almas mediante nuevos relatos de personas sometidas a hipnosis profunda. Newton utiliza esos casos para ampliar la estructura que atribuye a las experiencias entre vidas.",
     "El libro desarrolla con más detalle cuestiones como los grupos de almas, los guías, la elección del cuerpo, las relaciones entre almas y la revisión de experiencias anteriores.",
@@ -134,5 +136,57 @@
   ],
   "topics": [
     "Vida entre vidas"
+  ],
+  "book_description": "Continuación de El viaje de las almas: nuevos casos de hipnosis profunda que amplían el modelo de vida entre vidas de Michael Newton.",
+  "first_published": 2000,
+  "keywords": [
+    "vida entre vidas",
+    "hipnosis",
+    "reencarnación",
+    "Michael Newton"
+  ],
+  "about_heading": "Resumen de El destino de las almas (sin spoilers)",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "La muerte y el reencuentro con los seres queridos.",
+        "Los grupos de almas y las relaciones entre ellas.",
+        "Los guías y el «consejo» que revisa cada vida.",
+        "La elección del cuerpo y de las circunstancias de la próxima vida.",
+        "El propósito de cada encarnación."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es para quien ya leyó [El viaje de las almas](/autores/michael-newton/libros/el-viaje-de-las-almas/) y quiere más detalle. Si no lo has leído, mejor empieza por ese.",
+        "Como el primero, recoge el modelo de un autor a partir de su consulta, no un estudio científico."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata El destino de las almas?",
+      "a": "Michael Newton presenta nuevos casos de hipnosis profunda y desarrolla con más detalle su modelo de lo que ocurre entre una vida y otra: los grupos de almas, los guías, la revisión de la vida y la elección de la siguiente."
+    },
+    {
+      "q": "¿Hay que leer antes El viaje de las almas?",
+      "a": "Se entiende por sí solo, pero es más fácil seguirlo si has leído [El viaje de las almas](/autores/michael-newton/libros/el-viaje-de-las-almas/), donde Newton presenta su modelo."
+    },
+    {
+      "q": "¿Qué otros libros de Newton hay?",
+      "a": "[Life Between Lives](/autores/michael-newton/libros/life-between-lives/) explica su método de hipnosis, y [Memorias de las almas](/autores/michael-newton/libros/memorias-de-las-almas/) reúne casos de otros terapeutas."
+    },
+    {
+      "q": "¿Dónde puedo leer El destino de las almas?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    },
+    {
+      "q": "¿Hace falta creer en lo que cuenta el libro para hacer una regresión?",
+      "a": "No. Puedes hacer una sesión de terapia regresiva sin compartir las ideas del autor ni ninguna otra creencia. Lo explico con más detalle en las [preguntas frecuentes](/preguntas-frecuentes/)."
+    }
   ]
 }

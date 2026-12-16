@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "A través del tiempo",
+  "page_title": "A través del tiempo, de Brian Weiss: resumen y claves",
+  "meta_description": "Resumen de A través del tiempo, de Brian Weiss: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "a-traves-del-tiempo",
   "original_title": "Through Time Into Healing",
   "authors": [
@@ -9,11 +11,12 @@
       "slug": "brian-weiss"
     }
   ],
-  "lead": "Reúne distintos casos presentados por Brian Weiss para desarrollar su trabajo con regresiones a vidas pasadas y su aplicación dentro de la terapia.",
+  "lead": "El libro de 1992 en el que Brian Weiss explica cómo usa la regresión en terapia, con casos de su consulta y ejercicios para el lector. Aquí tienes un resumen, sus temas, para quién es y dónde leerlo.",
   "about": [
     "En A través del tiempo, Brian Weiss reúne casos de pacientes que participan en sesiones de regresión y describe las escenas, recuerdos y emociones que aparecen durante el proceso.",
     "Los capítulos relacionan esos relatos con miedos, vínculos personales, conflictos y síntomas presentes, y muestran la forma en que Weiss incorpora la regresión a su trabajo terapéutico.",
-    "El libro amplía el material presentado en Muchas vidas, muchos maestros mediante una sucesión de casos, explicaciones del procedimiento y reflexiones del autor sobre las experiencias narradas por sus pacientes."
+    "El libro amplía el material presentado en Muchas vidas, muchos maestros mediante una sucesión de casos, explicaciones del procedimiento y reflexiones del autor sobre las experiencias narradas por sus pacientes.",
+    "Es el libro más práctico de los primeros de Weiss: además de casos, explica qué ocurre en una sesión, qué tipo de problemas trata y cómo relajarse para recordar."
   ],
   "languages": [
     "es"
@@ -140,5 +143,55 @@
   "topics": [
     "Regresión y vidas pasadas",
     "Métodos y práctica"
+  ],
+  "book_description": "Brian Weiss reúne casos de su consulta y explica cómo incorpora la regresión a vidas pasadas a su trabajo terapéutico.",
+  "first_published": 1992,
+  "keywords": [
+    "terapia regresiva",
+    "regresión a vidas pasadas",
+    "Brian Weiss"
+  ],
+  "about_heading": "Resumen de A través del tiempo",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Cómo se desarrolla una sesión de regresión, contada por el terapeuta.",
+        "Casos de miedos, dolencias y problemas de relación vinculados por los pacientes con otras vidas.",
+        "La curación emocional como objetivo de la terapia, más allá de la curiosidad.",
+        "Ejercicios de relajación y visualización para el lector."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es buena elección si te planteas hacer una regresión y quieres entender cómo funciona el proceso, o si después de [Muchas vidas, muchos maestros](/autores/brian-weiss/libros/muchas-vidas-muchos-maestros/) quieres saber cómo trabaja Weiss con otros pacientes.",
+        "Recuerda que los ejercicios de un libro no sustituyen una sesión acompañada. Puedes leer [cómo trabajo](/como-trabajo/) para ver en qué consiste una sesión real."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata A través del tiempo?",
+      "a": "Brian Weiss reúne casos de pacientes que hicieron regresiones y explica cómo las incorpora a la terapia: qué ocurre en una sesión, qué problemas aborda y qué cambios observa."
+    },
+    {
+      "q": "¿Es la continuación de Muchas vidas, muchos maestros?",
+      "a": "No es una segunda parte de la historia de Catherine, pero amplía lo que Weiss empezó a contar en [Muchas vidas, muchos maestros](/autores/brian-weiss/libros/muchas-vidas-muchos-maestros/) con nuevos casos."
+    },
+    {
+      "q": "¿Incluye ejercicios?",
+      "a": "Sí. Incluye ejercicios de relajación y visualización para el lector, aunque no sustituyen una sesión acompañada por un terapeuta."
+    },
+    {
+      "q": "¿Dónde puedo leer A través del tiempo?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    },
+    {
+      "q": "¿Hace falta creer en lo que cuenta el libro para hacer una regresión?",
+      "a": "No. Puedes hacer una sesión de terapia regresiva sin compartir las ideas del autor ni ninguna otra creencia. Lo explico con más detalle en las [preguntas frecuentes](/preguntas-frecuentes/)."
+    }
   ]
 }

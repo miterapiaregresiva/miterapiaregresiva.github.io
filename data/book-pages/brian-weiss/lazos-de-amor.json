@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Lazos de amor",
+  "page_title": "Lazos de amor, de Brian Weiss: resumen y claves",
+  "meta_description": "Resumen de Lazos de amor, de Brian Weiss: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "lazos-de-amor",
   "original_title": "Only Love Is Real",
   "authors": [
@@ -9,11 +11,12 @@
       "slug": "brian-weiss"
     }
   ],
-  "lead": "Relato de Brian Weiss sobre dos pacientes, Elizabeth y Pedro, cuyas sesiones de regresión ocupan el eje central de la obra.",
+  "lead": "El libro de 1996 en el que Brian Weiss cuenta la historia de dos pacientes, Elizabeth y Pedro, que no se conocen y cuyas regresiones parecen hablar de vidas compartidas. Aquí tienes un resumen sin spoilers, sus temas y dónde leerlo.",
   "about": [
     "Lazos de amor relata el trabajo de Brian Weiss con Elizabeth y Pedro, dos pacientes que acuden a terapia por motivos distintos y participan por separado en sesiones de regresión.",
     "A medida que avanza el libro, las experiencias narradas por ambos presentan coincidencias que Weiss vincula entre sí y que sirven como hilo conductor de la historia.",
-    "La obra desarrolla a partir de esos casos temas como las almas gemelas, los reencuentros entre personas a lo largo de distintas vidas, las relaciones afectivas y el crecimiento personal."
+    "La obra desarrolla a partir de esos casos temas como las almas gemelas, los reencuentros entre personas a lo largo de distintas vidas, las relaciones afectivas y el crecimiento personal.",
+    "Se lee casi como una novela: el interés está en ver cómo avanzan las dos historias en paralelo y qué decide hacer el terapeuta con lo que sabe. Por eso conviene no buscar el final antes de leerlo."
   ],
   "languages": [
     "es"
@@ -155,5 +158,56 @@
   ],
   "topics": [
     "Regresión y vidas pasadas"
+  ],
+  "book_description": "Brian Weiss narra las regresiones de dos pacientes, Elizabeth y Pedro, cuyas experiencias presentan coincidencias entre sí.",
+  "first_published": 1996,
+  "keywords": [
+    "almas gemelas",
+    "vidas pasadas",
+    "regresión",
+    "Brian Weiss"
+  ],
+  "about_heading": "Resumen de Lazos de amor (sin spoilers)",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Las almas gemelas y los reencuentros entre personas a lo largo de distintas vidas.",
+        "El duelo y la pérdida, que llevan a ambos pacientes a la consulta.",
+        "El dilema ético del terapeuta, que sabe más de lo que puede contar.",
+        "El amor como hilo que une las distintas vidas."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Te gustará si te interesan las relaciones de pareja y la idea de las almas gemelas, o si disfrutaste de [Muchas vidas, muchos maestros](/autores/brian-weiss/libros/muchas-vidas-muchos-maestros/) y quieres otra historia narrada con el mismo tono.",
+        "Si buscas una explicación de cómo se hace una regresión, [A través del tiempo](/autores/brian-weiss/libros/a-traves-del-tiempo/) es más práctico."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Lazos de amor?",
+      "a": "De Elizabeth y Pedro, dos pacientes de Brian Weiss que acuden a terapia por separado. En sus regresiones aparecen coincidencias que hacen pensar al autor que compartieron otras vidas. El libro sigue las dos historias en paralelo."
+    },
+    {
+      "q": "¿Es una historia real?",
+      "a": "Weiss la presenta como un caso real de su consulta. Lo que se cuenta son los relatos de los pacientes y la interpretación del autor."
+    },
+    {
+      "q": "¿Qué libro leer antes?",
+      "a": "No es imprescindible, pero muchas personas empiezan por [Muchas vidas, muchos maestros](/autores/brian-weiss/libros/muchas-vidas-muchos-maestros/), el primer libro de Weiss."
+    },
+    {
+      "q": "¿Dónde puedo leer Lazos de amor?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    },
+    {
+      "q": "¿Hace falta creer en lo que cuenta el libro para hacer una regresión?",
+      "a": "No. Puedes hacer una sesión de terapia regresiva sin compartir las ideas del autor ni ninguna otra creencia. Lo explico con más detalle en las [preguntas frecuentes](/preguntas-frecuentes/)."
+    }
   ]
 }

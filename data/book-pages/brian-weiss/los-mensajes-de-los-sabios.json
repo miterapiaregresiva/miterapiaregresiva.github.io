@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Los mensajes de los sabios",
+  "page_title": "Los mensajes de los sabios, de Brian Weiss: resumen y claves",
+  "meta_description": "Resumen de Los mensajes de los sabios, de Brian Weiss: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "los-mensajes-de-los-sabios",
   "original_title": "Messages from the Masters",
   "authors": [
@@ -9,11 +11,12 @@
       "slug": "brian-weiss"
     }
   ],
-  "lead": "Brian Weiss reúne relatos, enseñanzas y ejercicios relacionados con el amor, las relaciones, la ansiedad, la muerte y la espiritualidad.",
+  "lead": "El libro de 2000 en el que Brian Weiss recoge las enseñanzas de los «Maestros» que aparecían en sus primeras obras y las aplica al amor, el miedo, la pérdida y la vida diaria, con ejercicios de meditación. Aquí tienes un resumen, sus temas y dónde leerlo.",
   "about": [
     "Los mensajes de los sabios reúne experiencias relatadas por pacientes y participantes en actividades dirigidas por Brian Weiss, junto con reflexiones y ejercicios propuestos por el autor.",
     "Una parte central del libro gira alrededor de los «Sabios» o «Maestros», figuras que aparecen en algunos de esos relatos y cuyos mensajes se presentan en capítulos dedicados al amor, la pérdida, las relaciones, el miedo y la muerte.",
-    "La obra alterna testimonios, comentarios de Weiss, ejercicios de meditación y pasajes orientados a aplicar esas enseñanzas a situaciones de la vida cotidiana."
+    "La obra alterna testimonios, comentarios de Weiss, ejercicios de meditación y pasajes orientados a aplicar esas enseñanzas a situaciones de la vida cotidiana.",
+    "Es menos narrativo que sus primeros libros: más que una historia, es una colección de reflexiones y prácticas ordenadas por temas."
   ],
   "languages": [
     "es"
@@ -145,5 +148,57 @@
   "topics": [
     "Regresión y vidas pasadas",
     "Relajación y meditación"
+  ],
+  "book_description": "Brian Weiss reúne las enseñanzas atribuidas a los «Maestros» sobre el amor, el miedo, la pérdida y la muerte, con ejercicios de meditación.",
+  "first_published": 2000,
+  "keywords": [
+    "Maestros",
+    "espiritualidad",
+    "meditación",
+    "Brian Weiss"
+  ],
+  "about_heading": "Resumen de Los mensajes de los sabios",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "El amor como enseñanza central.",
+        "El miedo, la ansiedad y cómo soltarlos.",
+        "La pérdida, el duelo y la muerte.",
+        "Las relaciones y el perdón.",
+        "Ejercicios de meditación y respiración."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Encaja si te interesaron los mensajes de los «Maestros» en [Muchas vidas, muchos maestros](/autores/brian-weiss/libros/muchas-vidas-muchos-maestros/) y quieres profundizar en ellos, o si buscas un libro de reflexión espiritual para leer poco a poco.",
+        "Si lo que quieres es entender la regresión, empieza mejor por [A través del tiempo](/autores/brian-weiss/libros/a-traves-del-tiempo/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Los mensajes de los sabios?",
+      "a": "Recoge las enseñanzas que Brian Weiss atribuye a los «Maestros» o «Sabios» y las organiza por temas como el amor, el miedo, la pérdida y la muerte, con testimonios y ejercicios."
+    },
+    {
+      "q": "¿Quiénes son los «Maestros»?",
+      "a": "Son las figuras a las que se atribuyen los mensajes que aparecieron en las sesiones con Catherine, contadas en [Muchas vidas, muchos maestros](/autores/brian-weiss/libros/muchas-vidas-muchos-maestros/)."
+    },
+    {
+      "q": "¿Incluye ejercicios?",
+      "a": "Sí, sobre todo de meditación y respiración. Si te interesa ese aspecto, Weiss tiene también [Meditación](/autores/brian-weiss/libros/meditacion/) y [Eliminar el estrés](/autores/brian-weiss/libros/eliminar-el-estres/)."
+    },
+    {
+      "q": "¿Dónde puedo leer Los mensajes de los sabios?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    },
+    {
+      "q": "¿Hace falta creer en lo que cuenta el libro para hacer una regresión?",
+      "a": "No. Puedes hacer una sesión de terapia regresiva sin compartir las ideas del autor ni ninguna otra creencia. Lo explico con más detalle en las [preguntas frecuentes](/preguntas-frecuentes/)."
+    }
   ]
 }
