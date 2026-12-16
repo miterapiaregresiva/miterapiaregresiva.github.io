@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Muchos cuerpos, una misma alma",
+  "page_title": "Muchos cuerpos, una misma alma, de Brian Weiss: resumen y claves",
+  "meta_description": "Resumen de Muchos cuerpos, una misma alma, de Brian Weiss: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "muchos-cuerpos-una-misma-alma",
   "original_title": "Same Soul, Many Bodies",
   "authors": [
@@ -9,11 +11,12 @@
       "slug": "brian-weiss"
     }
   ],
-  "lead": "Brian Weiss centra esta obra en las progresiones a posibles vidas futuras y en los escenarios que sus pacientes describen durante esas sesiones.",
+  "lead": "El libro de 2004 en el que Brian Weiss pasa de las vidas pasadas a las futuras: pacientes que, en sesiones de «progresión», describen posibles vidas por venir. Aquí tienes un resumen sin spoilers, sus temas y dónde leerlo.",
   "about": [
     "En Muchos cuerpos, una misma alma, Brian Weiss presenta sesiones en las que algunos pacientes realizan lo que denomina «progresiones» y describen escenas situadas en posibles vidas futuras.",
     "Los casos se utilizan para recorrer diferentes alternativas de futuro y para relacionarlas con decisiones, vínculos y circunstancias de la vida presente de las personas que participan en las sesiones.",
-    "El libro combina estos relatos con explicaciones de Weiss sobre la progresión, la continuidad de la conciencia, las elecciones personales y la posibilidad de distintos cursos futuros."
+    "El libro combina estos relatos con explicaciones de Weiss sobre la progresión, la continuidad de la conciencia, las elecciones personales y la posibilidad de distintos cursos futuros.",
+    "Weiss alterna los casos con reflexiones sobre cómo las decisiones de hoy influyen en lo que está por venir, tanto para cada persona como para la humanidad."
   ],
   "languages": [
     "es"
@@ -153,5 +156,57 @@
   ],
   "topics": [
     "Regresión y vidas pasadas"
+  ],
+  "book_description": "Brian Weiss presenta sesiones de progresión en las que sus pacientes describen escenas de posibles vidas futuras.",
+  "first_published": 2004,
+  "keywords": [
+    "progresión a vidas futuras",
+    "vidas pasadas",
+    "reencarnación",
+    "Brian Weiss"
+  ],
+  "about_heading": "Resumen de Muchos cuerpos, una misma alma (sin spoilers)",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "La «progresión»: la idea de asomarse a posibles vidas futuras.",
+        "La relación entre vidas pasadas, presente y futuro.",
+        "El libre albedrío y la posibilidad de cambiar el rumbo.",
+        "Las virtudes que Weiss considera esenciales, como la compasión, la paciencia o la no violencia.",
+        "El futuro colectivo, no solo el personal."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es para quien ya conoce a Brian Weiss y quiere ver cómo evoluciona su pensamiento. Si es tu primer libro suyo, quizá te convenga empezar por [Muchas vidas, muchos maestros](/autores/brian-weiss/libros/muchas-vidas-muchos-maestros/).",
+        "Las progresiones son una propuesta particular del autor. La terapia regresiva que realizo trabaja con el pasado, no con el futuro."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Muchos cuerpos, una misma alma?",
+      "a": "Brian Weiss presenta sesiones en las que algunos pacientes, en lugar de ir hacia el pasado, describen escenas de posibles vidas futuras. Con esos casos reflexiona sobre cómo las decisiones del presente condicionan el futuro."
+    },
+    {
+      "q": "¿Qué es una progresión?",
+      "a": "Es el término que usa Weiss para las sesiones en las que la persona se orienta hacia el futuro en lugar de hacia el pasado. Es su propuesta, distinta de la regresión a vidas pasadas."
+    },
+    {
+      "q": "¿Cuándo se publicó?",
+      "a": "Se publicó en 2004 en Estados Unidos con el título Same Soul, Many Bodies, y después en español."
+    },
+    {
+      "q": "¿Dónde puedo leer Muchos cuerpos, una misma alma?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    },
+    {
+      "q": "¿Hace falta creer en lo que cuenta el libro para hacer una regresión?",
+      "a": "No. Puedes hacer una sesión de terapia regresiva sin compartir las ideas del autor ni ninguna otra creencia. Lo explico con más detalle en las [preguntas frecuentes](/preguntas-frecuentes/)."
+    }
   ]
 }

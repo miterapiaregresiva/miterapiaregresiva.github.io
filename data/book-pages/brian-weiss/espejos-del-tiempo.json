@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Espejos del tiempo",
+  "page_title": "Espejos del tiempo, de Brian Weiss: resumen y claves",
+  "meta_description": "Resumen de Espejos del tiempo, de Brian Weiss: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "espejos-del-tiempo",
   "original_title": "Mirrors of Time",
   "authors": [
@@ -9,11 +11,12 @@
       "slug": "brian-weiss"
     }
   ],
-  "lead": "Brian Weiss presenta una introducción práctica a la regresión mediante ejercicios de relajación y visualización.",
+  "lead": "Un libro breve y práctico de Brian Weiss, de 2002, para iniciarse en la regresión mediante ejercicios guiados de relajación y visualización. Aquí tienes un resumen, sus temas y dónde leerlo.",
   "about": [
     "Espejos del tiempo presenta el enfoque de regresión utilizado por Brian Weiss y describe el proceso mediante ejercicios de relajación y visualización.",
     "El libro propone explorar imágenes, sensaciones y recuerdos que aparecen durante la práctica y los relaciona con temas recurrentes en la obra del autor, como miedos, vínculos y experiencias de vidas pasadas.",
-    "La obra combina una explicación breve del procedimiento con ejercicios pensados para que el lector siga de forma guiada las distintas fases de la experiencia."
+    "La obra combina una explicación breve del procedimiento con ejercicios pensados para que el lector siga de forma guiada las distintas fases de la experiencia.",
+    "En su edición original se acompañaba de un audio con la regresión guiada."
   ],
   "languages": [
     "es"
@@ -142,5 +145,51 @@
   "topics": [
     "Regresión y vidas pasadas",
     "Métodos y práctica"
+  ],
+  "book_description": "Introducción práctica de Brian Weiss a la regresión, con ejercicios guiados de relajación y visualización.",
+  "first_published": 2002,
+  "keywords": [
+    "regresión",
+    "ejercicios de relajación",
+    "visualización",
+    "Brian Weiss"
+  ],
+  "about_heading": "Resumen de Espejos del tiempo",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Qué es una regresión y qué puede aparecer en ella.",
+        "Ejercicios de relajación y visualización paso a paso.",
+        "Los beneficios que Weiss atribuye a la regresión: calma, comprensión y curación emocional."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es útil si quieres hacerte una idea práctica de cómo es una regresión antes de decidir si hacer una sesión.",
+        "Para casos y contexto, [A través del tiempo](/autores/brian-weiss/libros/a-traves-del-tiempo/) es más completo."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Espejos del tiempo?",
+      "a": "Es una introducción breve a la regresión, con explicaciones sencillas y ejercicios de relajación y visualización para que el lector los practique."
+    },
+    {
+      "q": "¿Incluye audio?",
+      "a": "La edición original, Mirrors of Time (2002), se publicó con una grabación de la regresión guiada. Depende de la edición que consigas."
+    },
+    {
+      "q": "¿Los ejercicios del libro sustituyen una sesión?",
+      "a": "No. Pueden ayudarte a relajarte y a familiarizarte con la experiencia, pero una regresión acompañada es distinta. Puedes leer [cómo trabajo](/como-trabajo/) para ver en qué consiste una sesión."
+    },
+    {
+      "q": "¿Dónde puedo leer Espejos del tiempo?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    }
   ]
 }

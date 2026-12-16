@@ -1,5 +1,7 @@
 {
   "title": "El viaje de las almas",
+  "page_title": "El viaje de las almas, de Michael Newton: resumen y claves",
+  "meta_description": "Resumen de El viaje de las almas, de Michael Newton: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "el-viaje-de-las-almas",
   "original_title": "Journey of Souls",
   "authors": [
@@ -9,11 +11,12 @@
     }
   ],
   "eyebrow": "Libro de Michael Newton",
-  "lead": "Michael Newton reúne veintinueve casos de personas sometidas a hipnosis profunda y organiza sus relatos sobre experiencias descritas como el periodo entre vidas.",
+  "lead": "El libro de 1994 en el que el hipnoterapeuta Michael Newton reúne veintinueve casos de personas que, en hipnosis profunda, describen lo que viven entre una vida y otra. Aquí tienes un resumen sin spoilers, sus temas y dónde leerlo.",
   "about": [
     "El viaje de las almas presenta veintinueve casos procedentes de sesiones de hipnosis realizadas por Michael Newton. El autor organiza los relatos alrededor de lo que sus clientes describen como experiencias posteriores a la muerte y anteriores a una nueva encarnación.",
     "A lo largo del libro aparecen temas recurrentes como guías, grupos de almas, revisión de la vida, elección de un nuevo cuerpo y distintos niveles de desarrollo espiritual. Newton presenta estas descripciones como patrones observados en su práctica.",
-    "La obra funciona como introducción al modelo de «vida entre vidas» que Newton desarrollaría con mayor detalle en sus publicaciones posteriores."
+    "La obra funciona como introducción al modelo de «vida entre vidas» que Newton desarrollaría con mayor detalle en sus publicaciones posteriores.",
+    "Cada capítulo gira en torno a uno o varios casos, con fragmentos de las sesiones en forma de diálogo. Se lee como un recorrido ordenado, desde la muerte hasta el regreso a una nueva vida."
   ],
   "languages": [
     "es",
@@ -139,5 +142,57 @@
   ],
   "topics": [
     "Vida entre vidas"
+  ],
+  "book_description": "Veintinueve casos de hipnosis profunda en los que las personas describen experiencias del periodo entre vidas.",
+  "first_published": 1994,
+  "keywords": [
+    "vida entre vidas",
+    "hipnosis",
+    "reencarnación",
+    "Michael Newton"
+  ],
+  "about_heading": "Resumen de El viaje de las almas (sin spoilers)",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Qué describen las personas en hipnosis sobre el momento de la muerte y lo que viene después.",
+        "El regreso a un «hogar» espiritual y el encuentro con seres queridos.",
+        "Los guías y los grupos de almas que acompañan a cada persona.",
+        "La revisión de la vida que termina y lo aprendido en ella.",
+        "La elección de un nuevo cuerpo y de una nueva vida."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Te interesará si te preguntas qué ocurre después de morir, si ya leíste a Brian Weiss y quieres ir más allá de las vidas pasadas, o si te atraen los relatos de casos con mucho detalle.",
+        "Ten en cuenta que es la visión de un autor a partir de su consulta: un modelo propio, no un estudio científico. Una sesión de [terapia regresiva](/terapia-regresiva/) no tiene por qué llevarte a ese terreno."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata El viaje de las almas?",
+      "a": "Michael Newton reúne veintinueve casos de personas que, en hipnosis profunda, describen experiencias situadas entre una vida y la siguiente: la muerte, el reencuentro, los guías, los grupos de almas y la elección de una nueva vida."
+    },
+    {
+      "q": "¿Qué es la «vida entre vidas»?",
+      "a": "Es el nombre que Newton da al periodo que, según los relatos de sus clientes, transcurre entre una encarnación y otra. Es distinto de la regresión a vidas pasadas, que se centra en vidas anteriores."
+    },
+    {
+      "q": "¿Tiene continuación?",
+      "a": "Sí. [El destino de las almas](/autores/michael-newton/libros/destino-de-las-almas/) amplía el modelo con más casos, y [Memorias de las almas](/autores/michael-newton/libros/memorias-de-las-almas/) reúne casos de otros terapeutas formados en su método."
+    },
+    {
+      "q": "¿Dónde puedo leer El viaje de las almas?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    },
+    {
+      "q": "¿Hace falta creer en lo que cuenta el libro para hacer una regresión?",
+      "a": "No. Puedes hacer una sesión de terapia regresiva sin compartir las ideas del autor ni ninguna otra creencia. Lo explico con más detalle en las [preguntas frecuentes](/preguntas-frecuentes/)."
+    }
   ]
 }

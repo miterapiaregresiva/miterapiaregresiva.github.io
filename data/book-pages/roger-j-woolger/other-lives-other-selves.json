@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Other Lives, Other Selves",
+  "page_title": "Other Lives, Other Selves: resumen en español",
+  "meta_description": "Other Lives, Other Selves, de Roger J. Woolger, explicado en español: de qué trata, sus temas, para quién es y cómo conseguirlo.",
   "slug": "other-lives-other-selves",
   "original_title": "Other Lives, Other Selves: A Jungian Psychotherapist Discovers Past Lives",
   "authors": [
@@ -92,5 +94,41 @@
   "topics": [
     "Regresión y vidas pasadas",
     "Métodos y práctica"
+  ],
+  "book_description": "El psicoterapeuta junguiano Roger J. Woolger integra la terapia de vidas pasadas con la psicología de Jung.",
+  "first_published": 1987,
+  "keywords": [
+    "terapia de vidas pasadas",
+    "Jung",
+    "Roger J. Woolger"
+  ],
+  "about_heading": "Resumen de Other Lives, Other Selves en español",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Cómo llegó un psicoterapeuta junguiano a trabajar con vidas pasadas.",
+        "La lectura de esas experiencias desde la psicología de Jung.",
+        "Casos de su consulta."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es para quien busca una mirada psicológica sobre las vidas pasadas, sin necesidad de tomarlas de forma literal."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Other Lives, Other Selves?",
+      "a": "Roger J. Woolger cuenta cómo empezó a trabajar con recuerdos de vidas pasadas y cómo los interpreta desde la psicología de Carl Jung, con casos de su consulta."
+    },
+    {
+      "q": "¿Está Other Lives, Other Selves en español?",
+      "a": "No hemos localizado ninguna edición en español. Más abajo, en [cómo conseguirlo](#conseguir), tienes los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo en inglés."
+    }
   ]
 }

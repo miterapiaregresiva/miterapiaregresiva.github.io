@@ -1,6 +1,8 @@
 {
   "schema_version": "1.0",
   "title": "Los milagros existen",
+  "page_title": "Los milagros existen, de Brian Weiss: resumen y claves",
+  "meta_description": "Resumen de Los milagros existen, de Brian Weiss: de qué trata, sus temas, para quién es y cómo leerlo o conseguirlo.",
   "slug": "los-milagros-existen",
   "original_title": "Miracles Happen",
   "authors": [
@@ -12,11 +14,12 @@
       "name": "Amy E. Weiss"
     }
   ],
-  "lead": "Brian Weiss y Amy E. Weiss reúnen testimonios de personas que participaron en talleres y experiencias de regresión.",
+  "lead": "El libro de 2012 en el que Brian Weiss y su hija Amy reúnen testimonios de personas que, tras sus talleres y regresiones, cuentan experiencias que cambiaron su vida. Aquí tienes un resumen, sus temas y dónde leerlo.",
   "about": [
     "Los milagros existen, escrito por Brian Weiss y Amy E. Weiss, reúne testimonios de personas que participaron en talleres, sesiones y experiencias de regresión vinculadas al trabajo de Brian Weiss.",
     "Los relatos describen recuerdos de vidas anteriores, encuentros con personas conocidas en otros contextos y cambios personales que los participantes relacionan con esas experiencias.",
-    "El libro organiza los testimonios alrededor de temas como las relaciones, el duelo, el miedo, la continuidad de la conciencia y los cambios que las personas narran después de las sesiones."
+    "El libro organiza los testimonios alrededor de temas como las relaciones, el duelo, el miedo, la continuidad de la conciencia y los cambios que las personas narran después de las sesiones.",
+    "Son relatos breves e independientes, así que se puede leer en cualquier orden y a ratos."
   ],
   "languages": [
     "es"
@@ -153,5 +156,52 @@
   ],
   "topics": [
     "Regresión y vidas pasadas"
+  ],
+  "book_description": "Testimonios de personas que participaron en talleres y regresiones de Brian Weiss y relatan cambios en su vida.",
+  "first_published": 2012,
+  "keywords": [
+    "testimonios",
+    "regresión",
+    "vidas pasadas",
+    "Brian Weiss"
+  ],
+  "about_heading": "Resumen de Los milagros existen",
+  "sections": [
+    {
+      "id": "temas",
+      "heading": "Temas principales del libro",
+      "list": [
+        "Recuerdos de vidas anteriores y su relación con problemas actuales.",
+        "Reencuentros con personas queridas en otras vidas.",
+        "El duelo y el contacto con quienes ya no están.",
+        "Cambios personales tras una experiencia de regresión."
+      ]
+    },
+    {
+      "id": "para-quien",
+      "heading": "¿Para quién es este libro?",
+      "paragraphs": [
+        "Es para quien quiere leer experiencias de personas corrientes, no solo de los pacientes de una consulta, o busca una lectura ligera de testimonios.",
+        "Si es tu primer libro de Weiss, empieza mejor por [Muchas vidas, muchos maestros](/autores/brian-weiss/libros/muchas-vidas-muchos-maestros/)."
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "¿De qué trata Los milagros existen?",
+      "a": "Recoge testimonios de personas que participaron en talleres y sesiones de Brian Weiss y relatan recuerdos de otras vidas, reencuentros y cambios personales."
+    },
+    {
+      "q": "¿Quién lo escribió?",
+      "a": "Brian Weiss junto con su hija, Amy E. Weiss. Se publicó en 2012 como Miracles Happen."
+    },
+    {
+      "q": "¿Dónde puedo leer Los milagros existen?",
+      "a": "Más abajo, en [cómo conseguirlo](#conseguir), tienes su disponibilidad en las bibliotecas públicas de Canarias, los ejemplares digitales que haya en Internet Archive y enlaces para comprarlo nuevo o de segunda mano."
+    },
+    {
+      "q": "¿Hace falta creer en lo que cuenta el libro para hacer una regresión?",
+      "a": "No. Puedes hacer una sesión de terapia regresiva sin compartir las ideas del autor ni ninguna otra creencia. Lo explico con más detalle en las [preguntas frecuentes](/preguntas-frecuentes/)."
+    }
   ]
 }
