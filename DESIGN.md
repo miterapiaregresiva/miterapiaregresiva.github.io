@@ -127,7 +127,7 @@ La web se siente como la última luz de la tarde: blanca casi lavanda, suave, c�
 
 La tipografía mezcla dos voces. La fuente del sistema lleva la información con claridad y sin adornos; Georgia, en los titulares de sección y en la palabra destacada del hero, aporta el registro íntimo y pausado. Las formas son redondeadas y amables: tarjetas de 30px y botones en píldora, con sombras amplias y muy tenues que apenas separan los planos.
 
-Se rechazan expresamente la imaginería mística o esotérica (galaxias, chakras, ojos, velas, espirales, dorados místicos), cualquier alusión religiosa, la estética clínica (azul sanitario, iconos médicos), la urgencia comercial (contadores, ofertas, llamadas agresivas) y las fotos de stock genéricas.
+Se rechazan expresamente la imaginería mística o esotérica (galaxias, chakras, ojos, velas, dorados místicos), cualquier alusión religiosa, la estética clínica (azul sanitario, iconos médicos), la urgencia comercial (contadores, ofertas, llamadas agresivas) y las fotos de stock genéricas.
 
 **Key Characteristics:**
 - Fondo blanco que se funde en lavanda (degradado de `#fff` a lavanda alba en las primeras 26rem).
@@ -267,7 +267,7 @@ Tarjeta blanca fija abajo, de 44rem como máximo y radio de 20px. Los botones de
 - **Do** respetar `prefers-reduced-motion` en cualquier animación.
 
 ### Don't:
-- **Don't** usar imaginería mística o esotérica: galaxias, chakras, ojos, velas, espirales ni dorados místicos.
+- **Don't** usar imaginería mística o esotérica: galaxias, chakras, ojos, velas ni dorados místicos. La espiral sí se usa: es el motivo común de las ilustraciones en acuarela del sitio (paisajes de Canarias y escenas cotidianas).
 - **Don't** incluir símbolos ni alusiones a ninguna religión.
 - **Don't** usar estética clínica: azul sanitario, iconos médicos ni apariencia de hospital.
 - **Don't** usar urgencia comercial: contadores, ofertas, banners llamativos ni llamadas a la acción agresivas.
