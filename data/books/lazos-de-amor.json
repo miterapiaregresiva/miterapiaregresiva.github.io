@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "refresh_target": "daily",
   "work": {
     "title": "Lazos de amor",
@@ -14,7 +14,7 @@
   "summary": {
     "bica_records": 23,
     "copies": 86,
-    "available": 81,
+    "available": 82,
     "isbn_count": 11,
     "islands": {
       "GC": {
@@ -35,7 +35,7 @@
       "TF": {
         "name": "Tenerife",
         "copies": 30,
-        "available": 29
+        "available": 30
       },
       "LP": {
         "name": "La Palma",
@@ -115,7 +115,7 @@
       "isbn": "8440660847",
       "publication": "Barcelona : Ediciones B, 2002.",
       "copies": 4,
-      "available": 2,
+      "available": 3,
       "permalink": "https://red-bica.bibliotecadecanarias.org/OpacDiscovery/public/catalog/detail/b2FpOmJpYmxpb2dyYXBoaWM6ZXMuYmFyYXR6LmJpY2EvMjQwOTQx"
     },
     {
@@ -272,6 +272,6 @@
       "permalink": "https://red-bica.bibliotecadecanarias.org/OpacDiscovery/public/catalog/detail/b2FpOmJpYmxpb2dyYXBoaWM6ZXMuYmFyYXR6LmJpY2EvODg5MjA4"
     }
   ],
-  "last_checked": "2026-12-16T16:08:46Z",
+  "last_checked": "2026-12-17T11:49:49Z",
   "availability_source": "/data/availability/brian-weiss.json"
 }

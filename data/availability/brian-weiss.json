@@ -3,7 +3,7 @@
   "source": "RED BICA / OpacDiscovery",
   "source_mode": "public GET only",
   "author_slug": "brian-weiss",
-  "last_checked": "2026-12-16T16:08:46Z",
+  "last_checked": "2026-12-17T11:49:49Z",
   "refresh_target": "daily",
   "notice": "Disponibilidad actualizada una vez al día. Recomendamos llamar a la biblioteca antes de desplazarse.",
   "records_checked": 110,
@@ -2428,7 +2428,7 @@
     },
     "lazos-de-amor": {
       "copies": 86,
-      "available": 81,
+      "available": 82,
       "islands": {
         "GC": {
           "name": "Gran Canaria",
@@ -3084,7 +3084,7 @@
         "TF": {
           "name": "Tenerife",
           "copies": 30,
-          "available": 29,
+          "available": 30,
           "libraries": {
             "TF22": {
               "name": "Puerto del Rosario. Biblioteca Pública Municipal de Puerto del Rosario",
@@ -3159,13 +3159,13 @@
             "TF00": {
               "name": "Las Palmas de Gran Canaria. Biblioteca Pública del Estado en Las Palmas",
               "copies": 2,
-              "available": 1,
+              "available": 2,
               "branches": {
                 "200": {
                   "name": "Biblioteca Pública del Estado en Santa Cruz de Tenerife",
                   "location_code": "S-200",
                   "copies": 2,
-                  "available": 1,
+                  "available": 2,
                   "contact": {
                     "address": null,
                     "phone": null,
@@ -10800,7 +10800,7 @@
       "work_slug": "lazos-de-amor",
       "permalink": "https://red-bica.bibliotecadecanarias.org/OpacDiscovery/public/catalog/detail/b2FpOmJpYmxpb2dyYXBoaWM6ZXMuYmFyYXR6LmJpY2EvMjQwOTQx",
       "copies_total": 4,
-      "copies_available": 2,
+      "copies_available": 3,
       "copies": [
         {
           "copy_id": "1186561",
@@ -10866,8 +10866,8 @@
           "branch_name": "Biblioteca Pública del Estado en Santa Cruz de Tenerife",
           "island_code": "TF",
           "island": "Tenerife",
-          "status": "No disponible",
-          "available": false,
+          "status": "Disponible",
+          "available": true,
           "reserves": 0,
           "location": "Fondo general",
           "signature": "129 WEI laz",
@@ -12009,7 +12009,7 @@
           "branch_name": "Pájara",
           "island_code": "FV",
           "island": "Fuerteventura",
-          "status": "Disponible después de: 16/12/2026",
+          "status": "Disponible después de: 07/01/2027",
           "available": false,
           "reserves": 0,
           "location": "Fondo general",
