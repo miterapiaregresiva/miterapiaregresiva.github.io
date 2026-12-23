@@ -3,19 +3,19 @@
   "source": "RED BICA / OpacDiscovery",
   "source_mode": "public GET only",
   "author_slug": "brian-weiss",
-  "last_checked": "2026-12-22T12:50:01Z",
+  "last_checked": "2026-12-23T12:29:19Z",
   "refresh_target": "daily",
   "notice": "Disponibilidad actualizada una vez al día. Recomendamos llamar a la biblioteca antes de desplazarse.",
   "records_checked": 110,
   "works": {
     "muchas-vidas-muchos-maestros": {
       "copies": 92,
-      "available": 82,
+      "available": 83,
       "islands": {
         "FV": {
           "name": "Fuerteventura",
           "copies": 5,
-          "available": 4,
+          "available": 5,
           "libraries": {
             "FV01": {
               "name": "La Oliva. Red de Bibliotecas Públicas Municipales",
@@ -62,13 +62,13 @@
             "FV00": {
               "name": "Puerto del Rosario. Red de Bibliotecas del Cabildo de Fuerteventura",
               "copies": 2,
-              "available": 1,
+              "available": 2,
               "branches": {
                 "300": {
                   "name": "Centro Bibliotecario Insular",
                   "location_code": "S-300",
                   "copies": 2,
-                  "available": 1,
+                  "available": 2,
                   "contact": {
                     "address": null,
                     "phone": null,
@@ -5625,9 +5625,37 @@
       "isbn_count": 0
     },
     "los-milagros-existen": {
-      "copies": 1,
-      "available": 1,
+      "copies": 2,
+      "available": 2,
       "islands": {
+        "TF": {
+          "name": "Tenerife",
+          "copies": 1,
+          "available": 1,
+          "libraries": {
+            "TF11": {
+              "name": "Arona. Red de Bibliotecas Públicas Municipales",
+              "copies": 1,
+              "available": 1,
+              "branches": {
+                "215": {
+                  "name": "Los Cristianos",
+                  "location_code": "S-215",
+                  "copies": 1,
+                  "available": 1,
+                  "contact": {
+                    "address": null,
+                    "phone": null,
+                    "email": null,
+                    "opening_hours": null,
+                    "source_url": null,
+                    "last_verified": null
+                  }
+                }
+              }
+            }
+          }
+        },
         "GC": {
           "name": "Gran Canaria",
           "copies": 1,
@@ -7213,7 +7241,7 @@
       "work_slug": "muchas-vidas-muchos-maestros",
       "permalink": "https://red-bica.bibliotecadecanarias.org/OpacDiscovery/public/catalog/detail/b2FpOmJpYmxpb2dyYXBoaWM6ZXMuYmFyYXR6LmJpY2EvMzQ4NDU1",
       "copies_total": 7,
-      "copies_available": 6,
+      "copies_available": 7,
       "copies": [
         {
           "copy_id": "201008898",
@@ -7225,8 +7253,8 @@
           "branch_name": "Centro Bibliotecario Insular",
           "island_code": "FV",
           "island": "Fuerteventura",
-          "status": "No disponible",
-          "available": false,
+          "status": "Disponible",
+          "available": true,
           "reserves": 0,
           "location": "Sala de Lectura",
           "signature": "821 WEI muc",
@@ -16220,9 +16248,37 @@
       "bica_id": "693026",
       "work_slug": "los-milagros-existen",
       "permalink": "https://red-bica.bibliotecadecanarias.org/OpacDiscovery/public/catalog/detail/b2FpOmJpYmxpb2dyYXBoaWM6ZXMuYmFyYXR6LmJpY2EvNjkzMDI2",
-      "copies_total": 0,
-      "copies_available": 0,
-      "copies": [],
+      "copies_total": 1,
+      "copies_available": 1,
+      "copies": [
+        {
+          "copy_id": "972366821",
+          "title_id": "693026",
+          "library_id": "TF11",
+          "library_name": "Arona. Red de Bibliotecas Públicas Municipales",
+          "branch_id": "215",
+          "location_code": "S-215",
+          "branch_name": "Los Cristianos",
+          "island_code": "TF",
+          "island": "Tenerife",
+          "status": "Disponible",
+          "available": true,
+          "reserves": 0,
+          "location": "Sala de Lectura",
+          "signature": "AUT WEI mil",
+          "type": "Prestable",
+          "media": "Libros y folletos",
+          "situation": "Circulación",
+          "contact": {
+            "address": null,
+            "phone": null,
+            "email": null,
+            "opening_hours": null,
+            "source_url": null,
+            "last_verified": null
+          }
+        }
+      ],
       "author_slug": "brian-weiss"
     },
     {
