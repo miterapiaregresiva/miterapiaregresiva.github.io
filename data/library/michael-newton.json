@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25",
+  "generated_at": "2026-12-26",
   "author": {
     "name": "Michael Newton",
     "slug": "michael-newton"
@@ -46,7 +46,7 @@
           "available": 1
         }
       },
-      "last_checked": "2026-12-25T12:23:23Z"
+      "last_checked": "2026-12-26T11:50:25Z"
     },
     {
       "slug": "destino-de-las-almas",
@@ -75,7 +75,7 @@
           "available": 1
         }
       },
-      "last_checked": "2026-12-25T12:23:23Z"
+      "last_checked": "2026-12-26T11:50:25Z"
     },
     {
       "slug": "life-between-lives",
@@ -111,5 +111,5 @@
       ]
     }
   ],
-  "last_checked": "2026-12-25T12:23:23Z"
+  "last_checked": "2026-12-26T11:50:25Z"
 }
