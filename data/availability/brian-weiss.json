@@ -3,7 +3,7 @@
   "source": "RED BICA / OpacDiscovery",
   "source_mode": "public GET only",
   "author_slug": "brian-weiss",
-  "last_checked": "2026-12-27T11:56:27Z",
+  "last_checked": "2026-12-28T14:30:55Z",
   "refresh_target": "daily",
   "notice": "Disponibilidad actualizada una vez al día. Recomendamos llamar a la biblioteca antes de desplazarse.",
   "records_checked": 110,
@@ -4769,23 +4769,23 @@
     },
     "muchos-cuerpos-una-misma-alma": {
       "copies": 30,
-      "available": 29,
+      "available": 30,
       "islands": {
         "GC": {
           "name": "Gran Canaria",
           "copies": 9,
-          "available": 8,
+          "available": 9,
           "libraries": {
             "GC01": {
               "name": "Las Palmas de Gran Canaria. Red de Bibliotecas Públicas Municipales",
               "copies": 2,
-              "available": 1,
+              "available": 2,
               "branches": {
                 "102": {
                   "name": "Josefina de la Torre",
                   "location_code": "S-102",
                   "copies": 1,
-                  "available": 0,
+                  "available": 1,
                   "contact": {
                     "address": null,
                     "phone": null,
@@ -14807,7 +14807,7 @@
       "work_slug": "muchos-cuerpos-una-misma-alma",
       "permalink": "https://red-bica.bibliotecadecanarias.org/OpacDiscovery/public/catalog/detail/b2FpOmJpYmxpb2dyYXBoaWM6ZXMuYmFyYXR6LmJpY2EvMjY1MzYx",
       "copies_total": 10,
-      "copies_available": 9,
+      "copies_available": 10,
       "copies": [
         {
           "copy_id": "571016819",
@@ -14819,8 +14819,8 @@
           "branch_name": "Josefina de la Torre",
           "island_code": "GC",
           "island": "Gran Canaria",
-          "status": "No disponible",
-          "available": false,
+          "status": "Disponible",
+          "available": true,
           "reserves": 0,
           "location": "Fondo general",
           "signature": "615.8 WEI muc",
