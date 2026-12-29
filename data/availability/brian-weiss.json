@@ -3,7 +3,7 @@
   "source": "RED BICA / OpacDiscovery",
   "source_mode": "public GET only",
   "author_slug": "brian-weiss",
-  "last_checked": "2026-12-28T14:30:55Z",
+  "last_checked": "2026-12-29T13:42:40Z",
   "refresh_target": "daily",
   "notice": "Disponibilidad actualizada una vez al día. Recomendamos llamar a la biblioteca antes de desplazarse.",
   "records_checked": 110,
@@ -2428,23 +2428,23 @@
     },
     "lazos-de-amor": {
       "copies": 86,
-      "available": 82,
+      "available": 81,
       "islands": {
         "GC": {
           "name": "Gran Canaria",
           "copies": 27,
-          "available": 25,
+          "available": 24,
           "libraries": {
             "GC11": {
               "name": "Arucas",
               "copies": 2,
-              "available": 2,
+              "available": 1,
               "branches": {
                 "130": {
                   "name": "Arucas",
                   "location_code": "S-130",
                   "copies": 2,
-                  "available": 2,
+                  "available": 1,
                   "contact": {
                     "address": null,
                     "phone": null,
@@ -4769,7 +4769,7 @@
     },
     "muchos-cuerpos-una-misma-alma": {
       "copies": 30,
-      "available": 30,
+      "available": 29,
       "islands": {
         "GC": {
           "name": "Gran Canaria",
@@ -4956,18 +4956,18 @@
         "TF": {
           "name": "Tenerife",
           "copies": 10,
-          "available": 10,
+          "available": 9,
           "libraries": {
             "TF00": {
               "name": "Las Palmas de Gran Canaria. Red de Bibliotecas Públicas Municipales",
               "copies": 1,
-              "available": 1,
+              "available": 0,
               "branches": {
                 "200": {
                   "name": "Biblioteca Pública del Estado en Santa Cruz de Tenerife",
                   "location_code": "S-200",
                   "copies": 1,
-                  "available": 1,
+                  "available": 0,
                   "contact": {
                     "address": null,
                     "phone": null,
@@ -10372,7 +10372,7 @@
       "work_slug": "lazos-de-amor",
       "permalink": "https://red-bica.bibliotecadecanarias.org/OpacDiscovery/public/catalog/detail/b2FpOmJpYmxpb2dyYXBoaWM6ZXMuYmFyYXR6LmJpY2EvMTM2MDUwNA",
       "copies_total": 2,
-      "copies_available": 1,
+      "copies_available": 0,
       "copies": [
         {
           "copy_id": "973057330",
@@ -10384,8 +10384,8 @@
           "branch_name": "Arucas",
           "island_code": "GC",
           "island": "Gran Canaria",
-          "status": "Disponible",
-          "available": true,
+          "status": "Disponible después de: 18/01/2027",
+          "available": false,
           "reserves": 0,
           "location": "Fondo general",
           "signature": "159.9 WEI laz",
@@ -14807,7 +14807,7 @@
       "work_slug": "muchos-cuerpos-una-misma-alma",
       "permalink": "https://red-bica.bibliotecadecanarias.org/OpacDiscovery/public/catalog/detail/b2FpOmJpYmxpb2dyYXBoaWM6ZXMuYmFyYXR6LmJpY2EvMjY1MzYx",
       "copies_total": 10,
-      "copies_available": 10,
+      "copies_available": 9,
       "copies": [
         {
           "copy_id": "571016819",
@@ -14954,8 +14954,8 @@
           "branch_name": "Biblioteca Pública del Estado en Santa Cruz de Tenerife",
           "island_code": "TF",
           "island": "Tenerife",
-          "status": "Disponible",
-          "available": true,
+          "status": "Disponible después de: 18/01/2027",
+          "available": false,
           "reserves": 0,
           "location": "Fondo general",
           "signature": "615.851 WEI muc",
